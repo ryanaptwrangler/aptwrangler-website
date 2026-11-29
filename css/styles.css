@@ -815,3 +815,4 @@ html { scroll-padding-top: 170px; }
   .listings.featured { display: grid; grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 84%; overflow-x: auto; scroll-snap-type: x mandatory; gap: .9rem; padding-bottom: .6rem; margin-right: -1.25rem; padding-right: 1.25rem; scroll-padding-left: 0; scrollbar-width: thin; }
   .listings.featured > * { scroll-snap-align: start; }
 }
+.card-img.card-img-art { aspect-ratio: 3 / 2; }
