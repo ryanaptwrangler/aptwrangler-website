@@ -802,3 +802,16 @@ html { scroll-padding-top: 170px; }
   .card-link, .text-link { display: inline-block; padding-top: .7rem; padding-bottom: .7rem; }
   .calc-copy-box { font-size: 16px; }
 }
+
+/* ---------- Mobile: shorter home page ---------- */
+@media (max-width: 600px) {
+  /* city tiles: two compact columns instead of one tall stack */
+  .cities { grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+  .city { min-height: 0; gap: .6rem; padding: .9rem 1rem; flex-direction: row; align-items: center; justify-content: flex-start; }
+  .city img { width: 26px; height: 26px; flex: none; }
+  .city strong { font-size: 1.15rem; }
+  .city span { font-size: .85rem; margin-top: .15rem; }
+  /* featured cards: swipe sideways */
+  .listings.featured { display: grid; grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 84%; overflow-x: auto; scroll-snap-type: x mandatory; gap: .9rem; padding-bottom: .6rem; margin-right: -1.25rem; padding-right: 1.25rem; scroll-padding-left: 0; scrollbar-width: thin; }
+  .listings.featured > * { scroll-snap-align: start; }
+}
