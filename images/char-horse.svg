@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 14 158 222" role="img" aria-label="Cartoon horse in a bandana, smiling"><g fill="none" stroke="#4D260C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M76 172 L70 232 H130 L124 172" fill="#F4E8D4"/>
+<path d="M124 176 Q140 196 136 228 M128 174 Q148 190 148 214" stroke-width="2.6"/>
+<path d="M68 70 L56 22 L90 52 Z" fill="#F4E8D4"/><path d="M66 58 L62 38 L78 52" stroke-width="2.2"/>
+<path d="M132 70 L144 22 L110 52 Z" fill="#F4E8D4"/><path d="M134 58 L138 38 L122 52" stroke-width="2.2"/>
+<path d="M100 44 C128 44 140 58 138 84 L134 132 Q132 146 118 148 H82 Q68 146 66 132 L62 84 C60 58 72 44 100 44 Z" fill="#F4E8D4"/>
+<path d="M84 52 C76 38 88 26 98 34 C102 22 120 26 116 40 C126 38 128 50 120 56 C112 50 100 48 84 52 Z" fill="#4D260C"/>
+<path d="M95 62 Q100 58 105 62 L104 108 Q100 112 96 108 Z" fill="#FBF8F2" stroke-width="2.2"/>
+<ellipse cx="82" cy="86" rx="5.5" ry="7.5" fill="#4D260C" stroke="none"/><ellipse cx="118" cy="86" rx="5.5" ry="7.5" fill="#4D260C" stroke="none"/>
+<circle cx="83.6" cy="83.4" r="1.8" fill="#F4E8D4" stroke="none"/><circle cx="119.6" cy="83.4" r="1.8" fill="#F4E8D4" stroke="none"/>
+<path d="M74 72 Q81 67 88 71"/><path d="M112 71 Q119 67 126 72"/>
+<ellipse cx="100" cy="140" rx="38" ry="28" fill="#E4CCA6"/>
+<ellipse cx="86" cy="132" rx="4.5" ry="6.5" fill="#4D260C" stroke="none"/><ellipse cx="114" cy="132" rx="4.5" ry="6.5" fill="#4D260C" stroke="none"/>
+<path d="M84 148 Q100 164 116 148 Z" fill="#4D260C" stroke-width="2.6"/>
+<path d="M88 150 H112" stroke="#F4E8D4" stroke-width="2"/>
+<circle cx="68" cy="112" r="4" fill="#4D260C" opacity=".18" stroke="none"/><circle cx="132" cy="112" r="4" fill="#4D260C" opacity=".18" stroke="none"/>
+<path d="M75 206 Q54 204 46 182" fill="none"/><path d="M38 180 Q38 166 48 166 Q58 166 56 180 Z" fill="#4D260C"/><path d="M34 160 Q30 150 34 142 M28 166 Q20 152 26 138" stroke-width="2.4"/>
+<path d="M72 178 H128 L100 206 Z" fill="#B07E52"/>
+<circle cx="88" cy="186" r="2" fill="#F4E8D4" stroke="none"/><circle cx="100" cy="192" r="2" fill="#F4E8D4" stroke="none"/><circle cx="112" cy="186" r="2" fill="#F4E8D4" stroke="none"/><circle cx="100" cy="182" r="1.6" fill="#F4E8D4" stroke="none"/>
+<path d="M72 178 Q66 176 64 170 M128 178 Q134 176 136 170" stroke-width="2.6"/>
+</g></svg>
