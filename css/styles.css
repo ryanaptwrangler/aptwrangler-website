@@ -357,6 +357,9 @@ p { margin: 0; max-width: 34em; }
 .why img { height: 190px; width: auto; }
 .why p { font-family: var(--display); font-size: clamp(1.3rem, 1.8vw, 1.5rem); line-height: 1.25; max-width: 15em; text-wrap: balance; }
 .why em { font-style: italic; }
+.why-text { display: grid; gap: .45rem; justify-items: center; }
+.why .why-sub { font-family: var(--body); font-size: 1.02rem; font-weight: 600; color: var(--sage-deep); line-height: 1.35; }
+.why .why-body { font-family: var(--body); font-size: .98rem; line-height: 1.5; color: var(--ink-soft); max-width: 17em; text-wrap: pretty; }
 @media (prefers-reduced-motion: no-preference) {
   .why li:hover img { transform: rotate(-4deg); transition: transform .25s; }
 }
