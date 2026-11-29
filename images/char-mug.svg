@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 14 136 178" role="img" aria-label="Sleepy cartoon tin mug with a cowboy hat tipped over its eyes"><g fill="none" stroke="#4D260C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M132 92 Q156 92 154 114 Q152 134 128 132" />
+<path d="M132 100 Q146 100 145 114 Q144 125 129 124" />
+<path d="M70 76 H134 L130 146 Q128 156 118 156 H86 Q76 156 74 146 Z" fill="#F4E8D4"/>
+<ellipse cx="102" cy="76" rx="32" ry="6" fill="#F4E8D4"/>
+<g transform="rotate(-14 102 60)"><path d="M85.3 61.1 C83.4 51.2 87.1 42.5 94.6 40.6 C98.9 39.4 100.1 45.6 103.2 45.6 C107.0 45.6 108.2 39.4 113.2 40.6 C119.4 42.5 121.2 51.2 119.4 61.1 Z" fill="#4D260C"/><path d="M71.0 54.9 C63.6 48.7 57.4 53.6 61.1 59.8 C66.0 68.5 83.4 69.8 102.0 69.1 C120.6 68.5 135.5 66.0 142.9 56.1 C146.6 51.2 145.4 45.0 140.4 43.7 C141.7 49.9 135.5 58.6 119.4 60.5 L85.3 60.5 C78.4 60.5 74.7 58.6 71.0 54.9 Z" fill="#4D260C"/><path d="M85.9 56.7 C97.0 58.6 108.2 58.6 119.4 56.7" stroke="#F4E8D4" stroke-width="2.4"/></g>
+<path d="M84 104 Q90 110 96 104"/><path d="M108 104 Q114 110 120 104"/>
+<ellipse cx="102" cy="124" rx="5" ry="6" fill="#4D260C" stroke="none"/>
+<path d="M90 156 L76 176"/><path d="M114 156 L128 176"/>
+<path d="M76 176 L62 178 Q56 182 62 186 L80 186 L82 172" fill="#F4E8D4"/>
+<path d="M128 176 L142 178 Q148 182 142 186 L124 186 L122 172" fill="#F4E8D4"/>
+<path d="M146 44 H158 L146 58 H158" stroke-width="2.6"/>
+<path d="M164 26 H172 L164 36 H172" stroke-width="2.4"/>
+</g></svg>

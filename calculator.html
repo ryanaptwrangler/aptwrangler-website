@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rent Calculators | Apartment Wrangler</title>
+<meta name="description" content="See how much rent you can afford with the 3x income rule, and find the net effective rent of any apartment special.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="images/logo-apt-wrangler.png" alt="Apt Wrangler home" width="545" height="480"></a>
+    <nav class="quick" aria-label="Quick links">
+      <a class="q-hood" href="neighborhoods.html">Neighborhoods</a>
+      <a class="q-reb" href="rebates.html">Rebates &amp; Moving</a>
+      <a class="q-calc" href="calculator.html" aria-current="page">Calculators</a>
+      <a class="btn" href="get-started.html">Get my list</a>
+    </nav>
+    <input type="checkbox" id="menu" class="menu-toggle" aria-label="Open menu">
+    <label for="menu" class="menu-btn" aria-hidden="true"><span></span>Menu</label>
+    <nav class="nav" aria-label="Main">
+      <a href="neighborhoods.html">Neighborhoods</a>
+      <a href="rebates.html">Rebates & Moving</a>
+      <a href="calculator.html" aria-current="page">Calculators</a>
+      <details class="nav-cities nav-guides">
+        <summary>Guides</summary>
+        <div class="cities-menu guides-menu"><div><a href="utilities.html">Utilities guide</a><a href="moving-checklist.html">Moving checklist</a><a href="apply-checklist.html">Before you apply</a></div></div>
+      </details>
+      <details class="nav-cities">
+        <summary>Cities</summary>
+        <div class="cities-menu">
+          <div><h4>Dallas area</h4><a href="dallas.html">Dallas</a><a href="irving.html">Irving</a><a href="garland.html">Garland</a></div>
+          <div><h4>North of Dallas</h4><a href="frisco.html">Frisco</a><a href="mckinney.html">McKinney</a><a href="prosper.html">Prosper</a><a href="melissa.html">Melissa</a><a href="denton.html">Denton</a><a href="lewisville.html">Lewisville</a></div>
+          <div><h4>Fort Worth area</h4><a href="fort-worth.html">Fort Worth</a><a href="arlington.html">Arlington</a></div>
+          <div><h4>Elsewhere in Texas</h4><a href="houston.html">Houston</a><a href="san-antonio.html">San Antonio</a><a href="austin.html">Austin</a></div>
+        </div>
+      </details>
+      <a class="nav-phone" href="tel:+12145482574">214-548-2574</a>
+      <a class="btn" href="get-started.html">Get my list</a>
+    </nav>
+  </div>
+  <script>
+    (function () {
+      var ds = document.querySelectorAll(".nav-cities");
+      ds.forEach(function (d) { d.addEventListener("toggle", function () { if (d.open) ds.forEach(function (o) { if (o !== d) o.open = false; }); }); });
+      document.addEventListener("click", function (e) { ds.forEach(function (d) { if (d.open && !d.contains(e.target)) d.open = false; }); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") ds.forEach(function (d) { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+    })();
+  </script>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Run the numbers before you sign.</h1>
+      <p>See what you can afford, then what a special really saves you.</p>
+      <a class="btn btn-big" href="#afford">Start with my budget</a>
+    </div>
+    <img class="hero-art" src="images/rebate-tag.svg" alt="" width="500" height="320">
+  </div>
+</section>
+
+<section class="section" id="afford">
+  <div class="wrap">
+    <div class="section-head"><h2>What can you afford?</h2><p>Most properties want your monthly income to be 3 times the rent.</p></div>
+    <div class="calc">
+      <form class="calc-inputs" onsubmit="return false" novalidate>
+        <div class="field">
+          <label for="aff-income" id="aff-income-label">Gross monthly income (before taxes)</label>
+          <div class="money-input"><span aria-hidden="true">$</span><input id="aff-income" type="number" inputmode="decimal" min="0" step="1" value="4500"></div>
+          <p class="field-hint">Applying with a roommate or partner? Add both incomes. Most properties count everyone on the lease.</p>
+          <div class="toggle" role="group" aria-label="Income is">
+            <button type="button" data-period="month" aria-pressed="true">Per month</button>
+            <button type="button" data-period="year" aria-pressed="false">Per year</button>
+          </div>
+        </div>
+        <button type="button" class="calc-more" id="aff-more" aria-expanded="false" aria-controls="aff-extras">+ Check a specific rent</button>
+        <div id="aff-extras" class="calc-extras" hidden>
+          <div class="field">
+            <label for="aff-target">Rent you&rsquo;re considering</label>
+            <div class="money-input"><span aria-hidden="true">$</span><input id="aff-target" type="number" inputmode="decimal" min="0" step="1" placeholder="1,650"></div>
+          </div>
+        </div>
+      </form>
+
+      <div class="calc-result" aria-live="polite">
+        <p class="calc-kicker">Your estimated max rent</p>
+        <p class="calc-net" id="aff-max">$1,500</p>
+        <p class="calc-sub" id="aff-sub">a month, using the 3x income rule</p>
+        <p class="calc-save" id="aff-verdict"></p>
+        <dl class="calc-lines">
+          <div><dt>Monthly income</dt><dd id="aff-monthly">$4,500</dd></div>
+          <div><dt>Comfortable budget (25% of income)</dt><dd id="aff-comfy">$1,125</dd></div>
+          <div><dt id="aff-need-label">Income needed for $1,500 rent</dt><dd id="aff-need">$4,500/mo</dd></div>
+        </dl>
+        <p class="calc-note">Based on gross income before taxes. Some properties ask for more than 3x, and credit and rental history matter too. A guarantor or co-applicant can help you qualify.</p>
+        <a class="btn btn-big calc-cta" href="#contact">Find homes in this range</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="calculator">
+  <div class="wrap">
+    <div class="section-head"><h2>What does a special really save?</h2><p>Enter the rent and the promo to see your net effective rent.</p></div>
+    <div class="calc">
+    <form class="calc-inputs" onsubmit="return false" novalidate>
+      <div class="field">
+        <label for="calc-rent">Monthly rent before specials</label>
+        <div class="money-input"><span aria-hidden="true">$</span><input id="calc-rent" type="number" inputmode="decimal" min="0" step="1" value="1800"></div>
+      </div>
+
+      <div class="field">
+        <label for="calc-term">Lease length in months</label>
+        <input id="calc-term" type="number" inputmode="numeric" min="1" max="36" step="1" value="12">
+        <div class="chips" aria-label="Common lease lengths">
+          <button type="button" class="chip" data-term="6">6</button>
+          <button type="button" class="chip" data-term="12">12</button>
+          <button type="button" class="chip" data-term="13">13</button>
+          <button type="button" class="chip" data-term="15">15</button>
+          <button type="button" class="chip" data-term="18">18</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <div class="field-row">
+          <label for="calc-free" id="free-label">Free weeks</label>
+          <div class="toggle" role="group" aria-label="Count free rent in">
+            <button type="button" data-unit="weeks" aria-pressed="true">Weeks</button>
+            <button type="button" data-unit="months" aria-pressed="false">Months</button>
+          </div>
+        </div>
+        <input id="calc-free" type="number" inputmode="decimal" min="0" step="0.5" value="6">
+        <div class="chips" id="chips-weeks" aria-label="Common free weeks">
+          <button type="button" class="chip" data-free="0">None</button>
+          <button type="button" class="chip" data-free="2">2</button>
+          <button type="button" class="chip" data-free="4">4</button>
+          <button type="button" class="chip" data-free="6">6</button>
+          <button type="button" class="chip" data-free="8">8</button>
+        </div>
+        <div class="chips" id="chips-months" aria-label="Common free months" hidden>
+          <button type="button" class="chip" data-free="0">None</button>
+          <button type="button" class="chip" data-free="1">1</button>
+          <button type="button" class="chip" data-free="1.5">1.5</button>
+          <button type="button" class="chip" data-free="2">2</button>
+          <button type="button" class="chip" data-free="3">3</button>
+        </div>
+      </div>
+
+      <button type="button" class="calc-more" id="calc-more" aria-expanded="false" aria-controls="calc-extras">+ Add a dollar discount or gift card</button>
+      <div id="calc-extras" class="calc-extras" hidden>
+        <div class="field">
+          <label for="calc-discount">Dollar discount off rent</label>
+          <div class="money-input"><span aria-hidden="true">$</span><input id="calc-discount" type="number" inputmode="decimal" min="0" step="1" placeholder="0"></div>
+        </div>
+        <div class="field">
+          <label for="calc-gift">Gift card or move-in credit</label>
+          <div class="money-input"><span aria-hidden="true">$</span><input id="calc-gift" type="number" inputmode="decimal" min="0" step="1" placeholder="0"></div>
+        </div>
+      </div>
+    </form>
+
+    <div class="calc-result" aria-live="polite">
+      <p class="calc-kicker">Your net effective rent</p>
+      <p class="calc-net" id="out-net">$1,575</p>
+      <p class="calc-sub" id="out-sub">a month on average, across the whole lease</p>
+      <p class="calc-save" id="out-save"></p>
+      <p class="calc-warn" id="calc-warn"></p>
+      <dl class="calc-lines">
+        <div><dt>Rent before specials</dt><dd id="out-rent">$1,800</dd></div>
+        <div><dt>Total value of specials</dt><dd id="out-specials">$2,700</dd></div>
+        <div><dt id="out-total-label">Total over 12 months</dt><dd id="out-total">$18,900</dd></div>
+      </dl>
+      <p class="calc-note">We take free rent and discounts off the full lease, then divide by the number of months. 4 weeks counts as 1 month. Your property may count weeks differently. Gift cards lower your cost, not the rent you owe. Fees and utilities aren't included.</p>
+      <a class="btn btn-big calc-cta" href="#contact">Find me the best specials</a>
+      <button type="button" class="calc-copy" id="calc-copy">Copy a link with these numbers</button>
+      <input class="calc-copy-box" id="calc-copy-box" type="text" readonly hidden aria-label="Link with these numbers">
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="what-is-net-effective-rent">
+  <div class="wrap ner">
+    <div class="ner-intro">
+      <h2>What is net effective rent?</h2>
+      <p>Net effective rent is the average monthly rent over your full lease after concessions like free weeks, free months or a dollar discount.</p>
+      <p>It is an average for comparing apartments, not necessarily the amount you pay each month.</p>
+      <ul class="facts">
+        <li>It accounts for concessions offered by the property, such as a free month of rent or an amount off up front.</li>
+        <li>It is an average after concessions, not necessarily the amount due each month.</li>
+        <li>It gives you a more accurate picture of the true cost when comparing apartments.</li>
+        <li>Properties often advertise the gross rent (before concessions), so renters need to calculate net effective rent themselves.</li>
+        <li>Some concessions apply only at a set time, for example the first month free, with regular rent after that.</li>
+        <li>Read the details of every special and how it changes the overall cost of the lease.</li>
+      </ul>
+    </div>
+
+    <div class="ner-how">
+      <h3>How to calculate net effective rent</h3>
+      <p class="formula">Net effective rent = <span>(monthly rent &times; lease months &minus; free rent &minus; dollar discounts)</span> &divide; lease months</p>
+      <h3 class="ner-example-title">Example</h3>
+      <p>Rent is $1,800 a month on a 12-month lease with 6 weeks free.</p>
+      <dl class="ner-steps">
+        <div><dt>Full lease</dt><dd>$1,800 &times; 12 = $21,600</dd></div>
+        <div><dt>6 weeks free</dt><dd>1.5 months = $2,700</dd></div>
+        <div><dt>After the special</dt><dd>$21,600 &minus; $2,700 = $18,900</dd></div>
+        <div class="ner-total"><dt>Net effective rent</dt><dd>$18,900 &divide; 12 = $1,575</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="why-us">
+  <div class="wrap">
+    <div class="section-head"><h2>Why renters ride with us</h2></div>
+    <ul class="why">
+      <li><img src="images/char-hat.svg" alt="" width="160" height="216"><p>We confirm prices and openings before you ever drive over</p></li>
+      <li><img src="images/char-cactus.svg" alt="" width="160" height="222"><p>Honest pros and cons, minus the sales pitch</p></li>
+      <li><img src="images/char-boot.svg" alt="" width="186" height="176"><p>Quick replies from a real person. No phone tag.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-tint" id="questions">
+  <div class="wrap faq-wrap">
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Is net effective rent what I pay each month?</summary>
+        <p>Usually not. Most properties charge the full rent on most months and apply the free time or discount to specific months. Net effective rent is the average, which makes it useful for comparing offers.</p>
+      </details>
+      <details>
+        <summary>Should I enter the advertised price or the price after specials?</summary>
+        <p>Enter rent before specials. If the advertised price already includes the special, you would count the discount twice.</p>
+      </details>
+      <details>
+        <summary>Does a gift card lower my rent?</summary>
+        <p>No. A gift card lowers your overall cost of moving in, so we include it in the estimate, but the rent you owe on the lease stays the same.</p>
+      </details>
+      <details>
+        <summary>Why can my property&rsquo;s number differ?</summary>
+        <p>Properties calculate weeks differently, and some specials depend on lease length or move-in date. Fees and utilities are not included. Always confirm the offer with the property.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="strip">
+      <p>Lease through us and you may also get a rebate and a free 3&#8209;hour move.</p>
+      <a class="btn" href="rebates.html">Rebates &amp; moving</a>
+    </div>
+  </div>
+</section>
+<section class="section section-tint" id="contact">
+  <div class="wrap contact">
+    <div class="contact-intro">
+      <h2>Want help comparing specials?</h2>
+      <p>Tell us your budget and move date. We'll find the best deals and run the numbers for you.</p>
+      <ul class="contact-ways">
+        <li><a href="tel:+12145482574"><img src="images/icon-phone.svg" alt=""><span>Call or text 214-548-2574</span></a></li>
+        <li><a href="mailto:ryan@aptwrangler.com"><img src="images/icon-chat.svg" alt=""><span>ryan@aptwrangler.com</span></a></li>
+      </ul>
+      <p class="follow-label">Follow along for new specials and tours</p>
+      <div class="social"><a href="https://www.youtube.com/@ApartmentWrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5 L15 12 L10 14.5 Z" fill="currentColor"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/apartment.wrangler/" target="_blank" rel="noopener" aria-label="Apartment Wrangler on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".9" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@apartment.wrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9.5 A4.2 4.2 0 1 0 13.5 13.6 V4 Q14.5 8 18.5 8.5"/></svg><span>TikTok</span></a></div>
+    </div>
+    <div class="quote-card">
+      <img src="images/char-hat.svg" alt="" width="120" height="120">
+      <h3>Get your free short list.</h3>
+      <p>Answer a few quick questions. It takes about a minute.</p>
+      <a class="btn btn-big" href="get-started.html">Start wranglin'</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo-apt-wrangler-light.png" alt="Apt Wrangler" width="545" height="480">
+        <p class="footer-tag">Wranglin' up the best apartment deals in Texas.</p>
+        <div class="social social-footer"><a href="https://www.youtube.com/@ApartmentWrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5 L15 12 L10 14.5 Z" fill="currentColor"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/apartment.wrangler/" target="_blank" rel="noopener" aria-label="Apartment Wrangler on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".9" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@apartment.wrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9.5 A4.2 4.2 0 1 0 13.5 13.6 V4 Q14.5 8 18.5 8.5"/></svg><span>TikTok</span></a></div>
+      </div>
+      <div>
+        <h3>Cities we serve</h3>
+        <ul>
+          <li><a href="dallas.html">Dallas</a></li>
+          <li><a href="irving.html">Irving</a></li>
+          <li><a href="garland.html">Garland</a></li>
+          <li><a href="frisco.html">Frisco</a></li>
+          <li><a href="mckinney.html">McKinney</a></li>
+          <li><a href="prosper.html">Prosper</a></li>
+          <li><a href="melissa.html">Melissa</a></li>
+          <li><a href="denton.html">Denton</a></li>
+          <li><a href="lewisville.html">Lewisville</a></li>
+          <li><a href="fort-worth.html">Fort Worth</a></li>
+          <li><a href="arlington.html">Arlington</a></li>
+          <li><a href="houston.html">Houston</a></li>
+          <li><a href="san-antonio.html">San Antonio</a></li>
+          <li><a href="austin.html">Austin</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Get in touch</h3>
+        <ul>
+          <li><a href="tel:+12145482574">214-548-2574</a></li>
+          <li><a href="mailto:ryan@aptwrangler.com">ryan@aptwrangler.com</a></li>
+          <li>Based in Dallas, Texas</li>
+          <li><a href="rebates.html">Rebates &amp; moving</a></li>
+          <li><a href="utilities.html">Utilities guide</a></li>
+          <li><a href="moving-checklist.html">Moving checklist</a></li>
+          <li><a href="apply-checklist.html">Before you apply</a></li>
+          <li><a href="get-started.html">Get my apartment list</a></li>
+          <li><a href="neighborhoods.html">Neighborhoods</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Ryan Carter, licensed sales agent (TREC #841942), sponsored by Central Metro Realty L.L.C. (TREC #588680).</p>
+      <div class="trec">
+        <a href="docs/information-about-brokerage-services.pdf" target="_blank" rel="noopener">Texas Real Estate Commission Information About Brokerage Services</a>
+        <a href="https://www.trec.texas.gov/forms/consumer-protection-notice" target="_blank" rel="noopener">Texas Real Estate Commission Consumer Protection Notice</a>
+      </div>
+      <p>Equal Housing Opportunity. &copy; 2026 Apartment Wrangler. Listings shown are examples; availability and pricing change often.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/afford.js"></script>
+<script src="js/calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving Checklist for Texas Renters | Apartment Wrangler</title>
+<meta name="description" content="A week-by-week moving checklist for Texas renters, from booking movers to your first week in. Check items off as you go, or print it.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="images/logo-apt-wrangler.png" alt="Apt Wrangler home" width="545" height="480"></a>
+    <nav class="quick" aria-label="Quick links">
+      <a class="q-hood" href="neighborhoods.html">Neighborhoods</a>
+      <a class="q-reb" href="rebates.html">Rebates &amp; Moving</a>
+      <a class="q-calc" href="calculator.html">Calculators</a>
+      <a class="btn" href="get-started.html">Get my list</a>
+    </nav>
+    <input type="checkbox" id="menu" class="menu-toggle" aria-label="Open menu">
+    <label for="menu" class="menu-btn" aria-hidden="true"><span></span>Menu</label>
+    <nav class="nav" aria-label="Main">
+      <a href="neighborhoods.html">Neighborhoods</a>
+      <a href="rebates.html">Rebates & Moving</a>
+      <a href="calculator.html">Calculators</a>
+      <details class="nav-cities nav-guides">
+        <summary class="is-current">Guides</summary>
+        <div class="cities-menu guides-menu"><div><a href="utilities.html">Utilities guide</a><a href="moving-checklist.html" aria-current="page">Moving checklist</a><a href="apply-checklist.html">Before you apply</a></div></div>
+      </details>
+      <details class="nav-cities">
+        <summary>Cities</summary>
+        <div class="cities-menu">
+          <div><h4>Dallas area</h4><a href="dallas.html">Dallas</a><a href="irving.html">Irving</a><a href="garland.html">Garland</a></div>
+          <div><h4>North of Dallas</h4><a href="frisco.html">Frisco</a><a href="mckinney.html">McKinney</a><a href="prosper.html">Prosper</a><a href="melissa.html">Melissa</a><a href="denton.html">Denton</a><a href="lewisville.html">Lewisville</a></div>
+          <div><h4>Fort Worth area</h4><a href="fort-worth.html">Fort Worth</a><a href="arlington.html">Arlington</a></div>
+          <div><h4>Elsewhere in Texas</h4><a href="houston.html">Houston</a><a href="san-antonio.html">San Antonio</a><a href="austin.html">Austin</a></div>
+        </div>
+      </details>
+      <a class="nav-phone" href="tel:+12145482574">214-548-2574</a>
+      <a class="btn" href="get-started.html">Get my list</a>
+    </nav>
+  </div>
+  <script>
+    (function () {
+      var ds = document.querySelectorAll(".nav-cities");
+      ds.forEach(function (d) { d.addEventListener("toggle", function () { if (d.open) ds.forEach(function (o) { if (o !== d) o.open = false; }); }); });
+      document.addEventListener("click", function (e) { ds.forEach(function (d) { if (d.open && !d.contains(e.target)) d.open = false; }); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") ds.forEach(function (d) { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+    })();
+  </script>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Your moving checklist, week by week.</h1>
+      <p>Everything to do from eight weeks out to your first week in. Check things off as you go. Your progress saves on this device.</p>
+      <a class="btn btn-big" href="#list">Start the checklist</a>
+    </div>
+    <img class="hero-art" src="images/moving-boxes.svg" alt="" width="520" height="420">
+  </div>
+</section>
+
+<section class="section section-tint" id="list">
+  <div class="wrap check-wrap">
+      <div class="check-tools" data-key="move">
+        <div class="check-progress"><span class="check-count">0 of 35 done</span><span class="check-bar"><span></span></span></div>
+        <div class="check-buttons"><button type="button" class="btn btn-ghost" data-print>Print</button><button type="button" class="btn btn-ghost" data-reset>Clear checks</button></div>
+      </div><section class="check-group">
+        <div class="check-head"><h3>6 to 8 weeks before</h3><p>Lock in the big pieces first.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" data-id="move-1"><span>Set your move date and confirm it with your new property in writing.</span></label></li><li><label><input type="checkbox" data-id="move-2"><span>Renting now? Check your lease for how much notice you owe. Many Texas leases ask for 30 to 60 days, in writing. Send it and keep a copy.</span></label></li><li><label><input type="checkbox" data-id="move-3"><span>Book movers or a truck. Weekends and the last few days of the month go first. Leasing with us? <a href="rebates.html#moving">Book your free 3&#8209;hour move</a>.</span></label></li><li><label><input type="checkbox" data-id="move-4"><span>Ask the new property about move-in rules: time windows, elevator or dock reservations, and where a truck can park.</span></label></li><li><label><input type="checkbox" data-id="move-5"><span>Start sorting one room each weekend into keep, sell, donate and toss.</span></label></li><li><label><input type="checkbox" data-id="move-6"><span>Make one folder, on paper or your phone, for your lease, receipts and move-in forms.</span></label></li>
+        </ul>
+      </section>
+      <section class="check-group">
+        <div class="check-head"><h3>4 weeks before</h3><p>Pack the things you won&rsquo;t miss.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" data-id="move-7"><span>Gather supplies: boxes in a few sizes, tape, markers, packing paper, trash bags and a couple of plastic bins.</span></label></li><li><label><input type="checkbox" data-id="move-8"><span>Pack off-season clothes, books, decor and spare linens first.</span></label></li><li><label><input type="checkbox" data-id="move-9"><span>Label every box on two sides with its room and a few words about what&rsquo;s inside. Number them so you know if one goes missing.</span></label></li><li><label><input type="checkbox" data-id="move-10"><span>Measure your sofa, bed and desk. Compare them with the new floor plan and decide where each one goes.</span></label></li><li><label><input type="checkbox" data-id="move-11"><span>Sell, donate or schedule bulk pickup for anything that didn&rsquo;t make the cut.</span></label></li><li><label><input type="checkbox" data-id="move-12"><span>Moving with pets? Get vet records and refills, and ask the new property what pet paperwork it needs.</span></label></li>
+        </ul>
+      </section>
+      <section class="check-group">
+        <div class="check-head"><h3>2 weeks before</h3><p>Set up the services you&rsquo;ll need on day one.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" data-id="move-13"><span>Start electricity at the new place on move-in day, and schedule internet. Our <a href="utilities.html">utilities guide</a> covers each city.</span></label></li><li><label><input type="checkbox" data-id="move-14"><span>Schedule shutoff at your old place for the day after you move out.</span></label></li><li><label><input type="checkbox" data-id="move-15"><span>Buy renters insurance and send proof to the leasing office.</span></label></li><li><label><input type="checkbox" data-id="move-16"><span>Forward your mail on the official <a href="https://www.usps.com/manage/forward.htm" target="_blank" rel="noopener">USPS change-of-address page</a>, then update your bank, employer and subscriptions.</span></label></li><li><label><input type="checkbox" data-id="move-17"><span>Cook down the freezer and pantry so there&rsquo;s less to carry.</span></label></li><li><label><input type="checkbox" data-id="move-18"><span>Confirm your mover: arrival time, both addresses, gate codes and parking.</span></label></li>
+        </ul>
+      </section>
+      <section class="check-group">
+        <div class="check-head"><h3>Moving week</h3><p>Down to the essentials.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" data-id="move-19"><span>Pack everything except what you use every day.</span></label></li><li><label><input type="checkbox" data-id="move-20"><span>Pack an open-first box: sheets, towels, toilet paper, chargers, medicine, a few tools, snacks, a shower curtain and cleaning supplies.</span></label></li><li><label><input type="checkbox" data-id="move-21"><span>Get your exact move-in total from the property, pay it the way they ask, and confirm when you can pick up keys.</span></label></li><li><label><input type="checkbox" data-id="move-22"><span>Plan for pets and kids on moving day, such as a sitter or a closed room with a sign on the door.</span></label></li><li><label><input type="checkbox" data-id="move-23"><span>Empty, defrost and wipe out the fridge if it&rsquo;s coming with you.</span></label></li><li><label><input type="checkbox" data-id="move-24"><span>Photograph your old place, room by room, once it&rsquo;s clean.</span></label></li>
+        </ul>
+      </section>
+      <section class="check-group">
+        <div class="check-head"><h3>Moving day</h3><p>Take photos before the first box comes in.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" data-id="move-25"><span>Walk the new home before unloading. Photograph every room and write any damage on the move-in inspection form. Turn it in by the date the property gives you.</span></label></li><li><label><input type="checkbox" data-id="move-26"><span>Test the water, lights, heat and air, appliances and smoke alarms.</span></label></li><li><label><input type="checkbox" data-id="move-27"><span>Keep valuables, documents and medicine with you, not on the truck.</span></label></li><li><label><input type="checkbox" data-id="move-28"><span>Do a last sweep of the old place: closets, cabinets, balcony and storage. Return the keys and ask for a receipt or email.</span></label></li><li><label><input type="checkbox" data-id="move-29"><span>Give your old landlord your forwarding address in writing so your deposit can find you.</span></label></li>
+        </ul>
+      </section>
+      <section class="check-group">
+        <div class="check-head"><h3>Your first week</h3><p>Make it home.</p></div>
+        <ul class="check-list">
+          <li><label><input type="checkbox" data-id="move-30"><span>Unpack the kitchen, bathroom and bed first. The rest can wait.</span></label></li><li><label><input type="checkbox" data-id="move-31"><span>Update the address on your driver license or ID. In Texas you have 30 days after you move.</span></label></li><li><label><input type="checkbox" data-id="move-32"><span>Update your voter registration at <a href="https://www.votetexas.gov" target="_blank" rel="noopener">VoteTexas.gov</a>.</span></label></li><li><label><input type="checkbox" data-id="move-33"><span>Find the breaker box, the water shutoff and the nearest exits.</span></label></li><li><label><input type="checkbox" data-id="move-34"><span>Break down boxes and recycle them, or pass them to someone who&rsquo;s moving next.</span></label></li><li><label><input type="checkbox" data-id="move-35"><span>Report anything that isn&rsquo;t working to the leasing office in writing.</span></label></li>
+        </ul>
+      </section>
+  </div>
+</section>
+
+<section class="section" id="texas">
+  <div class="wrap">
+    <div class="section-head"><h2>Moving in Texas</h2><p>A few deadlines that come with a new address.</p></div>
+    <div class="util-grid">
+      <article class="util">
+        <h3>Moving within Texas</h3>
+        <p>Change the address on your driver license or ID within 30 days of moving. You can usually do it online.</p>
+        <p><a href="https://www.dps.texas.gov/section/driver-license/how-change-information-your-driver-license-or-id-card" target="_blank" rel="noopener">Texas DPS address change</a></p>
+      </article>
+      <article class="util">
+        <h3>Moving to Texas</h3>
+        <p>Register your vehicle within 30 days. You can drive on a valid out-of-state license for up to 90 days, then you&rsquo;ll need a Texas license.</p>
+        <p><a href="https://www.txdmv.gov/motorists/new-to-texas" target="_blank" rel="noopener">TxDMV new to Texas</a></p>
+      </article>
+      <article class="util util-perk">
+        <h3>Your free move</h3>
+        <p>Two movers and a truck for up to 3 hours, free when you lease through Apartment Wrangler. Terms apply.</p>
+        <a class="btn" href="rebates.html#moving">See move details</a>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section section-tint" id="contact">
+  <div class="wrap contact">
+    <div class="contact-intro">
+      <h2>Still looking for the new place?</h2>
+      <p>Tell us your move date and budget. We&rsquo;ll send a short list and help you book your free move.</p>
+      <ul class="contact-ways">
+        <li><a href="tel:+12145482574"><img src="images/icon-phone.svg" alt=""><span>Call or text 214-548-2574</span></a></li>
+        <li><a href="mailto:ryan@aptwrangler.com"><img src="images/icon-chat.svg" alt=""><span>ryan@aptwrangler.com</span></a></li>
+      </ul>
+      <p class="follow-label">Follow along for new specials and tours</p>
+      <div class="social"><a href="https://www.youtube.com/@ApartmentWrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5 L15 12 L10 14.5 Z" fill="currentColor"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/apartment.wrangler/" target="_blank" rel="noopener" aria-label="Apartment Wrangler on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".9" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@apartment.wrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9.5 A4.2 4.2 0 1 0 13.5 13.6 V4 Q14.5 8 18.5 8.5"/></svg><span>TikTok</span></a></div>
+    </div>
+    <div class="quote-card">
+      <img src="images/char-hat.svg" alt="" width="120" height="120">
+      <h3>Get your free short list.</h3>
+      <p>Answer a few quick questions. It takes about a minute.</p>
+      <a class="btn btn-big" href="get-started.html">Start wranglin'</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo-apt-wrangler-light.png" alt="Apt Wrangler" width="545" height="480">
+        <p class="footer-tag">Wranglin' up the best apartment deals in Texas.</p>
+        <div class="social social-footer"><a href="https://www.youtube.com/@ApartmentWrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5 L15 12 L10 14.5 Z" fill="currentColor"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/apartment.wrangler/" target="_blank" rel="noopener" aria-label="Apartment Wrangler on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".9" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@apartment.wrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9.5 A4.2 4.2 0 1 0 13.5 13.6 V4 Q14.5 8 18.5 8.5"/></svg><span>TikTok</span></a></div>
+      </div>
+      <div>
+        <h3>Cities we serve</h3>
+        <ul>
+          <li><a href="dallas.html">Dallas</a></li>
+          <li><a href="irving.html">Irving</a></li>
+          <li><a href="garland.html">Garland</a></li>
+          <li><a href="frisco.html">Frisco</a></li>
+          <li><a href="mckinney.html">McKinney</a></li>
+          <li><a href="prosper.html">Prosper</a></li>
+          <li><a href="melissa.html">Melissa</a></li>
+          <li><a href="denton.html">Denton</a></li>
+          <li><a href="lewisville.html">Lewisville</a></li>
+          <li><a href="fort-worth.html">Fort Worth</a></li>
+          <li><a href="arlington.html">Arlington</a></li>
+          <li><a href="houston.html">Houston</a></li>
+          <li><a href="san-antonio.html">San Antonio</a></li>
+          <li><a href="austin.html">Austin</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Get in touch</h3>
+        <ul>
+          <li><a href="tel:+12145482574">214-548-2574</a></li>
+          <li><a href="mailto:ryan@aptwrangler.com">ryan@aptwrangler.com</a></li>
+          <li>Based in Dallas, Texas</li>
+          <li><a href="rebates.html">Rebates &amp; moving</a></li>
+          <li><a href="utilities.html">Utilities guide</a></li>
+          <li><a href="moving-checklist.html">Moving checklist</a></li>
+          <li><a href="apply-checklist.html">Before you apply</a></li>
+          <li><a href="get-started.html">Get my apartment list</a></li>
+          <li><a href="neighborhoods.html">Neighborhoods</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Ryan Carter, licensed sales agent (TREC #841942), sponsored by Central Metro Realty L.L.C. (TREC #588680).</p>
+      <div class="trec">
+        <a href="docs/information-about-brokerage-services.pdf" target="_blank" rel="noopener">Texas Real Estate Commission Information About Brokerage Services</a>
+        <a href="https://www.trec.texas.gov/forms/consumer-protection-notice" target="_blank" rel="noopener">Texas Real Estate Commission Consumer Protection Notice</a>
+      </div>
+      <p>Equal Housing Opportunity. &copy; 2026 Apartment Wrangler. Listings shown are examples; availability and pricing change often.</p>
+    </div>
+  </div>
+</footer>
+<script src="js/checklist.js" defer></script>
+</body>
+</html>

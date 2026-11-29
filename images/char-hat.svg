@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 160 216" role="img" aria-label="Cartoon cowboy with a big grin"><g fill="none" stroke="#4D260C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="104" r="36" fill="#F4E8D4"/>
+<path d="M73.0 68.0 C70.0 52.0 76.0 38.0 88.0 35.0 C95.0 33.0 97.0 43.0 102.0 43.0 C108.0 43.0 110.0 33.0 118.0 35.0 C128.0 38.0 131.0 52.0 128.0 68.0 Z" fill="#4D260C"/><path d="M50.0 58.0 C38.0 48.0 28.0 56.0 34.0 66.0 C42.0 80.0 70.0 82.0 100.0 81.0 C130.0 80.0 154.0 76.0 166.0 60.0 C172.0 52.0 170.0 42.0 162.0 40.0 C164.0 50.0 154.0 64.0 128.0 67.0 L73.0 67.0 C62.0 67.0 56.0 64.0 50.0 58.0 Z" fill="#4D260C"/><path d="M74.0 61.0 C92.0 64.0 110.0 64.0 128.0 61.0" stroke="#F4E8D4" stroke-width="2.4"/>
+<ellipse cx="87" cy="100" rx="5.5" ry="7.5" fill="#4D260C" stroke="none"/><ellipse cx="113" cy="100" rx="5.5" ry="7.5" fill="#4D260C" stroke="none"/><circle cx="88.6" cy="97.4" r="1.8" fill="#F4E8D4" stroke="none"/><circle cx="114.6" cy="97.4" r="1.8" fill="#F4E8D4" stroke="none"/>
+<path d="M84 115 Q100 132 116 115 Z" fill="#4D260C" stroke-width="2.6"/>
+<path d="M88 117 H112" stroke="#F4E8D4" stroke-width="2"/>
+<path d="M80 88 Q87 83 94 87"/><path d="M106 87 Q113 83 120 88"/>
+<circle cx="76" cy="112" r="4" fill="#4D260C" opacity=".18" stroke="none"/><circle cx="124" cy="112" r="4" fill="#4D260C" opacity=".18" stroke="none"/>
+<path d="M70 92 Q64 96 66 102"/><path d="M130 92 Q136 96 134 102"/>
+<ellipse cx="100" cy="166" rx="22" ry="24" fill="#F4E8D4"/>
+<path d="M80 142 Q100 150 120 142 L106 160 Q100 166 94 160 Z" fill="#4D260C"/>
+<circle cx="94" cy="149" r="1.6" fill="#F4E8D4" stroke="none"/><circle cx="104" cy="150" r="1.6" fill="#F4E8D4" stroke="none"/><circle cx="100" cy="156" r="1.6" fill="#F4E8D4" stroke="none"/>
+<path d="M79 174 Q100 182 121 174"/><path d="M80 180 Q100 188 120 180"/>
+<rect x="93" y="173" width="14" height="11" rx="2" fill="#F4E8D4"/><rect x="97" y="176" width="6" height="5" rx="1"/>
+<path d="M79 158 Q60 156 50 136"/><path d="M121 158 Q140 156 150 136"/>
+<path d="M44 136 Q40 124 48 122 Q52 114 58 120 Q62 128 54 134 Z" fill="#F4E8D4"/>
+<path d="M156 136 Q160 124 152 122 Q148 114 142 120 Q138 128 146 134 Z" fill="#F4E8D4"/>
+<path d="M92 188 L90 214"/><path d="M108 188 L110 214"/>
+<path d="M90 206 L90 220 L72 222 Q66 224 70 228 L94 228 L95 206" fill="#F4E8D4"/>
+<path d="M110 206 L110 220 L128 222 Q134 224 130 228 L106 228 L105 206" fill="#F4E8D4"/>
+</g></svg>

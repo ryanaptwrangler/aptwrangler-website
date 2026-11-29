@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-label="Illustration of stacked moving boxes, a potted plant, a tape roll and a checklist">
+<circle cx="270" cy="210" r="185" fill="#F4E8D4"/>
+<rect x="40" y="372" width="440" height="7" rx="3.5" fill="#2F3431"/>
+<!-- bottom left box -->
+<rect x="92" y="262" width="150" height="110" rx="5" fill="#E4CCA6" stroke="#2F3431" stroke-width="5"/>
+<path d="M92 290 H242" stroke="#2F3431" stroke-width="4"/>
+<rect x="152" y="262" width="30" height="28" fill="#B07E52" stroke="#2F3431" stroke-width="3"/>
+<rect x="112" y="314" width="62" height="34" rx="3" fill="#FBF8F2" stroke="#2F3431" stroke-width="3"/>
+<path d="M120 326 H164 M120 337 H150" stroke="#4D260C" stroke-width="3" stroke-linecap="round"/>
+<!-- bottom right box -->
+<rect x="242" y="282" width="128" height="90" rx="5" fill="#B07E52" stroke="#2F3431" stroke-width="5"/>
+<path d="M242 306 H370" stroke="#2F3431" stroke-width="4"/>
+<rect x="292" y="282" width="28" height="24" fill="#E4CCA6" stroke="#2F3431" stroke-width="3"/>
+<path d="M262 340 l14 -14 l14 14 M276 326 v26" stroke="#FBF8F2" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- top box -->
+<rect x="120" y="170" width="118" height="92" rx="5" fill="#FBF8F2" stroke="#2F3431" stroke-width="5"/>
+<path d="M120 194 H238" stroke="#2F3431" stroke-width="4"/>
+<rect x="165" y="170" width="28" height="24" fill="#E4CCA6" stroke="#2F3431" stroke-width="3"/>
+<path d="M146 222 h66 M146 238 h44" stroke="#B07E52" stroke-width="4" stroke-linecap="round"/>
+<!-- plant in open box -->
+<path d="M278 282 l-6 -52 h76 l-6 52 z" fill="#E4CCA6" stroke="#2F3431" stroke-width="5" stroke-linejoin="round"/>
+<path d="M310 230 C306 196 290 176 266 168 C276 194 288 214 310 230 Z" fill="#4D260C"/>
+<path d="M312 230 C318 190 336 168 366 160 C356 192 340 216 312 230 Z" fill="#4D260C"/>
+<path d="M311 230 C311 200 312 176 318 150 C328 178 324 206 311 230 Z" fill="#B07E52" stroke="#4D260C" stroke-width="3"/>
+<!-- tape roll -->
+<circle cx="410" cy="352" r="22" fill="#B07E52" stroke="#2F3431" stroke-width="5"/>
+<circle cx="410" cy="352" r="9" fill="#F4E8D4" stroke="#2F3431" stroke-width="3"/>
+<path d="M430 362 L456 372" stroke="#B07E52" stroke-width="8" stroke-linecap="round"/>
+<!-- clipboard -->
+<g transform="rotate(8 410 210)">
+<rect x="360" y="132" width="96" height="128" rx="8" fill="#4D260C"/>
+<rect x="370" y="146" width="76" height="106" rx="4" fill="#FBF8F2"/>
+<rect x="390" y="124" width="36" height="16" rx="5" fill="#E4CCA6" stroke="#4D260C" stroke-width="3"/>
+<path d="M380 170 l5 5 l9 -11 M380 196 l5 5 l9 -11" stroke="#B07E52" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380" y="216" width="13" height="13" rx="2" fill="none" stroke="#4D260C" stroke-width="2.5"/>
+<path d="M402 172 h34 M402 198 h30 M402 224 h34" stroke="#4D260C" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

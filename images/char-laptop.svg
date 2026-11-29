@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 22 128 164" role="img" aria-label="Grumpy cartoon laptop in a cowboy hat"><g fill="none" stroke="#4D260C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="62" y="70" width="76" height="56" rx="6" fill="#F4E8D4"/>
+<rect x="70" y="78" width="60" height="40" rx="3"/>
+<path d="M81.1 53.8 C79.0 42.6 83.2 32.8 91.6 30.7 C96.5 29.3 97.9 36.3 101.4 36.3 C105.6 36.3 107.0 29.3 112.6 30.7 C119.6 32.8 121.7 42.6 119.6 53.8 Z" fill="#4D260C"/><path d="M65.0 46.8 C56.6 39.8 49.6 45.4 53.8 52.4 C59.4 62.2 79.0 63.6 100.0 62.9 C121.0 62.2 137.8 59.4 146.2 48.2 C150.4 42.6 149.0 35.6 143.4 34.2 C144.8 41.2 137.8 51.0 119.6 53.1 L81.1 53.1 C73.4 53.1 69.2 51.0 65.0 46.8 Z" fill="#4D260C"/><path d="M81.8 48.9 C94.4 51.0 107.0 51.0 119.6 48.9" stroke="#F4E8D4" stroke-width="2.4"/>
+<path d="M80 88 L94 93"/><path d="M120 88 L106 93"/>
+<circle cx="88" cy="98" r="3.5" fill="#4D260C" stroke="none"/><circle cx="112" cy="98" r="3.5" fill="#4D260C" stroke="none"/>
+<path d="M90 112 Q100 104 110 112"/>
+<path d="M54 126 H146 L154 136 H46 Z" fill="#F4E8D4"/>
+<path d="M66 118 Q48 120 46 104 Q44 94 56 96"/>
+<path d="M134 118 Q152 120 154 104 Q156 94 144 96"/>
+<path d="M90 136 L88 166"/><path d="M110 136 L112 166"/>
+<path d="M88 158 L88 172 L72 174 Q66 176 70 180 L92 180 L93 158" fill="#F4E8D4"/>
+<path d="M112 158 L112 172 L128 174 Q134 176 130 180 L108 180 L107 158" fill="#F4E8D4"/>
+</g></svg>

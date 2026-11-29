@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" role="img" aria-label="Illustration of a price tag with a dollar sign and a key">
+<circle cx="250" cy="160" r="140" fill="#F4E8D4"/>
+<g transform="rotate(-12 250 160)">
+<path d="M150 90 H330 L370 160 L330 230 H150 Z" fill="#FBF8F2" stroke="#2F3431" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="335" cy="160" r="11" fill="#2F3431"/>
+<text x="232" y="190" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="92" fill="#4D260C">$</text>
+</g>
+<path d="M344 158 C 390 120, 420 150, 430 190" fill="none" stroke="#2F3431" stroke-width="4"/>
+<circle cx="440" cy="214" r="24" fill="none" stroke="#2F3431" stroke-width="7"/>
+<path d="M438 238 V286 M438 262 H452 M438 278 H448" stroke="#2F3431" stroke-width="7" stroke-linecap="round"/>
+</svg>

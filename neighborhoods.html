@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neighborhoods | Apartment Wrangler</title>
+<meta name="description" content="Compare neighborhoods in Dallas, Fort Worth, Houston, San Antonio and Austin, and get a free, hand-picked apartment list.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html"><img src="images/logo-apt-wrangler.png" alt="Apt Wrangler home" width="545" height="480"></a>
+    <nav class="quick" aria-label="Quick links">
+      <a class="q-hood" href="neighborhoods.html" aria-current="page">Neighborhoods</a>
+      <a class="q-reb" href="rebates.html">Rebates &amp; Moving</a>
+      <a class="q-calc" href="calculator.html">Calculators</a>
+      <a class="btn" href="get-started.html">Get my list</a>
+    </nav>
+    <input type="checkbox" id="menu" class="menu-toggle" aria-label="Open menu">
+    <label for="menu" class="menu-btn" aria-hidden="true"><span></span>Menu</label>
+    <nav class="nav" aria-label="Main">
+      <a href="neighborhoods.html" aria-current="page">Neighborhoods</a>
+      <a href="rebates.html">Rebates & Moving</a>
+      <a href="calculator.html">Calculators</a>
+      <details class="nav-cities nav-guides">
+        <summary>Guides</summary>
+        <div class="cities-menu guides-menu"><div><a href="utilities.html">Utilities guide</a><a href="moving-checklist.html">Moving checklist</a><a href="apply-checklist.html">Before you apply</a></div></div>
+      </details>
+      <details class="nav-cities">
+        <summary>Cities</summary>
+        <div class="cities-menu">
+          <div><h4>Dallas area</h4><a href="dallas.html">Dallas</a><a href="irving.html">Irving</a><a href="garland.html">Garland</a></div>
+          <div><h4>North of Dallas</h4><a href="frisco.html">Frisco</a><a href="mckinney.html">McKinney</a><a href="prosper.html">Prosper</a><a href="melissa.html">Melissa</a><a href="denton.html">Denton</a><a href="lewisville.html">Lewisville</a></div>
+          <div><h4>Fort Worth area</h4><a href="fort-worth.html">Fort Worth</a><a href="arlington.html">Arlington</a></div>
+          <div><h4>Elsewhere in Texas</h4><a href="houston.html">Houston</a><a href="san-antonio.html">San Antonio</a><a href="austin.html">Austin</a></div>
+        </div>
+      </details>
+      <a class="nav-phone" href="tel:+12145482574">214-548-2574</a>
+      <a class="btn" href="get-started.html">Get my list</a>
+    </nav>
+  </div>
+  <script>
+    (function () {
+      var ds = document.querySelectorAll(".nav-cities");
+      ds.forEach(function (d) { d.addEventListener("toggle", function () { if (d.open) ds.forEach(function (o) { if (o !== d) o.open = false; }); }); });
+      document.addEventListener("click", function (e) { ds.forEach(function (d) { if (d.open && !d.contains(e.target)) d.open = false; }); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") ds.forEach(function (d) { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+    })();
+  </script>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Which neighborhood fits you?</h1>
+      <p>Every part of Texas has its own pace. Pick your vibe and we&rsquo;ll wrangle up places to match.</p>
+      <a class="btn btn-big" href="get-started.html">Help me choose</a>
+    </div>
+    <img class="hero-art" src="images/city-skyline.svg" alt="Illustration of a city skyline" width="540" height="440">
+  </div>
+</section>
+
+<nav class="jump" aria-label="Jump to a city"><div class="wrap"><a href="#dallas">Dallas &amp; suburbs</a><a href="#fort-worth">Fort Worth</a><a href="#houston">Houston</a><a href="#san-antonio">San Antonio</a><a href="#austin">Austin</a></div></nav>
+
+<section class="section section-tint" id="dallas">
+  <div class="wrap">
+    <div class="section-head split">
+      <div><h2>Dallas &amp; suburbs</h2></div>
+      <a class="btn btn-ghost" href="dallas.html">See Dallas listings</a>
+    </div>
+    <div class="hoods">
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Uptown">
+          <h3>Uptown</h3><p>Walkable streets, patios and the McKinney Avenue trolley</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Deep%20Ellum">
+          <h3>Deep Ellum</h3><p>Live music, murals and late nights</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Bishop%20Arts">
+          <h3>Bishop Arts</h3><p>Indie shops and local eats in Oak Cliff</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Knox-Henderson">
+          <h3>Knox-Henderson</h3><p>Boutiques, brunch and quick Katy Trail access</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Lower%20Greenville">
+          <h3>Lower Greenville</h3><p>Lively bars and neighborhood restaurants</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Lake%20Highlands">
+          <h3>Lake Highlands</h3><p>Quieter streets near White Rock Lake</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Plano">
+          <h3>Plano</h3><p>Suburban calm close to Legacy West jobs</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Frisco">
+          <h3>Frisco</h3><p>Newer communities and plenty to do</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Garland">
+          <h3>Garland</h3><p>Budget-friendly with lake access nearby</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=dallas&amp;hood=Rowlett">
+          <h3>Rowlett</h3><p>Lakeside living with a DART rail stop</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="fort-worth">
+  <div class="wrap">
+    <div class="section-head split">
+      <div><h2>Fort Worth</h2></div>
+      <a class="btn btn-ghost" href="fort-worth.html">See Fort Worth listings</a>
+    </div>
+    <div class="hoods">
+        <a class="hood" href="get-started.html?city=fort-worth&amp;hood=Near%20Southside">
+          <h3>Near Southside</h3><p>Magnolia Avenue&rsquo;s local food and coffee</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=fort-worth&amp;hood=West%207th">
+          <h3>West 7th</h3><p>Restaurants and nightlife by the Cultural District</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=fort-worth&amp;hood=Downtown">
+          <h3>Downtown</h3><p>City living around Sundance Square</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=fort-worth&amp;hood=TCU%20area">
+          <h3>TCU area</h3><p>Close to campus with a college-town feel</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=fort-worth&amp;hood=Clearfork">
+          <h3>Clearfork</h3><p>Upscale shops beside the Trinity Trails</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=fort-worth&amp;hood=Alliance">
+          <h3>Alliance</h3><p>Newer homes up north near big employers</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="houston">
+  <div class="wrap">
+    <div class="section-head split">
+      <div><h2>Houston</h2></div>
+      <a class="btn btn-ghost" href="houston.html">See Houston listings</a>
+    </div>
+    <div class="hoods">
+        <a class="hood" href="get-started.html?city=houston&amp;hood=Montrose">
+          <h3>Montrose</h3><p>Artsy, eclectic and full of character</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=houston&amp;hood=The%20Heights">
+          <h3>The Heights</h3><p>Historic charm and hike-and-bike trails</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=houston&amp;hood=Midtown">
+          <h3>Midtown</h3><p>Nightlife with light rail at your door</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=houston&amp;hood=Galleria%20/%20Uptown">
+          <h3>Galleria / Uptown</h3><p>High-rises, shopping and polish</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=houston&amp;hood=EaDo">
+          <h3>EaDo</h3><p>Breweries and game days near the stadiums</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=houston&amp;hood=Medical%20Center">
+          <h3>Medical Center</h3><p>A short trip to the Texas Medical Center</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=houston&amp;hood=Memorial">
+          <h3>Memorial</h3><p>Leafy streets near Memorial Park</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=houston&amp;hood=Energy%20Corridor">
+          <h3>Energy Corridor</h3><p>West-side living near major employers</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="san-antonio">
+  <div class="wrap">
+    <div class="section-head split">
+      <div><h2>San Antonio</h2></div>
+      <a class="btn btn-ghost" href="san-antonio.html">See San Antonio listings</a>
+    </div>
+    <div class="hoods">
+        <a class="hood" href="get-started.html?city=san-antonio&amp;hood=Pearl%20District">
+          <h3>Pearl District</h3><p>Food halls and the River Walk&rsquo;s north end</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=san-antonio&amp;hood=Downtown">
+          <h3>Downtown</h3><p>River Walk views and city energy</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=san-antonio&amp;hood=Southtown%20/%20King%20William">
+          <h3>Southtown / King William</h3><p>Historic homes and art galleries</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=san-antonio&amp;hood=Alamo%20Heights">
+          <h3>Alamo Heights</h3><p>Established, tree-lined and central</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=san-antonio&amp;hood=Medical%20Center">
+          <h3>Medical Center</h3><p>Close to hospitals and UTSA</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=san-antonio&amp;hood=Stone%20Oak">
+          <h3>Stone Oak</h3><p>Newer communities on the north side</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" id="austin">
+  <div class="wrap">
+    <div class="section-head split">
+      <div><h2>Austin</h2></div>
+      <a class="btn btn-ghost" href="austin.html">See Austin listings</a>
+    </div>
+    <div class="hoods">
+        <a class="hood" href="get-started.html?city=austin&amp;hood=Downtown">
+          <h3>Downtown</h3><p>High-rise living by Lady Bird Lake</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=austin&amp;hood=South%20Congress">
+          <h3>South Congress</h3><p>Shops, music and skyline views</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=austin&amp;hood=East%20Austin">
+          <h3>East Austin</h3><p>Food trucks, coffee and creative spaces</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=austin&amp;hood=The%20Domain">
+          <h3>The Domain</h3><p>Shopping and tech offices up north</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=austin&amp;hood=Mueller">
+          <h3>Mueller</h3><p>Parks, trails and a planned-community feel</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=austin&amp;hood=Zilker">
+          <h3>Zilker</h3><p>Barton Springs and the greenbelt nearby</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=austin&amp;hood=Riverside">
+          <h3>Riverside</h3><p>Closer-in rents just south of downtown</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+        <a class="hood" href="get-started.html?city=austin&amp;hood=Round%20Rock%20/%20Cedar%20Park">
+          <h3>Round Rock / Cedar Park</h3><p>Suburban space with easy commutes north</p><span class="hood-link">Wrangle me a list here</span>
+        </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="not-sure">
+  <div class="wrap">
+    <div class="strip">
+      <p>Not sure where to hang your hat? Tell us where you work and what you love. We&rsquo;ll rope in the right neighborhoods.</p>
+      <a class="btn" href="get-started.html">Help me choose</a>
+    </div>
+  </div>
+</section>
+<section class="section section-tint" id="contact">
+  <div class="wrap contact">
+    <div class="contact-intro">
+      <h2>Questions about an area?</h2>
+      <p>We know these neighborhoods street by street. Ask us anything, 100% free.</p>
+      <ul class="contact-ways">
+        <li><a href="tel:+12145482574"><img src="images/icon-phone.svg" alt=""><span>Call or text 214-548-2574</span></a></li>
+        <li><a href="mailto:ryan@aptwrangler.com"><img src="images/icon-chat.svg" alt=""><span>ryan@aptwrangler.com</span></a></li>
+      </ul>
+      <p class="follow-label">Follow along for new specials and tours</p>
+      <div class="social"><a href="https://www.youtube.com/@ApartmentWrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5 L15 12 L10 14.5 Z" fill="currentColor"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/apartment.wrangler/" target="_blank" rel="noopener" aria-label="Apartment Wrangler on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".9" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@apartment.wrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9.5 A4.2 4.2 0 1 0 13.5 13.6 V4 Q14.5 8 18.5 8.5"/></svg><span>TikTok</span></a></div>
+    </div>
+    <div class="quote-card">
+      <img src="images/char-hat.svg" alt="" width="120" height="120">
+      <h3>Get your free short list.</h3>
+      <p>Answer a few quick questions. It takes about a minute.</p>
+      <a class="btn btn-big" href="get-started.html">Start wranglin'</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo-apt-wrangler-light.png" alt="Apt Wrangler" width="545" height="480">
+        <p class="footer-tag">Wranglin' up the best apartment deals in Texas.</p>
+        <div class="social social-footer"><a href="https://www.youtube.com/@ApartmentWrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5 L15 12 L10 14.5 Z" fill="currentColor"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/apartment.wrangler/" target="_blank" rel="noopener" aria-label="Apartment Wrangler on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".9" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@apartment.wrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9.5 A4.2 4.2 0 1 0 13.5 13.6 V4 Q14.5 8 18.5 8.5"/></svg><span>TikTok</span></a></div>
+      </div>
+      <div>
+        <h3>Cities we serve</h3>
+        <ul>
+          <li><a href="dallas.html">Dallas</a></li>
+          <li><a href="irving.html">Irving</a></li>
+          <li><a href="garland.html">Garland</a></li>
+          <li><a href="frisco.html">Frisco</a></li>
+          <li><a href="mckinney.html">McKinney</a></li>
+          <li><a href="prosper.html">Prosper</a></li>
+          <li><a href="melissa.html">Melissa</a></li>
+          <li><a href="denton.html">Denton</a></li>
+          <li><a href="lewisville.html">Lewisville</a></li>
+          <li><a href="fort-worth.html">Fort Worth</a></li>
+          <li><a href="arlington.html">Arlington</a></li>
+          <li><a href="houston.html">Houston</a></li>
+          <li><a href="san-antonio.html">San Antonio</a></li>
+          <li><a href="austin.html">Austin</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Get in touch</h3>
+        <ul>
+          <li><a href="tel:+12145482574">214-548-2574</a></li>
+          <li><a href="mailto:ryan@aptwrangler.com">ryan@aptwrangler.com</a></li>
+          <li>Based in Dallas, Texas</li>
+          <li><a href="rebates.html">Rebates &amp; moving</a></li>
+          <li><a href="utilities.html">Utilities guide</a></li>
+          <li><a href="moving-checklist.html">Moving checklist</a></li>
+          <li><a href="apply-checklist.html">Before you apply</a></li>
+          <li><a href="get-started.html">Get my apartment list</a></li>
+          <li><a href="neighborhoods.html">Neighborhoods</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Ryan Carter, licensed sales agent (TREC #841942), sponsored by Central Metro Realty L.L.C. (TREC #588680).</p>
+      <div class="trec">
+        <a href="docs/information-about-brokerage-services.pdf" target="_blank" rel="noopener">Texas Real Estate Commission Information About Brokerage Services</a>
+        <a href="https://www.trec.texas.gov/forms/consumer-protection-notice" target="_blank" rel="noopener">Texas Real Estate Commission Consumer Protection Notice</a>
+      </div>
+      <p>Equal Housing Opportunity. &copy; 2026 Apartment Wrangler. Listings shown are examples; availability and pricing change often.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-label="Illustration of a moving truck with boxes">
+<circle cx="250" cy="150" r="140" fill="#F4E8D4"/>
+<rect x="30" y="262" width="440" height="6" rx="3" fill="#2F3431"/>
+<rect x="60" y="120" width="220" height="130" rx="8" fill="#FBF8F2" stroke="#2F3431" stroke-width="6"/>
+<path d="M280 160 L350 160 L390 205 L390 250 L280 250 Z" fill="#2F3431"/>
+<path d="M296 174 L342 174 L368 204 L296 204 Z" fill="#F4E8D4"/>
+<circle cx="120" cy="252" r="22" fill="#2F3431"/><circle cx="120" cy="252" r="9" fill="#E4CCA6"/>
+<circle cx="340" cy="252" r="22" fill="#2F3431"/><circle cx="340" cy="252" r="9" fill="#E4CCA6"/>
+<rect x="110" y="150" width="56" height="48" rx="3" fill="#E4CCA6" stroke="#2F3431" stroke-width="3"/>
+<path d="M110 166 H166" stroke="#2F3431" stroke-width="3"/>
+<rect x="176" y="168" width="56" height="48" rx="3" fill="#B07E52" stroke="#2F3431" stroke-width="3"/>
+<path d="M176 184 H232" stroke="#2F3431" stroke-width="3"/>
+<rect x="400" y="206" width="44" height="40" rx="3" fill="#E4CCA6" stroke="#2F3431" stroke-width="3"/>
+<rect x="404" y="168" width="36" height="34" rx="3" fill="#B07E52" stroke="#2F3431" stroke-width="3"/>
+</svg>

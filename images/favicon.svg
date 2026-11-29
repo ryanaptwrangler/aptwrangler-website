@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="26" fill="#F4E8D4"/><g transform="translate(-3 4) scale(1.05)">
+    <defs><mask id="starm-34"><rect x="0" y="0" width="120" height="100" fill="#fff"/><path d="M60 33 L62.6 39.4 L69.5 39.9 L64.2 44.3 L65.9 51 L60 47.3 L54.1 51 L55.8 44.3 L50.5 39.9 L57.4 39.4 Z" fill="#000"/></mask></defs>
+    <path d="M38 64 C37 47 40 29 50 22.5 C55 19.5 56.5 27 60 27 C63.5 27 65 19.5 70 22.5 C80 29 83 47 82 64 Z" fill="#4D260C" mask="url(#starm-34)"/>
+    <path d="M5 45 C13 64 40 72 60 72 C80 72 107 64 115 45 C104 56 84 61.5 60 61.5 C36 61.5 16 56 5 45 Z" fill="#4D260C"/>
+    <path d="M88 79 C104 81 106 91 84 94 C66 96.5 40 96.5 26 93 C10 89 16 80 34 78.5 C52 77 76 77 92 80.5 C101 82.5 108 82 114 76" fill="none" stroke="#B07E52" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
