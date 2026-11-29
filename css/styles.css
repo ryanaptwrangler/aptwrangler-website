@@ -719,8 +719,9 @@ html { scroll-padding-top: 170px; }
 .meet-mission { margin: 0 auto; max-width: 46rem; text-align: center; }
 .meet-mission p { font-family: var(--display); font-size: clamp(1.6rem, 3.2vw, 2.4rem); line-height: 1.25; color: var(--sage-deep); text-wrap: balance; }
 .meet-mission footer { margin-top: 1.2rem; font-weight: 600; color: var(--ink-soft); }
+@media (max-width: 640px) { .meet-grid .meet-photo-main { justify-self: center; max-width: 380px; transform: none; } }
 @media (max-width: 860px) {
-  .meet-grid, .meet-family { grid-template-columns: 1fr; }
+  .meet-family { grid-template-columns: 1fr; }
   .meet-photo-main, .meet-family .meet-photo { justify-self: center; max-width: 380px; transform: none; }
   .meet-family .meet-photo { order: 2; }
 }
@@ -739,3 +740,19 @@ html { scroll-padding-top: 170px; }
 @media (prefers-reduced-motion: reduce) { .steps-rich li { transition: none; } .steps-rich li:hover { transform: none; } }
 @media (max-width: 1000px) { .steps-rich { gap: 1.4rem; } }
 @media (max-width: 760px) { .steps.steps-rich:not(.steps-3) { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; } }
+/* meet page: photo beside intro + story */
+.meet-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); grid-template-areas: "intro photo" "more photo"; align-items: start; row-gap: 0; }
+.meet-intro { grid-area: intro; }
+.meet-more { grid-area: more; }
+.meet-grid .meet-photo-main { grid-area: photo; align-self: center; position: sticky; top: 120px; }
+.meet-more h2 { margin-top: .4rem; }
+.meet-more p { font-size: 1.12rem; line-height: 1.7; color: var(--ink-soft); margin-top: 1rem; max-width: 38rem; }
+.meet-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin-top: 2rem; }
+.meet-facts { margin-bottom: 2.6rem; }
+.meet-facts li { align-content: start; }
+@media (max-width: 1000px) { .meet-grid { column-gap: 2rem; } .meet-facts { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .meet-grid { grid-template-columns: 1fr; grid-template-areas: "intro" "photo" "more"; row-gap: 2rem; }
+  .meet-grid .meet-photo-main { position: static; }
+  .meet-facts { margin-bottom: 0; }
+}
