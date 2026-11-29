@@ -756,3 +756,4 @@ html { scroll-padding-top: 170px; }
   .meet-grid .meet-photo-main { position: static; }
   .meet-facts { margin-bottom: 0; }
 }
+.meet-intro .meet-lede { margin-bottom: 0; } .meet-more > p:first-child { margin-top: 1.2rem; }
