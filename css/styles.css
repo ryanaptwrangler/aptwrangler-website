@@ -769,7 +769,7 @@ html { scroll-padding-top: 170px; }
 .photo-hero-title { margin: 0 auto; text-align: center; color: #FAF7F1; font: 800 clamp(3.4rem, 11.5vw, 11.5rem)/.88 "Plus Jakarta Sans", var(--body); letter-spacing: -0.045em; max-width: none; text-wrap: balance; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; text-shadow: 0 2px 24px rgba(62, 36, 18, .22); }
 .photo-hero-title span { display: inline-block; }
 .photo-hero-bar { background: rgba(255, 255, 255, .96); border-radius: 999px; padding: .55rem .55rem .55rem clamp(1.1rem, 2.4vw, 1.9rem); display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; box-shadow: 0 12px 32px rgba(20, 22, 40, .16); }
-.photo-hero-tag { margin: 0; color: var(--charcoal); font-size: clamp(.98rem, 1.35vw, 1.15rem); line-height: 1.4; max-width: 30em; }
+.photo-hero-tag { text-wrap: balance; margin: 0; color: var(--charcoal); font-size: clamp(.98rem, 1.35vw, 1.15rem); line-height: 1.4; max-width: 30em; }
 .photo-hero-actions { display: flex; flex: none; }
 .photo-hero-actions .btn { padding: 1rem 1.6rem; white-space: nowrap; }
 .photo-hero .btn:focus-visible { outline: 3px solid var(--sage); outline-offset: 3px; }
