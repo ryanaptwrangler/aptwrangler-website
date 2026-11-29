@@ -795,3 +795,10 @@ html { scroll-padding-top: 170px; }
 .city-chips a:hover { background: var(--sage-deep); border-color: var(--sage-deep); color: var(--warm); }
 .city-chips a:focus-visible { outline: 3px solid var(--sage); outline-offset: 2px; }
 @media (max-width: 640px) { .city-chips { flex-direction: column; align-items: flex-start; } }
+
+/* ---------- Mobile touch targets ---------- */
+@media (max-width: 760px) {
+  .calc-more { min-height: 44px; padding-top: .7rem; padding-bottom: .7rem; }
+  .card-link, .text-link { display: inline-block; padding-top: .7rem; padding-bottom: .7rem; }
+  .calc-copy-box { font-size: 16px; }
+}
