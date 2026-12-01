@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" role="img" aria-label="Illustration of a Texas longhorn">
+<circle cx="250" cy="160" r="140" fill="#F4E8D4"/>
+<path d="M212 102 C168 82 112 92 72 82 C56 78 46 68 40 52 C46 76 62 90 90 96 C132 104 178 118 226 140 Z" fill="#FBF8F2" stroke="#2F3431" stroke-width="6" stroke-linejoin="round"/>
+<path d="M 288 102 C 332 82 388 92 428 82 C 444 78 454 68 460 52 C 454 76 438 90 410 96 C 368 104 322 118 274 140 Z" fill="#FBF8F2" stroke="#2F3431" stroke-width="6" stroke-linejoin="round"/>
+<path d="M208 134 C184 122 158 124 144 138 C160 152 188 152 210 146 Z" fill="#E4CCA6" stroke="#2F3431" stroke-width="6" stroke-linejoin="round"/>
+<path d="M 292 134 C 316 122 342 124 356 138 C 340 152 312 152 290 146 Z" fill="#E4CCA6" stroke="#2F3431" stroke-width="6" stroke-linejoin="round"/>
+<path d="M200 112 C204 100 296 100 300 112 C304 150 292 192 284 226 C278 250 266 262 250 262 C234 262 222 250 216 226 C208 192 196 150 200 112 Z" fill="#FBF8F2" stroke="#2F3431" stroke-width="6" stroke-linejoin="round"/>
+<path d="M270 124 C288 120 298 132 294 146 C288 154 274 150 268 140 C265 133 266 127 270 124 Z" fill="#B07E52"/>
+<path d="M220 112 C220 96 238 96 242 106 C246 92 266 94 264 108 C276 102 286 112 280 122 C264 114 240 114 220 124 Z" fill="#4D260C"/>
+<ellipse cx="226" cy="168" rx="6.5" ry="8.5" fill="#2F3431"/><ellipse cx="274" cy="168" rx="6.5" ry="8.5" fill="#2F3431"/>
+<circle cx="228" cy="165" r="2" fill="#FBF8F2"/><circle cx="276" cy="165" r="2" fill="#FBF8F2"/>
+<path d="M214 154 Q224 148 234 152 M266 152 Q276 148 286 154" fill="none" stroke="#2F3431" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="250" cy="246" rx="36" ry="24" fill="#E4CCA6" stroke="#2F3431" stroke-width="5"/>
+<ellipse cx="237" cy="246" rx="5" ry="7" fill="#4D260C"/><ellipse cx="263" cy="246" rx="5" ry="7" fill="#4D260C"/>
+</svg>
