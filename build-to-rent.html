@@ -23,6 +23,8 @@
 .btr-area > p { color: var(--ink-soft); margin-bottom: 1rem; }
 .btr-area ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .btr-area li { font-weight: 600; padding: .45rem .95rem; border-radius: 999px; border: 1.5px solid var(--line); background: var(--warm); }
+.btr-card .card-photos { position: relative; }
+.btr-card .card-tag { z-index: 2; }
 .btr-card ul { margin: .7rem 0 .9rem 1.1rem; color: var(--ink-soft); display: grid; gap: .2rem; }
 .btr-area li a { color: var(--sage-deep); text-decoration-color: var(--sage); text-underline-offset: 3px; }
 @media (max-width: 900px) { .btr-areas { grid-template-columns: 1fr; } }
@@ -192,7 +194,7 @@
     <div class="section-head"><h2>Build-to-rent homes we like right now</h2><p>A few communities our clients are touring. Pricing changes often, and many offer move-in specials. Ask us for today's numbers.</p></div>
     <div class="listings">
       <article class="card btr-card">
-        <div class="card-img"><img src="images/prop-house.svg" alt="" loading="lazy" width="400" height="260"><span class="card-tag">BTR-01</span></div>
+        <div class="card-photos" data-sprite="images/btr/s-01.jpg"><div class="ph-track" tabindex="0" aria-label="Photos for BTR-01"><div class="ph" role="img" aria-label="Photo 1 of 5" style="background-size:500% 100%;background-position:0.0% 0"></div><div class="ph" role="img" aria-label="Photo 2 of 5" style="background-size:500% 100%;background-position:25.0% 0"></div><div class="ph" role="img" aria-label="Photo 3 of 5" style="background-size:500% 100%;background-position:50.0% 0"></div><div class="ph" role="img" aria-label="Photo 4 of 5" style="background-size:500% 100%;background-position:75.0% 0"></div><div class="ph" role="img" aria-label="Photo 5 of 5" style="background-size:500% 100%;background-position:100.0% 0"></div></div><button type="button" class="ph-prev" aria-label="Previous photo">&lsaquo;</button><button type="button" class="ph-next" aria-label="Next photo">&rsaquo;</button><span class="ph-count" aria-hidden="true">1 / 5</span><span class="card-tag">BTR-01</span></div>
         <div class="card-body">
           <h3>Houses and townhomes</h3>
           <p class="card-where">Princeton, Collin County</p>
@@ -202,7 +204,7 @@
         </div>
       </article>
       <article class="card btr-card">
-        <div class="card-img"><img src="images/prop-townhome.svg" alt="" loading="lazy" width="400" height="260"><span class="card-tag">BTR-02</span></div>
+        <div class="card-photos" data-sprite="images/btr/s-02.jpg"><div class="ph-track" tabindex="0" aria-label="Photos for BTR-02"><div class="ph" role="img" aria-label="Photo 1 of 6" style="background-size:600% 100%;background-position:0.0% 0"></div><div class="ph" role="img" aria-label="Photo 2 of 6" style="background-size:600% 100%;background-position:20.0% 0"></div><div class="ph" role="img" aria-label="Photo 3 of 6" style="background-size:600% 100%;background-position:40.0% 0"></div><div class="ph" role="img" aria-label="Photo 4 of 6" style="background-size:600% 100%;background-position:60.0% 0"></div><div class="ph" role="img" aria-label="Photo 5 of 6" style="background-size:600% 100%;background-position:80.0% 0"></div><div class="ph" role="img" aria-label="Photo 6 of 6" style="background-size:600% 100%;background-position:100.0% 0"></div></div><button type="button" class="ph-prev" aria-label="Previous photo">&lsaquo;</button><button type="button" class="ph-next" aria-label="Next photo">&rsaquo;</button><span class="ph-count" aria-hidden="true">1 / 6</span><span class="card-tag">BTR-02</span></div>
         <div class="card-body">
           <h3>Houses and townhomes</h3>
           <p class="card-where">Rowlett, east of Dallas</p>
@@ -212,7 +214,7 @@
         </div>
       </article>
       <article class="card btr-card">
-        <div class="card-img"><img src="images/prop-house.svg" alt="" loading="lazy" width="400" height="260"><span class="card-tag">BTR-03</span></div>
+        <div class="card-photos" data-sprite="images/btr/s-03.jpg"><div class="ph-track" tabindex="0" aria-label="Photos for BTR-03"><div class="ph" role="img" aria-label="Photo 1 of 6" style="background-size:600% 100%;background-position:0.0% 0"></div><div class="ph" role="img" aria-label="Photo 2 of 6" style="background-size:600% 100%;background-position:20.0% 0"></div><div class="ph" role="img" aria-label="Photo 3 of 6" style="background-size:600% 100%;background-position:40.0% 0"></div><div class="ph" role="img" aria-label="Photo 4 of 6" style="background-size:600% 100%;background-position:60.0% 0"></div><div class="ph" role="img" aria-label="Photo 5 of 6" style="background-size:600% 100%;background-position:80.0% 0"></div><div class="ph" role="img" aria-label="Photo 6 of 6" style="background-size:600% 100%;background-position:100.0% 0"></div></div><button type="button" class="ph-prev" aria-label="Previous photo">&lsaquo;</button><button type="button" class="ph-next" aria-label="Next photo">&rsaquo;</button><span class="ph-count" aria-hidden="true">1 / 6</span><span class="card-tag">BTR-03</span></div>
         <div class="card-body">
           <h3>Gated cottage community</h3>
           <p class="card-where">Celina, Collin County</p>
@@ -222,11 +224,11 @@
         </div>
       </article>
       <article class="card btr-card">
-        <div class="card-img"><img src="images/prop-house.svg" alt="" loading="lazy" width="400" height="260"><span class="card-tag">BTR-04</span></div>
+        <div class="card-photos" data-sprite="images/arl/s-08.jpg"><div class="ph-track" tabindex="0" aria-label="Photos for BTR-04"><div class="ph" role="img" aria-label="Photo 1 of 6" style="background-size:600% 100%;background-position:0.0% 0"></div><div class="ph" role="img" aria-label="Photo 2 of 6" style="background-size:600% 100%;background-position:20.0% 0"></div><div class="ph" role="img" aria-label="Photo 3 of 6" style="background-size:600% 100%;background-position:40.0% 0"></div><div class="ph" role="img" aria-label="Photo 4 of 6" style="background-size:600% 100%;background-position:60.0% 0"></div><div class="ph" role="img" aria-label="Photo 5 of 6" style="background-size:600% 100%;background-position:80.0% 0"></div><div class="ph" role="img" aria-label="Photo 6 of 6" style="background-size:600% 100%;background-position:100.0% 0"></div></div><button type="button" class="ph-prev" aria-label="Previous photo">&lsaquo;</button><button type="button" class="ph-next" aria-label="Next photo">&rsaquo;</button><span class="ph-count" aria-hidden="true">1 / 6</span><span class="card-tag">BTR-04</span></div>
         <div class="card-body">
           <h3>Houses and apartments</h3>
           <p class="card-where">South Arlington</p>
-          <p class="card-facts"><span>Call us for current pricing</span><span>1 to 3 beds</span></p>
+          <p class="card-facts"><span>About $1,550 to $2,650/mo</span><span>1 to 3 beds</span></p>
           <ul><li>Private yards with the single-family homes</li><li>Two pools, pickleball, putting green and co-working space</li><li>Dog park and pet spa</li><li>Full-size washer and dryer in every home</li></ul>
           <a class="card-link" href="get-started.html?city=dallas&amp;hood=South%20Arlington%20build-to-rent%2C%20listing%20BTR-04" rel="nofollow">Ask about this community</a>
         </div>
@@ -333,5 +335,30 @@
     </div>
   </div>
 </footer>
+<script>
+(function () {
+  var boxes = document.querySelectorAll(".card-photos[data-sprite]");
+  function load(box) {
+    var url = box.getAttribute("data-sprite"); if (!url) return;
+    box.removeAttribute("data-sprite");
+    box.querySelectorAll(".ph").forEach(function (p) { p.style.backgroundImage = "url(" + url + ")"; });
+  }
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { load(e.target); io.unobserve(e.target); } });
+    }, { rootMargin: "600px 0px" });
+    boxes.forEach(function (b) { io.observe(b); });
+  } else { boxes.forEach(load); }
+  document.querySelectorAll(".card-photos").forEach(function (box) {
+    var track = box.querySelector(".ph-track"), count = box.querySelector(".ph-count"), n = track.children.length;
+    function go(d) { track.scrollBy({ left: d * track.clientWidth, behavior: "smooth" }); }
+    box.querySelector(".ph-prev").addEventListener("click", function () { go(-1); });
+    box.querySelector(".ph-next").addEventListener("click", function () { go(1); });
+    track.addEventListener("scroll", function () {
+      count.textContent = (Math.round(track.scrollLeft / track.clientWidth) + 1) + " / " + n;
+    }, { passive: true });
+  });
+})();
+</script>
 </body>
 </html>
