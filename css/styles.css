@@ -828,3 +828,4 @@ html { scroll-padding-top: 170px; }
 .city-browse a:hover { border-color: var(--sage-deep); }
 @media (max-width: 980px) { .city-browse { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .city-browse { grid-template-columns: 1fr; } }
+@media (max-width: 960px) { .quick .q-btr { display: none; } }
