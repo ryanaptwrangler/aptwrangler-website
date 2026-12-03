@@ -23,6 +23,7 @@
 .btr-area > p { color: var(--ink-soft); margin-bottom: 1rem; }
 .btr-area ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .btr-area li { font-weight: 600; padding: .45rem .95rem; border-radius: 999px; border: 1.5px solid var(--line); background: var(--warm); }
+.btr-card ul { margin: .7rem 0 .9rem 1.1rem; color: var(--ink-soft); display: grid; gap: .2rem; }
 .btr-area li a { color: var(--sage-deep); text-decoration-color: var(--sage); text-underline-offset: 3px; }
 @media (max-width: 900px) { .btr-areas { grid-template-columns: 1fr; } }
 </style>
@@ -55,8 +56,8 @@
       <a href="calculator.html">Calculators</a>
       <a href="meet-your-locator.html">Meet your locator</a>
       <details class="nav-cities nav-guides">
-        <summary>Guides</summary>
-        <div class="cities-menu guides-menu"><div><a href="utilities.html">Utilities guide</a><a href="moving-checklist.html">Moving checklist</a><a href="apply-checklist.html">Before you apply</a></div></div>
+        <summary class="is-current">Guides</summary>
+        <div class="cities-menu guides-menu"><div><a href="utilities.html">Utilities guide</a><a href="moving-checklist.html">Moving checklist</a><a href="apply-checklist.html">Before you apply</a><a href="build-to-rent.html" aria-current="page">Build-to-rent homes</a></div></div>
       </details>
       <a class="nav-phone" href="tel:+12145482574">214-548-2574</a>
       <a class="btn" href="get-started.html">Get my list</a>
@@ -174,7 +175,7 @@
       <div class="btr-area">
         <h3>Dallas and the south and east sides</h3>
         <p>Closer-in options plus growing towns along I-20, I-45 and US-80.</p>
-        <ul><li><a href="dallas.html">Dallas</a></li><li><a href="garland.html">Garland</a></li><li>Grand Prairie</li><li>Cedar Hill</li><li>Waxahachie</li><li>Forney</li></ul>
+        <ul><li><a href="dallas.html">Dallas</a></li><li><a href="garland.html">Garland</a></li><li>Rowlett</li><li>Grand Prairie</li><li>Cedar Hill</li><li>Waxahachie</li><li>Forney</li></ul>
       </div>
       <div class="btr-area">
         <h3>Fort Worth and the west side</h3>
@@ -186,7 +187,55 @@
   </div>
 </section>
 
-<section class="section section-tint" id="btr-questions">
+<section class="section section-tint" id="featured">
+  <div class="wrap">
+    <div class="section-head"><h2>Build-to-rent homes we like right now</h2><p>A few communities our clients are touring. Pricing changes often, and many offer move-in specials. Ask us for today's numbers.</p></div>
+    <div class="listings">
+      <article class="card btr-card">
+        <div class="card-img"><img src="images/prop-house.svg" alt="" loading="lazy" width="400" height="260"><span class="card-tag">BTR-01</span></div>
+        <div class="card-body">
+          <h3>Houses and townhomes</h3>
+          <p class="card-where">Princeton, Collin County</p>
+          <p class="card-facts"><span>About $1,800 to $2,900/mo</span><span>2 to 4 beds, about 1,200 to 2,000 sq ft</span></p>
+          <ul><li>Attached garages on many homes</li><li>Pool, fitness center, clubhouse and playground</li><li>Pet play area and EV charging</li><li>Opened in 2024</li></ul>
+          <a class="card-link" href="get-started.html?city=dallas&amp;hood=Princeton%20build-to-rent%2C%20listing%20BTR-01" rel="nofollow">Ask about this community</a>
+        </div>
+      </article>
+      <article class="card btr-card">
+        <div class="card-img"><img src="images/prop-townhome.svg" alt="" loading="lazy" width="400" height="260"><span class="card-tag">BTR-02</span></div>
+        <div class="card-body">
+          <h3>Houses and townhomes</h3>
+          <p class="card-where">Rowlett, east of Dallas</p>
+          <p class="card-facts"><span>About $1,800 to $3,100/mo</span><span>1 to 6 beds, from about 550 sq ft</span></p>
+          <ul><li>Wide range of sizes, from 1-bed cottages to big family homes</li><li>Popular 4-bed, 2.5-bath townhome plan</li><li>Walkable layout</li><li>Opened in 2025</li></ul>
+          <a class="card-link" href="get-started.html?city=dallas&amp;hood=Rowlett%20build-to-rent%2C%20listing%20BTR-02" rel="nofollow">Ask about this community</a>
+        </div>
+      </article>
+      <article class="card btr-card">
+        <div class="card-img"><img src="images/prop-house.svg" alt="" loading="lazy" width="400" height="260"><span class="card-tag">BTR-03</span></div>
+        <div class="card-body">
+          <h3>Gated cottage community</h3>
+          <p class="card-where">Celina, Collin County</p>
+          <p class="card-facts"><span>About $1,100 to $2,400/mo</span><span>Studio to 3 beds</span></p>
+          <ul><li>Gated community</li><li>Pool, fitness center and walking trails</li><li>Pet play area. Up to 2 pets, no breed limits</li><li>Great for downsizers and first-time renters</li></ul>
+          <a class="card-link" href="get-started.html?city=dallas&amp;hood=Celina%20build-to-rent%2C%20listing%20BTR-03" rel="nofollow">Ask about this community</a>
+        </div>
+      </article>
+      <article class="card btr-card">
+        <div class="card-img"><img src="images/prop-house.svg" alt="" loading="lazy" width="400" height="260"><span class="card-tag">BTR-04</span></div>
+        <div class="card-body">
+          <h3>Houses and apartments</h3>
+          <p class="card-where">South Arlington</p>
+          <p class="card-facts"><span>Call us for current pricing</span><span>1 to 3 beds</span></p>
+          <ul><li>Private yards with the single-family homes</li><li>Two pools, pickleball, putting green and co-working space</li><li>Dog park and pet spa</li><li>Full-size washer and dryer in every home</li></ul>
+          <a class="card-link" href="get-started.html?city=dallas&amp;hood=South%20Arlington%20build-to-rent%2C%20listing%20BTR-04" rel="nofollow">Ask about this community</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="btr-questions">
   <div class="wrap faq-wrap">
     <h2>Common questions</h2>
     <div class="faq">
@@ -267,6 +316,7 @@
           <li><a href="utilities.html">Utilities guide</a></li>
           <li><a href="moving-checklist.html">Moving checklist</a></li>
           <li><a href="apply-checklist.html">Before you apply</a></li>
+          <li><a href="build-to-rent.html">Build-to-rent homes</a></li>
           <li><a href="get-started.html">Get my apartment list</a></li>
           <li><a href="neighborhoods.html">Neighborhoods</a></li>
           <li><a href="meet-your-locator.html">Meet your locator</a></li>
