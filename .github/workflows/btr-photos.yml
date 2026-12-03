@@ -1,0 +1,18 @@
+name: btr-photos
+on:
+  push:
+    branches: [btr-photos]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow && python tools-ci/btr_photos.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add images/btr
+          git commit -m "BTR photo strips"
+          git push
