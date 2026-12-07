@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your apartment list from Ryan | Apartment Wrangler</title>
+<link rel="icon" href="../images/favicon.svg">
+<style>
+@font-face{font-family:"Zilla Slab";src:url("../fonts/zilla-slab-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-500-normal.woff2") format("woff2");font-weight:500}
+:root{--warm:#FBF8F2;--sage:#B07E52;--deep:#4D260C;--ink:#2F3431;--soft:#4F5652;--line:#EBDDC6;--light:#F4E8D4}
+*{box-sizing:border-box}body{margin:0;background:var(--warm);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+.wrap{max-width:480px;margin:0 auto;padding:16px}
+.player{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 30px rgba(77,38,12,.08)}
+.stage{position:relative;min-height:460px}
+.slide{position:absolute;inset:0;padding:20px;opacity:0;transition:opacity .5s;pointer-events:none;background:#fff}
+.slide.on{opacity:1;pointer-events:auto}
+h1,h2{font-family:"Zilla Slab",Georgia,serif;color:var(--deep);margin:.3em 0 .1em;line-height:1.15}
+h1{font-size:30px}h2{font-size:24px}
+.intro{text-align:center;padding-top:20px}.logo{width:170px;height:auto}
+.sub{font-size:18px;margin:.2em 0}.asof{color:var(--soft);font-size:14px}
+.ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--light)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.slide.on .ph img{animation:kb 16s ease-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.num{position:absolute;top:10px;left:10px;background:rgba(47,52,49,.75);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px}
+.meta{margin:0;color:var(--soft)}.price{margin:.3em 0;font-weight:500;font-size:20px;color:var(--deep)}
+.special{margin:.4em 0 0;background:var(--light);border-left:4px solid var(--sage);padding:8px 12px;border-radius:8px;font-size:15px}
+.perk{text-align:center;padding-top:16px}.kicker{color:var(--soft);margin:0 0 10px}
+.perk-big{font-family:"Zilla Slab",Georgia,serif;font-size:28px;color:var(--deep);margin:0;line-height:1.15}
+.perk-small{margin:2px 0 0}.or{margin:10px 0;color:var(--sage);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:13px}
+.terms{font-size:14px;margin-top:14px}.terms a{color:var(--deep)}.free{margin-top:16px;font-weight:500}
+.bar{display:flex;gap:4px;padding:12px 16px 0}.bar i{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden;cursor:pointer}
+.bar i b{display:block;height:100%;width:0;background:var(--sage)}
+.cap{min-height:72px;padding:10px 16px 0;font-size:15px;color:var(--soft)}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 16px 18px}
+.ctrl button{border:0;background:var(--light);color:var(--deep);width:48px;height:48px;border-radius:50%;font-size:18px;cursor:pointer}
+.ctrl .play{width:64px;height:64px;background:var(--deep);color:#fff;font-size:24px}
+.start{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:28px;background:linear-gradient(transparent 55%,rgba(255,255,255,.95));z-index:2}
+.start button{border:0;background:var(--deep);color:#fff;font:500 18px Figtree,sans-serif;padding:14px 26px;border-radius:99px;cursor:pointer}
+.cta{display:block;text-align:center;margin:16px 0 0;background:var(--sage);color:#fff;text-decoration:none;font-weight:500;padding:14px;border-radius:12px}
+.note{font-size:12px;color:var(--soft);margin-top:18px}
+</style></head><body><div class="wrap">
+<div class="player"><div class="stage">
+<section class="slide" data-start="0" data-end="0" data-cap="Hey, it&#x27;s Ryan Carter, the Apartment Wrangler, I hope you&#x27;re having a great day! I went ahead and put together a list of options for you to review, so let me know if anything catches your eye. Price and availability do change, so if you have any questions about these specials, just let me know." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__8/-t-e-x-t_-t-o_-s-p-e-e-c-h-8db10e01-a4ba-4596-b4c3-3348d2a0eaaf.mp3?Expires=2112023351&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=HElrwdDyJbrxXqUNqmQRzRw6WeF07IChWlaK7R28kXybPMC7IZKmpHH68oA81E8alb6h1dTu4x1sIrwgyIobkDAGUZV11XRCfiQe6lKhCk6SNlWo58asj6BaEJwiMyDUuwETaC~9vX3~X7MTucftu~ITEfZJxgUzqT1S9vKpIPLS7S-Du-vB5MMAAGj6ro63cU4LBKIjIGgCMpl8AHRurgDp~tcbnQMoyb~A~gYWW1vaR~hTQ76WXctQHZU-Q8C8vIawVF2gsPLcwZtMiy7LI-K83JVGuc5Rcpk8U-6bfOsoKt2hsCn8a8CwCxaA3kOL8mzjIZVOIB3ZaDGjjCCHUQ__"><div class="intro"><img class="logo" src="../images/logo-apt-wrangler.png" alt="Apartment Wrangler" width="545" height="480">
+<h1>Your apartment list</h1><p class="sub">My top 5 picks for you</p><p class="asof">Pricing as of December 7, 2026</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="First up is Aura Northline in Plano, a brand new community built in 2025. Rents start around $1,485 a month, and right now they&#x27;re advertising up to 10 weeks free on one and two bedrooms." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__2/-t-e-x-t_-t-o_-s-p-e-e-c-h-ce82ad6b-439c-48fc-85fe-6fc011edb21c.mp3?Expires=2112023351&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=T1Y5cs2NPskmzQJxDe3si4M3wt6RJz1xS4Y7qJmPbVbK1M3p9vH2LWiyR2ECdec7TwAL3j7eEI1iSP0HwFvuZIUuqaA~UEH4-20WA3JiID7-BtEJHJ9ETUL2bCUavfq~uaqJWXWxwyTEQJOh9qhwhYpmbKvKyF6b0EFtUdERZbzz7d90TjsgWKxzA2eVcpg94yU2VI0xByZ6sabLv0TvGH8aXAnn0eH3oWDC1FI9wUtym~bmUSANxYpwlUhemifoEPzfaZ1GwmY1KdL9Qh5NYrIOlh247Mp7SnQpAQ7M8W4Zgct6x7HpVbtCWy2kOArjkrAvMLLMCUKRdwPiPxGXAA__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhjakJxYm1wak5uZG5kV1JxZUhWcWRHYzBkVzlyZG5sNmIzSXdiZ1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpQVh4aGRIUmhZMmh0Wlc1ME95Qm1hV3hsYm1GdFpUMGlSMjl2WjJ4bElFTm9jbTl0WlNBeU1ESTJMVEF4TFRFMUlERTRMakV6TGpBMExuZGxZbkFpT3lCbWFXeGxibUZ0WlNvOVZWUkdMVGduSjBkdmIyZHNaU1V5TUVOb2NtOXRaU1V5TURJd01qWXRNREV0TVRVbE1qQXhPQzR4TXk0d05DNTNaV0p3QmpzR1ZEb1JZMjl1ZEdWdWRGOTBlWEJsU1NJUGFXMWhaMlV2ZDJWaWNBWTdCbFE2RVhObGNuWnBZMlZmYm1GdFpUb0tiRzlqWVd3PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9rZXkifX0=--2f584356d83185f9b1dbd4f29a60b592895d3fc5/Google%20Chrome%202026-01-15%2018.13.04.webp" alt="Aura Northline" referrerpolicy="no-referrer"><span class="num">1 of 5</span></div>
+<h2>Aura Northline</h2><p class="meta">Plano &middot; Built 2025</p><p class="price">From $1,485/mo</p><p class="special">Up to 10 weeks free on 1 &amp; 2 beds</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Next is The Annabel at Assembly Park, also in Plano, built in 2024, with rents starting around $1,368, and they&#x27;re advertising 6 weeks free." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__4/-t-e-x-t_-t-o_-s-p-e-e-c-h-0d50d6d1-18a3-423a-8ce7-e53e069db9c3.mp3?Expires=2112023343&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=DBLBcJzbodb7aT5gflueFLnRt7YALQGu-zp2XGkX2QPRYu7V3lFkTejmx1NILTUg2BnZMAXxk58Xh50uMjPj3Y-zCaD27osxS6cKqIjJ-TB7O5~ZtEXJLfQSj1uk4-C9nxEvpIpmheXxSE540WUrXQm7hheXjIGx2dvJyEC6QyP2soqVEIWulqss1Sb6qJASFuaVESn-wcIyDdtMdhgKS~yVBsxVg283U0mOBM9Bg8lxdTj7tnn3TlBYu7enN4SH3~u3674Hf~dvH7McC2QvAK5VwPrg52YwH1rvq~ivNp9JlO0vH1YU7S6SaBmrXKOive7bd-Zvg9Qv1O2ErvPiug__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhaVE50TkdaM2EzRjJhVGR4T0dONFpUa3pkWFJ4Wm10ek5EUnFiUVk2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpYjJGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSkJibTVoWW1Wc0lDQWxNamd4SlRJNUlDVXlPREVsTWprdWQyVmljQ0k3SUdacGJHVnVZVzFsS2oxVlZFWXRPQ2NuUVc1dVlXSmxiQ1V5TUNVeU1DVXlPREVsTWprbE1qQWxNamd4SlRJNUxuZGxZbkFHT3daVU9oRmpiMjUwWlc1MFgzUjVjR1ZKSWc5cGJXRm5aUzkzWldKd0Jqc0dWRG9SYzJWeWRtbGpaVjl1WVcxbE9ncHNiMk5oYkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9rZXkifX0=--43760d18360871a3c9ecc557e8f926a54b952f79/Annabel%20%20(1)%20(1).webp" alt="The Annabel at Assembly Park" referrerpolicy="no-referrer"><span class="num">2 of 5</span></div>
+<h2>The Annabel at Assembly Park</h2><p class="meta">Plano &middot; Built 2024</p><p class="price">From $1,368/mo</p><p class="special">6 weeks free</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="The Emory is another newer one in Plano, built in 2024, with prices starting around $1,475 and up to 10 weeks free on select homes when you sign a 13 month lease or longer." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__9/-t-e-x-t_-t-o_-s-p-e-e-c-h-78723e4a-1d86-427d-bc36-0cbba764b93c.mp3?Expires=2112023353&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=bf2-p-oZ7I82XKdglAgFAt4p9H8uk5haG0nm6LxF5Hk92v8dy9B5~qlQGMsjkzCXYmMSFq9IXezqHCONGkg2FYcKGs7kZF4AsXtiBD7m~HVC7oVM8U-TZqoNRuYC6zvoCb7h3S0QqmEQ1Bf7QvnpalXwOxzMfnBJDefwihNLngudgNTVVMdeOIFV1KfwMTUSa8F7XIUTIQSoWYpN0t222q~-N6d8DcprvEY1DxWGpAz~aK1-8rKRNvKt9tZCN1zUGk4mPEKsOFN0v4ak7cmjbVET2ORVz9j8lK88hULeMA54elPFmYs-NwKcH2HN6nNEHKB8SvIpnFNVeIyafvvyKg__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhiRFUzTkRJeWNUaHdjamhtWjNRMGVXbHBlbTR3YzI1bVp6UXpNZ1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpZFdGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSkZiVzl5ZVNCUWJHRnVieUFsTWpneEpUSTVJQ1V5T0RFbE1qa3VkMlZpY0NJN0lHWnBiR1Z1WVcxbEtqMVZWRVl0T0NjblJXMXZjbmtsTWpCUWJHRnVieVV5TUNVeU9ERWxNamtsTWpBbE1qZ3hKVEk1TG5kbFluQUdPd1pVT2hGamIyNTBaVzUwWDNSNWNHVkpJZzlwYldGblpTOTNaV0p3QmpzR1ZEb1JjMlZ5ZG1salpWOXVZVzFsT2dwc2IyTmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2tleSJ9fQ==--fb6842370872fa4fa99e542b8edfe8d9251b03db/Emory%20Plano%20(1)%20(1).webp" alt="The Emory" referrerpolicy="no-referrer"><span class="num">3 of 5</span></div>
+<h2>The Emory</h2><p class="meta">Plano &middot; Built 2024</p><p class="price">From $1,475/mo</p><p class="special">Up to 10 weeks free on select homes (13+ month lease)</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="The Ludlow in Plano was built in 2023, with prices starting around $1,468, and they&#x27;re offering up to 8 weeks free off base rent." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__3/-t-e-x-t_-t-o_-s-p-e-e-c-h-b722d585-b2f6-4b73-988d-8d4ffb4a2aa7.mp3?Expires=2112023351&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=IKXkzMBGdoiP3W2tbwV00QPE0BpLX1M1X13MYqnwVUN01mBssN2aBk4FzmLVPdhn8VrLHK5oRO36T1owFE-pkjUNfjUzbBhzf30SuHN~kk9~1zWpmwlysIE4A3Slehw6QOtMriww8IYieJoixWWBZS-23IAMUbK2EFXnu8ulT4gohV~eLuRIH2bkeMqGYDeyzqvnYiL8-Ge0DMudUC5aFOTpO-9rqNi-QN~-nMUMsIO0okTeAFm-v401ofApriAwWMe-y1t5A9Padwl57dKpantVsPW0rig2glviqswvyJTF1UQJ465A6e~S1-x60T3XIADHQ9aZ8dV850x9LcMiew__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhibWQxZEdsMWJXNTNiRFZoYm10eVkyRnpPVzFxWmpsM01ISmtaZ1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpVFdGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSXhJQ1V5T0RFbE1qa3VkMlZpY0NJN0lHWnBiR1Z1WVcxbEtqMVZWRVl0T0Njbk1TVXlNQ1V5T0RFbE1qa3VkMlZpY0FZN0JsUTZFV052Ym5SbGJuUmZkSGx3WlVraUQybHRZV2RsTDNkbFluQUdPd1pVT2hGelpYSjJhV05sWDI1aGJXVTZDbXh2WTJGcyIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9rZXkifX0=--236bc3149c289331cc1cef9a3df005ee33b1098b/1%20(1).webp" alt="The Ludlow" referrerpolicy="no-referrer"><span class="num">4 of 5</span></div>
+<h2>The Ludlow</h2><p class="meta">Plano &middot; Built 2023</p><p class="price">From $1,468/mo</p><p class="special">Up to 8 weeks free off base rent</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="If you want something more upscale, The Monarch at Hall Park in Frisco was built in 2023, with rents starting around $2,762 a month." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__9/-t-e-x-t_-t-o_-s-p-e-e-c-h-78ddc6fb-854f-4457-ac38-c7e0397fcb4d.mp3?Expires=2112023351&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=WyUVjX9Vk6nLzP5S1CmFjm2oaGkkK1o7MDMcUbmSfHU-QIvBotVTQvjh6DMXBz03VqQfHDFIhJU8XBc-rPHFfFTLb3FqR7Tebz4b81ydU3qE1gosb4wz26qJywwFCXolbpeTg5L8k3tsftqdAQgjSVBgK0LjfNBD3btMqHJirZ5EIhDv3Y1wTBhaRNz4GMy4UgpgoSrt673vc~YV7D8iOIIYL2~9Bcon3f30yxgA067FpoUiT16G3uW~Wo7TuJHxZlJy1bxDIzmT7Dro9ndP1d39oYj83XWLqm0tLoycli1p~dF3B71YwHhmfkye6U1Oh6rc1CkF7ydxaXZLoWsJqA__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhiMjlqY2pBeWNIUXhOVFl5YUd4MWVqSjZiRzQ0YzJ4b1pYZDFjQVk2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpQVpwaGRIUmhZMmh0Wlc1ME95Qm1hV3hsYm1GdFpUMGlUVzl1WVhKamFDQklRVXhNSUZCaGNtc2dKVEk0Um5KcGMyTnZKVEk1SUNVeU9ERWxNamtnSlRJNE1TVXlPUzUzWldKd0lqc2dabWxzWlc1aGJXVXFQVlZVUmkwNEp5ZE5iMjVoY21Ob0pUSXdTRUZNVENVeU1GQmhjbXNsTWpBbE1qaEdjbWx6WTI4bE1qa2xNakFsTWpneEpUSTVKVEl3SlRJNE1TVXlPUzUzWldKd0Jqc0dWRG9SWTI5dWRHVnVkRjkwZVhCbFNTSVBhVzFoWjJVdmQyVmljQVk3QmxRNkVYTmxjblpwWTJWZmJtRnRaVG9LYkc5allXdz0iLCJleHAiOm51bGwsInB1ciI6ImJsb2Jfa2V5In19--04ad91dadd210f52a2fc3451f061be7fcb5b456d/Monarch%20HALL%20Park%20(Frisco)%20(1)%20(1).webp" alt="The Monarch at HALL Park" referrerpolicy="no-referrer"><span class="num">5 of 5</span></div>
+<h2>The Monarch at HALL Park</h2><p class="meta">Frisco &middot; Built 2023</p><p class="price">From $2,762/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="And when you lease through Apartment Wrangler, you could get up to a free 3-hour move with two movers and a moving truck, or up to a $300 cash rebate, terms apply, so check out the flyer for the details. I can also schedule all your tours for you and put together a new list anytime, so seriously, don&#x27;t be afraid to ask, my services are 100% free. I look forward to talking to you soon!" data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__7/-t-e-x-t_-t-o_-s-p-e-e-c-h-92f80a63-cf8a-4a9b-ae5f-7d3608fb5956.mp3?Expires=2112023351&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=NikM2~TfCIv-BSEI670ERTY4CXFwvTMv9-UQcLDL-Tzgh~QozCpTNn4I7RnJL2OkGQzq72VTOXxvQ6AFs~T09P~vT73pLga~tfLHURGz~OC3paZ~4CvmY0Q~M7SCE2lhVzyy1g8mbWcJLGtTzQi14w8x6Nl4lpYEgPVChWOgDqhPm33V0XnjPk~RDPt1tSPkhXF6aTGSe7SNxVc-LZ5WQzdM4cwjzPHvg8SuLtzGUgGQ0K4DG~GQRW87CKnC50YfUYiLchAd8J6zwvyM6UZL3zA8mztlZSzyVyiD5GTXd~QJNgL7mV3uXktgo1Pcn9I8~HqU0z0lBYU1vUBBwsYobQ__"><div class="perk"><p class="kicker">Lease through Apartment Wrangler and you could get</p>
+<p class="perk-big">Up to a free 3-hour move</p><p class="perk-small">with two movers and a moving truck</p>
+<p class="or">or</p><p class="perk-big">Up to a $300 cash rebate</p>
+<p class="terms">Terms apply. <a href="../move-rebate-terms.html" target="_blank">See terms</a> &middot; <a href="../docs/free-move-or-cash-rebate.pdf" target="_blank">Flyer (PDF)</a></p>
+<p class="free">Tours scheduled for you. New lists anytime. 100% free.</p></div></section>
+<div class="start" id="start"><button type="button">&#9654; Play Ryan's walkthrough</button></div>
+</div>
+<div class="bar" id="bar"></div>
+<p class="cap" id="cap" aria-live="polite"></p>
+<div class="ctrl"><button type="button" id="prev" aria-label="Previous">&#9664;&#9664;</button><button type="button" class="play" id="pp" aria-label="Play">&#9654;</button><button type="button" id="next" aria-label="Next">&#9654;&#9654;</button></div>
+</div>
+<a class="cta" href="https://app.sparkapt.com/recommendations?code=524B3iEWzv9LfVVtwzwcIA" target="_blank" rel="noopener">See all 8 options with photos &amp; floor plans</a>
+<p class="note">Questions or want tours? Just reply to my text. Pricing, specials and availability are as advertised on December 7, 2026, are set by each property, and can change at any time. Narrated with an AI voice.</p>
+</div>
+<script>
+(function(){
+var S=[].slice.call(document.querySelectorAll('.slide')),bar=document.getElementById('bar'),cap=document.getElementById('cap'),pp=document.getElementById('pp'),cur=0,started=false;
+var A=S.map(function(s){var a=new Audio();a.preload='auto';a.src=s.dataset.src;return a});
+S.forEach(function(s,i){var x=document.createElement('i');x.appendChild(document.createElement('b'));x.onclick=function(){go(i)};bar.appendChild(x)});
+var B=[].slice.call(bar.querySelectorAll('b'));
+function show(i){cur=i;S.forEach(function(s,j){s.classList.toggle('on',j===i)});cap.textContent=S[i].dataset.cap;paint()}
+function paint(){var a=A[cur],f=a.duration?a.currentTime/a.duration:0;B.forEach(function(b,j){b.style.width=(j<cur?100:j>cur?0:f*100)+'%'})}
+function stopAll(){A.forEach(function(a){a.pause()})}
+function unlock(skip){A.forEach(function(a){if(a===skip)return;a.muted=true;var p=a.play();if(p&&p.then){p.then(function(){a.pause();a.currentTime=0;a.muted=false}).catch(function(){a.muted=false})}else{a.pause();a.muted=false}})}
+function go(i){if(i<0)i=0;if(i>=S.length)return;if(!started)unlock(A[i]);else stopAll();show(i);A[i].currentTime=0;started=true;document.getElementById('start').style.display='none';A[i].play()}
+function play(){if(!started){go(cur)}else{A[cur].play()}}
+document.querySelector('#start button').onclick=play;
+pp.onclick=function(){A[cur].paused?play():A[cur].pause()};
+document.getElementById('prev').onclick=function(){go(cur-1)};document.getElementById('next').onclick=function(){go(cur+1)};
+A.forEach(function(a,i){
+ a.addEventListener('timeupdate',function(){if(i===cur)paint()});
+ a.addEventListener('ended',function(){if(i!==cur)return;B[i].style.width='100%';if(i<S.length-1){go(i+1)}else{pp.innerHTML='&#9654;'}});
+ a.addEventListener('play',function(){pp.innerHTML='&#10074;&#10074;';pp.setAttribute('aria-label','Pause')});
+ a.addEventListener('pause',function(){if(i===cur){pp.innerHTML='&#9654;';pp.setAttribute('aria-label','Play')}});
+});
+show(0);
+})();
+</script></body></html>
