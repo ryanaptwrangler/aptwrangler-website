@@ -300,13 +300,13 @@
   render();
 
   // ---------- welcome-back reminder ----------
-  // When someone comes back (30+ minutes since their last page view) with listings
+  // When someone comes back (2+ days since their last page view) with listings
   // still saved, remind them to send the list. "Not now" hides it for a day.
   (function () {
     var LAST = "aw_last_seen", SNOOZE = "aw_nudge_snooze", now = Date.now();
     var last = +load(LAST, 0), snooze = +load(SNOOZE, 0);
     save(LAST, now);
-    if (!list.length || !last || now - last < 30 * 60 * 1000 || now < snooze) return;
+    if (!list.length || !last || now - last < 2 * 864e5 || now < snooze) return;
     var n = document.createElement("div");
     n.className = "awl-nudge"; n.setAttribute("role", "dialog"); n.setAttribute("aria-label", "Your saved list");
     n.innerHTML = '<button type="button" class="awl-nx" aria-label="Close">&times;</button>' +
