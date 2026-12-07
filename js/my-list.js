@@ -298,4 +298,37 @@
   window.addEventListener("storage", function (e) { if (e.key === KEY) { list = load(KEY, []); render(); } });
 
   render();
+
+  // ---------- welcome-back reminder ----------
+  // When someone comes back (30+ minutes since their last page view) with listings
+  // still saved, remind them to send the list. "Not now" hides it for a day.
+  (function () {
+    var LAST = "aw_last_seen", SNOOZE = "aw_nudge_snooze", now = Date.now();
+    var last = +load(LAST, 0), snooze = +load(SNOOZE, 0);
+    save(LAST, now);
+    if (!list.length || !last || now - last < 30 * 60 * 1000 || now < snooze) return;
+    var n = document.createElement("div");
+    n.className = "awl-nudge"; n.setAttribute("role", "dialog"); n.setAttribute("aria-label", "Your saved list");
+    n.innerHTML = '<button type="button" class="awl-nx" aria-label="Close">&times;</button>' +
+      "<strong>Welcome back, partner! &#129312;</strong>" +
+      "<p>You have " + list.length + (list.length === 1 ? " listing" : " listings") + " saved in your list. Send it over and we&rsquo;ll check availability and specials for you.</p>" +
+      '<div class="awl-nb"><button type="button" class="btn awl-ngo">Send my list</button><button type="button" class="awl-nlater">Not now</button></div>';
+    var s2 = document.createElement("style");
+    s2.textContent = ".awl-nudge{position:fixed;right:1rem;bottom:5rem;z-index:62;width:min(340px,calc(100vw - 2rem));background:var(--white,#fff);color:var(--charcoal,#2F3431);border:1px solid var(--line,#EBDDC6);border-radius:16px;padding:1.1rem 1.1rem 1rem;box-shadow:0 16px 40px rgba(47,52,49,.25);font-family:var(--body,system-ui);animation:awlin .35s ease}" +
+      "@keyframes awlin{from{opacity:0;transform:translateY(12px)}}" +
+      ".awl-nudge strong{display:block;font-size:1.08rem;padding-right:2rem}.awl-nudge p{margin:.4rem 0 0;color:var(--ink-soft,#4F5652);font-size:.95rem;line-height:1.5}" +
+      ".awl-nb{display:flex;gap:.8rem;align-items:center;margin-top:.9rem}.awl-ngo{border:0;cursor:pointer;font-family:inherit;padding:.7rem 1.1rem;font-size:1rem}" +
+      ".awl-nlater{border:0;background:none;color:var(--sage-deep,#4D260C);font:600 .95rem var(--body,system-ui);text-decoration:underline;cursor:pointer}" +
+      ".awl-nx{position:absolute;top:.5rem;right:.5rem;width:34px;height:34px;border-radius:50%;border:0;background:var(--sage-light,#F4E8D4);font-size:1.3rem;line-height:1;cursor:pointer}" +
+      "@media (max-width:480px){.awl-nudge{right:.75rem;bottom:4.5rem}}";
+    document.head.appendChild(s2);
+    function hide(snoozeIt) { if (snoozeIt) save(SNOOZE, Date.now() + 864e5); n.remove(); }
+    n.querySelector(".awl-ngo").addEventListener("click", function () {
+      hide(false); openPanel(tab);
+      try { form.elements.first_name.focus(); } catch (e) {}
+    });
+    n.querySelector(".awl-nlater").addEventListener("click", function () { hide(true); });
+    n.querySelector(".awl-nx").addEventListener("click", function () { hide(true); });
+    setTimeout(function () { if (list.length && !panel.open) document.body.appendChild(n); }, 1500);
+  })();
 })();
