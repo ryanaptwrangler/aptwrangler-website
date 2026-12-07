@@ -143,7 +143,11 @@ var IN_PREVIEW = /(^|\.)(claudeusercontent\.com|claude\.ai)$/.test(location.host
       if (ctl) { opts.signal = ctl.signal; setTimeout(function () { ctl.abort(); }, ms); }
       return fetch(GHL_WEBHOOK_URL, opts);
     };
-    var finish = function () { form.hidden = true; done.hidden = false; done.focus(); };
+    var finish = function () {
+      form.hidden = true; done.hidden = false; done.focus();
+      // Tell Meta a lead came in (no personal details are sent)
+      try { if (window.fbq) fbq("track", "Lead", { content_name: data.source, content_category: data.lead_type }); } catch (x) {}
+    };
 
     if (!GHL_WEBHOOK_URL) { handoff(); return; }
 

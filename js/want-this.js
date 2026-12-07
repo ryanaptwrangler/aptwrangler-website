@@ -88,6 +88,8 @@
       form.hidden = true; done.hidden = false;
       document.getElementById("want-done-ref").textContent = current.ref;
       done.focus();
+      // Tell Meta a lead came in (no personal details are sent)
+      try { if (window.fbq) fbq("track", "Lead", { content_name: "Website - Rope this one in" }); } catch (x) {}
     };
     var fail = function () {
       // Never leave the visitor waiting: offer the phone number and the backup form instead
