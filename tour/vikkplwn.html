@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your apartment list from Ryan | Apartment Wrangler</title>
+<link rel="icon" href="../images/favicon.svg">
+<style>
+@font-face{font-family:"Zilla Slab";src:url("../fonts/zilla-slab-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-500-normal.woff2") format("woff2");font-weight:500}
+:root{--warm:#FBF8F2;--sage:#B07E52;--deep:#4D260C;--ink:#2F3431;--soft:#4F5652;--line:#EBDDC6;--light:#F4E8D4}
+*{box-sizing:border-box}body{margin:0;background:var(--warm);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+.wrap{max-width:480px;margin:0 auto;padding:16px}
+.player{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 30px rgba(77,38,12,.08)}
+.stage{position:relative;min-height:500px}
+.slide{position:absolute;inset:0;padding:20px;opacity:0;transition:opacity .5s;pointer-events:none;background:#fff}
+.slide.on{opacity:1;pointer-events:auto}
+h1,h2{font-family:"Zilla Slab",Georgia,serif;color:var(--deep);margin:.3em 0 .1em;line-height:1.15}
+h1{font-size:30px}h2{font-size:24px}
+.intro{text-align:center;padding-top:6px}.logo{width:170px;height:auto}
+.sub{font-size:18px;margin:.2em 0}.asof{color:var(--soft);font-size:14px}
+.ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--light)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.slide.on .ph img{animation:kb 16s ease-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.num{position:absolute;top:10px;left:10px;background:rgba(47,52,49,.75);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px}
+.meta{margin:0;color:var(--soft)}.price{margin:.3em 0;font-weight:500;font-size:20px;color:var(--deep)}
+.special{margin:.4em 0 0;background:var(--light);border-left:4px solid var(--sage);padding:8px 12px;border-radius:8px;font-size:15px}
+.perk{text-align:center;padding-top:16px}.kicker{color:var(--soft);margin:0 0 10px}
+.perk-big{font-family:"Zilla Slab",Georgia,serif;font-size:28px;color:var(--deep);margin:0;line-height:1.15}
+.perk-small{margin:2px 0 0}.or{margin:10px 0;color:var(--sage);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:13px}
+.terms{font-size:14px;margin-top:14px}.terms a{color:var(--deep)}.free{margin-top:16px;font-weight:500}
+.bar{display:flex;gap:4px;padding:12px 16px 0}.bar i{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden;cursor:pointer}
+.bar i b{display:block;height:100%;width:0;background:var(--sage)}
+.cap{min-height:72px;padding:10px 16px 0;font-size:15px;color:var(--soft)}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 16px 18px}
+.ctrl button{border:0;background:var(--light);color:var(--deep);width:48px;height:48px;border-radius:50%;font-size:18px;cursor:pointer}
+.ctrl .play{width:64px;height:64px;background:var(--deep);color:#fff;font-size:24px}
+.start{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:28px;background:linear-gradient(transparent 55%,rgba(255,255,255,.95));z-index:2}
+.start button{border:0;background:var(--deep);color:#fff;font:500 18px Figtree,sans-serif;padding:14px 26px;border-radius:99px;cursor:pointer}
+.cta{display:block;text-align:center;margin:16px 0 0;background:var(--sage);color:#fff;text-decoration:none;font-weight:500;padding:14px;border-radius:12px}
+.note{font-size:12px;color:var(--soft);margin-top:18px}
+.who{position:relative;width:176px;height:220px;margin:4px auto 0}.face{width:176px;height:220px;border-radius:16px;object-fit:cover;object-position:top;border:4px solid #fff;box-shadow:0 6px 20px rgba(77,38,12,.18)}
+.badge{position:absolute;right:-22px;bottom:-10px;width:66px;height:auto;background:#fff;border-radius:50%;padding:6px;box-shadow:0 4px 12px rgba(77,38,12,.15)}
+.meet{display:inline-block;margin-top:8px;color:var(--deep);font-weight:500;text-decoration:none;border-bottom:2px solid var(--sage)}
+.truck{display:block;width:100%;height:150px;object-fit:cover;border-radius:12px;margin:-4px 0 12px}
+.perk{padding-top:0!important}.perk .perk-big{font-size:24px}
+.kind{display:inline-block;margin-top:10px;font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);background:var(--light);padding:3px 10px;border-radius:99px}.kind.btr{background:var(--deep);color:#fff}.kind+h2{margin-top:.25em}
+</style></head><body><div class="wrap">
+<div class="player"><div class="stage">
+<section class="slide" data-start="0" data-end="0" data-cap="Hey, it&#x27;s Ryan Carter, the Apartment Wrangler. I went ahead and put together a list of options for you to review, so let me know if anything catches your eye. Price and availability do change, so if you have any questions about these specials, just let me know." data-src="/tour/media/ryan-intro2.mp3"><div class="intro"><div class="who"><img class="face" src="../images/ryan-portrait4.jpg" alt="Ryan Carter" width="480" height="600"><img class="badge" src="../images/logo-apt-wrangler.png" alt="Apartment Wrangler" width="545" height="480"></div>
+<h1>Hey, it's Ryan!</h1><p class="sub">My top 5 picks for you</p><p class="asof">Pricing as of December 7, 2026</p><a class="meet" href="../meet-your-locator.html" target="_blank">Meet your locator &rarr;</a></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="First up is The Atherton in Frisco, with two bedrooms starting around $1,575 a month, and they&#x27;re advertising 2 weeks free on a 12 month lease or longer." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__4/-t-e-x-t_-t-o_-s-p-e-e-c-h-acb247a0-492e-4121-a79a-821cfdeded73.mp3?Expires=2112039558&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=mUmA9oFU7X0eOPNwA3ApSEmiH6o1aB9PD9sCSl1FoF~KYwbT3R503rt2bNIpR~1GmSErUeMMAXlPCmZKBQObzuehVGvhrCTCho62CQh00kAy-9xprCpZpi5Tzz69fhOjdOB67Ux4DZzglYOhJtXoVqJ9gNovF9O3mdaomVeC4ykuCH90f58fz0KarRdEJqG6l2UcgPfuHAVQC~Soxr1YNRlS43LHkSVIh4COiC6ioubs52vZNvGD9w8ytpRsV4caNS13TcdptHPEFlWBnZ3c8mHKv6i67RNRy8m~OnT4bHaJ-l1dJY~9GHDNCPQryxv35OKRfUh3-yk9-xoep7tFfw__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhiVzF0YUd3MlkyaHhZM3BxZERWcE4zZHFkR2htYURremRXVjFZd1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpQWF4aGRIUmhZMmh0Wlc1ME95Qm1hV3hsYm1GdFpUMGlRWFJvWlhKMGIyNHRSbkpwYzJOdkxVRndZWEowYldWdWRITXhMVEF5TVdZME16STFOamt5WmpNNE56YzNNV1l3TlRFMk4yTXdORFkzWW1KbExuZGxZbkFpT3lCbWFXeGxibUZ0WlNvOVZWUkdMVGduSjBGMGFHVnlkRzl1TFVaeWFYTmpieTFCY0dGeWRHMWxiblJ6TVMwd01qRm1ORE15TlRZNU1tWXpPRGMzTnpGbU1EVXhOamRqTURRMk4ySmlaUzUzWldKd0Jqc0dWRG9SWTI5dWRHVnVkRjkwZVhCbFNTSVBhVzFoWjJVdmQyVmljQVk3QmxRNkVYTmxjblpwWTJWZmJtRnRaVG9LYkc5allXdz0iLCJleHAiOm51bGwsInB1ciI6ImJsb2Jfa2V5In19--0351e5e26b45ce6b6cf8ea665fe7cb961a2c737e/Atherton-Frisco-Apartments1-021f4325692f387771f05167c0467bbe.webp" alt="The Atherton" referrerpolicy="no-referrer"><span class="num">1 of 5</span></div>
+<h2>The Atherton</h2><p class="meta">Frisco &middot; Built 2018</p><p class="price">2 bed from $1,575/mo</p><p class="special">2 weeks free on a 12+ month lease</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Next is The Margo in Frisco, with two bedrooms starting around $1,666, and they&#x27;re advertising up to 8 weeks free off base rent on select homes if you move in by December 15th." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__9/-t-e-x-t_-t-o_-s-p-e-e-c-h-5d99f044-c5fe-40bf-9180-6c9c51827d99.mp3?Expires=2112039558&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=ADGOS0RH8A-AZcVjrLdvngNBkfJspQmgLnPTrjFGH2Inoyw6SW34ttLfFLvtOBGThLCWul78PWQ--I-52-rLNtKrDbBggS4A5xxNud2TUb-qZGeBEYXUwFw8SkKzjEMTvo2PFbLMWhap3x-gzIsnUg38GKX4~FYZHJUxakKDt5dnufCM9i114ANm9rTIe~WP8~XZSt6dJLQuVjOxg-NnaEHVY9ClMTpf9gVerbtkrR0FdQ2kfeQwly4QfAwy9cW45XCSxKcOT2dW9qMiGNCnidAdUTnd2Cfk7MSBDDILVnLbBSxEq529-TYTp56cWs8PJ-dA94-7WS-Tog1m9JdCIw__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhiMmxsTjJscFoybzNkMlYxWVdjeGNUWm5jMnBpY1RKcmEzZzBOd1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpWDJGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSlVhR1VnVFdGeVoyOGdKVEk0TVNVeU9TNTNaV0p3SWpzZ1ptbHNaVzVoYldVcVBWVlVSaTA0SnlkVWFHVWxNakJOWVhKbmJ5VXlNQ1V5T0RFbE1qa3VkMlZpY0FZN0JsUTZFV052Ym5SbGJuUmZkSGx3WlVraUQybHRZV2RsTDNkbFluQUdPd1pVT2hGelpYSjJhV05sWDI1aGJXVTZDbXh2WTJGcyIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9rZXkifX0=--7dec9be2e25a5987d4f6316a2884ee6141268343/The%20Margo%20(1).webp" alt="The Margo" referrerpolicy="no-referrer"><span class="num">2 of 5</span></div>
+<h2>The Margo</h2><p class="meta">Frisco &middot; Built 2020</p><p class="price">2 bed from $1,666/mo</p><p class="special">Up to 8 weeks free off base rent on select homes if moved in by December 15</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Fairway North Fields in Frisco is brand new, built in 2025, with two bedrooms starting around $1,600 a month." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__5/-t-e-x-t_-t-o_-s-p-e-e-c-h-ef46ed64-20a7-4bf2-91cf-4117bb136e70.mp3?Expires=2112039559&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=Xt63wqguclT~4IyZK57Wz4YtJVla9QIXSo2hhJQWkd5BnZbfL8wi-jeP9dykEodL2p5Cz6Hn9D9~nnKAUprpZzHyH0JXBFXDCqCLq6cGNrnM9kxTP~vVVWW3psxtw4onpyQ2hri1cx~msgaJ~4Qb~8~-Ok~kiJU~OypTmy4afb6qp3EoMncqX8Omk1mR8N9uX3OE36eqtu8FBtbPUYAWRYRTvZoyON9K1roX4v44G17djiY1SSqDObyz763z810zoJs~OCqYU7VKsH4O7vF~nQZsqGyLsbESW1w3lRJZt1UUYreQf~r0lpI9Rrs0e0Afw8iQOhdGO4P9rYDfOSh~2Q__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhlRGx2WW5SM01tVm5PSE42WVdaM2EyNXlaM0V4TkdaaE5Xb3dhQVk2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpTzJGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSXhMbmRsWW5BaU95Qm1hV3hsYm1GdFpTbzlWVlJHTFRnbkp6RXVkMlZpY0FZN0JsUTZFV052Ym5SbGJuUmZkSGx3WlVraUQybHRZV2RsTDNkbFluQUdPd1pVT2hGelpYSjJhV05sWDI1aGJXVTZDbXh2WTJGcyIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9rZXkifX0=--965d3122b87d6ff17eafac6bc2a14ee9a90490f9/1.webp" alt="Fairway North Fields" referrerpolicy="no-referrer"><span class="num">3 of 5</span></div>
+<h2>Fairway North Fields</h2><p class="meta">Frisco &middot; Built 2025</p><p class="price">2 bed from $1,600/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Collin Square, up in the Allen and McKinney area, was built in 2024, with two bedrooms starting around $1,418, and they&#x27;re advertising 12 weeks free." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__4/-t-e-x-t_-t-o_-s-p-e-e-c-h-245915d0-43b2-4700-81ed-93a68adf4a1f.mp3?Expires=2112039566&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=tORVZI8W4Q243cF-eiOuNUEEHTdNXxmvDKZw9N0igqLtYp9ttkViTrMNyhu4L3lHSNczFYMe~JivGOacdJgW25RnZXKRKwUERF16qS3F00Dpf6mMnsDRuWFJltT-MNb5F5KN08qt6PbvpyLHo7OdYQS0TlQEPTtVIOEnZL6Jq8vt~lUzPGloMi14kmwvX2AjpqwYGwHRRdoCFwlIzCojuossO9KIwRt4g8ZvlvnEXW59CE~fMwe2L~cARXc9agC0vqdX2-38dnlFNaBuRSiYJkUX2UlJydChUF05aZOS7~dRqpD9CVD0kRvT4LyvakNIyQ284n-RmNktuxdUV4uE9g__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhNR3MzWjJneVlXaHNNVGR4ZERNNGVEWjNlakJxTTNabWFuQTBhUVk2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpTzJGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSXhMbmRsWW5BaU95Qm1hV3hsYm1GdFpTbzlWVlJHTFRnbkp6RXVkMlZpY0FZN0JsUTZFV052Ym5SbGJuUmZkSGx3WlVraUQybHRZV2RsTDNkbFluQUdPd1pVT2hGelpYSjJhV05sWDI1aGJXVTZDbXh2WTJGcyIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9rZXkifX0=--238bce80125fa1a63bddcf61b7cfbeb71f2ce920/1.webp" alt="Collin Square" referrerpolicy="no-referrer"><span class="num">4 of 5</span></div>
+<h2>Collin Square</h2><p class="meta">Allen/McKinney &middot; Built 2024</p><p class="price">2 bed from $1,418/mo</p><p class="special">12 weeks free</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="And Gray Branch Apartments, also in the Allen and McKinney area, has two bedrooms starting around $1,640 a month." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__10/-t-e-x-t_-t-o_-s-p-e-e-c-h-2679b302-b673-4c95-817e-e4771d8497ab.mp3?Expires=2112039564&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=OQWVVbzpY9KuFNzTcCgpbfO3fcu1LQI~85CmOROaaU54GEd3p0YSeBGrErck14O0wCHBLU2IvHwWXzhtZrQKMAWrGluI6gbPjmD6sPOzZ3RXnkJQbFfA1tGZPFuAOdJgTxt-yO66BFHJOeOia20hrJempn7dp7kbQ9pA3AqD-WFvuEH6EoAk48Ze1qH1uoIooQnXpCGwyejf0NWtuitlXv4874qPnPWqDte8ElGrZwg-QxWRY7I-0idP4MJlUZexZYFglquFUyMl0flSOHUwnhLw6yYtpJHVAqAFhceKVA0cD0yjwYCumaH-qSd9CMJgkjj2vY0P16JksHugY~-oGQ__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhiV3h6TmpocU9IZGxiM2hzTTNka2IyMTVNWFZuTUd4dk1IRnlOUVk2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpWTJGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSkhjbUY1SUVKeVlXNWphQ0FsTWpneEpUSTVMbmRsWW5BaU95Qm1hV3hsYm1GdFpTbzlWVlJHTFRnbkowZHlZWGtsTWpCQ2NtRnVZMmdsTWpBbE1qZ3hKVEk1TG5kbFluQUdPd1pVT2hGamIyNTBaVzUwWDNSNWNHVkpJZzlwYldGblpTOTNaV0p3QmpzR1ZEb1JjMlZ5ZG1salpWOXVZVzFsT2dwc2IyTmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2tleSJ9fQ==--4d2eccaad63b2e1d3a55cabb388259aa2ed0386f/Gray%20Branch%20(1).webp" alt="Gray Branch Apartments" referrerpolicy="no-referrer"><span class="num">5 of 5</span></div>
+<h2>Gray Branch Apartments</h2><p class="meta">Allen/McKinney &middot; Built 2020</p><p class="price">2 bed from $1,640/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="And when you lease through Apartment Wrangler, you could get up to a free 3-hour move with two movers and a moving truck, or up to a $300 cash rebate, terms apply. I can also schedule all your tours for you and put together a new list anytime, so seriously, don&#x27;t be afraid to ask, my services are 100% free. I look forward to talking to you soon!" data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__7/-t-e-x-t_-t-o_-s-p-e-e-c-h-1d27bcfc-2983-40b8-8f17-7342b51b5387.mp3?Expires=2112025842&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=Y7k~Bxs5yYOSzUOBHzFySFg-o07yrBVaiaqriQ2i6b8U2fjMo1HG7Ps5rtRpJFwIh~j5Hb7nqYjehlZMmtT-o5fmboj0BKRT3j7jCDO6OF7TeJQJ3Ns1UvtJ0NjPsvs8B1SPq3ccXZeBbpSAiKzWLG4aD0BDFT3ZdTaCBXiuqd2fAMH0c-BFr0OymfGIjBSJQbFOyLGED4XfW4l3jqcPF8hgbw1JVh856VYcPSabwW7Tw5G46XLT-nsbA4EQwAOdSRDGqM1JUPx056wzvcDWAhWEcT5SfRcXxQt~ApLam36NO9nL3ebaRHCvAyKtXGbx1bEpaFRb-lV7BiSQ93iW7Q__"><div class="perk"><img class="truck" src="../images/step-photo-perks.jpg" alt="Apartment Wrangler moving truck outside an apartment community" width="790" height="530"><p class="kicker">Lease through Apartment Wrangler and you could get</p>
+<p class="perk-big">Up to a free 3-hour move</p><p class="perk-small">with two movers and a moving truck</p>
+<p class="or">or</p><p class="perk-big">Up to a $300 cash rebate</p>
+<p class="terms">Terms apply. <a href="../move-rebate-terms.html" target="_blank">See terms</a> &middot; <a href="../docs/free-move-or-cash-rebate.pdf" target="_blank">Flyer (PDF)</a></p>
+<p class="free">Tours scheduled for you. New lists anytime. 100% free.</p></div></section>
+<div class="start" id="start"><button type="button">&#9654; Play Ryan's walkthrough</button></div>
+</div>
+<div class="bar" id="bar"></div>
+<p class="cap" id="cap" aria-live="polite"></p>
+<div class="ctrl"><button type="button" id="prev" aria-label="Previous">&#9664;&#9664;</button><button type="button" class="play" id="pp" aria-label="Play">&#9654;</button><button type="button" id="next" aria-label="Next">&#9654;&#9654;</button></div>
+</div>
+<a class="cta" href="https://app.sparkapt.com/recommendations?code=okxDdB8Z-h09Xm-oZqN96w" target="_blank" rel="noopener">See all 13 options with photos &amp; floor plans</a>
+<p class="note"><a href="../meet-your-locator.html" target="_blank" style="color:inherit">Meet Ryan, your locator</a>. Questions or want tours? Just reply to my text. Pricing, specials and availability are as advertised on December 7, 2026, are set by each property, and can change at any time. Narrated with an AI voice.</p>
+</div>
+<script>
+(function(){
+var S=[].slice.call(document.querySelectorAll('.slide')),bar=document.getElementById('bar'),cap=document.getElementById('cap'),pp=document.getElementById('pp'),cur=0,part=0,started=false;
+var A=S.map(function(s){return s.dataset.src.split('|').map(function(u){var a=new Audio();a.preload='auto';a.src=u;return a})});
+var ALL=[].concat.apply([],A);
+S.forEach(function(s,i){var x=document.createElement('i');x.appendChild(document.createElement('b'));x.onclick=function(){go(i)};bar.appendChild(x)});
+var B=[].slice.call(bar.querySelectorAll('b'));
+function show(i){cur=i;S.forEach(function(s,j){s.classList.toggle('on',j===i)});cap.textContent=S[i].dataset.cap;paint()}
+function now(){return A[cur][part]}
+function paint(){var a=now(),n=A[cur].length,f=a&&a.duration?(part+a.currentTime/a.duration)/n:part/n;B.forEach(function(b,j){b.style.width=(j<cur?100:j>cur?0:f*100)+'%'})}
+function stopAll(){ALL.forEach(function(a){a.pause()})}
+function unlock(skip){ALL.forEach(function(a){if(a===skip)return;a.muted=true;var p=a.play();if(p&&p.then){p.then(function(){a.pause();a.currentTime=0;a.muted=false}).catch(function(){a.muted=false})}else{a.pause();a.muted=false}})}
+function playPart(){var a=now();a.currentTime=0;a.play()}
+function go(i){if(i<0)i=0;if(i>=S.length)return;if(!started)unlock(A[i][0]);else stopAll();show(i);part=0;started=true;document.getElementById('start').style.display='none';playPart()}
+function play(){if(!started){go(cur)}else{now().play()}}
+document.querySelector('#start button').onclick=play;
+pp.onclick=function(){now().paused?play():now().pause()};
+document.getElementById('prev').onclick=function(){go(cur-1)};document.getElementById('next').onclick=function(){go(cur+1)};
+A.forEach(function(parts,i){parts.forEach(function(a,k){
+ a.addEventListener('timeupdate',function(){if(i===cur&&k===part)paint()});
+ a.addEventListener('ended',function(){if(i!==cur||k!==part)return;if(k<parts.length-1){part=k+1;playPart();return}B[i].style.width='100%';if(i<S.length-1){go(i+1)}else{pp.innerHTML='&#9654;'}});
+ a.addEventListener('play',function(){pp.innerHTML='&#10074;&#10074;';pp.setAttribute('aria-label','Pause')});
+ a.addEventListener('pause',function(){if(i===cur&&k===part){pp.innerHTML='&#9654;';pp.setAttribute('aria-label','Play')}});
+})});
+show(0);
+})();
+</script>
+<script>
+(function(){var C="Rachael",S="vikkplwn",H="https://hooks.zapier.com/hooks/catch/28439569/CyTDyuKB12cL17jyF/";
+try{if(location.hash=="#owner"){localStorage.setItem("aw_owner","1");return}
+if(localStorage.getItem("aw_owner"))return;var k="aw_opened_"+S;if(localStorage.getItem(k))return;localStorage.setItem(k,"1")}catch(e){}
+var u=navigator.userAgent,d=/iPhone/.test(u)?"iPhone":/iPad/.test(u)?"iPad":/Android/.test(u)?"Android phone":/Macintosh/.test(u)?"Mac":/Windows/.test(u)?"Windows PC":"Other";
+var b=new URLSearchParams({client:C,slug:S,url:location.origin+location.pathname,device:d});
+try{if(!(navigator.sendBeacon&&navigator.sendBeacon(H,b)))fetch(H,{method:"POST",mode:"no-cors",body:b})}catch(e){}
+})();
+</script>
+</body></html>
