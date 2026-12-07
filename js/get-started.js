@@ -96,9 +96,17 @@ var IN_PREVIEW = /(^|\.)(claudeusercontent\.com|claude\.ai)$/.test(location.host
       notes: values("notes").join(""),
       contact_method: values("contact_method").join(", "),
       sms_consent: values("sms_consent").length ? "Yes" : "No",
-      source: "Website - Get Started form",
+      source: window.AW_LEAD_SOURCE || "Website - Get Started form",
+      lead_type: window.AW_LEAD_TYPE || "Organic",
       page: location.href
     };
+    // Keep ad tracking codes (utm_source, utm_campaign, fbclid...) if the visitor came from an ad
+    try {
+      var qs = new URLSearchParams(location.search);
+      ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid"].forEach(function (k) {
+        if (qs.get(k)) data[k] = qs.get(k);
+      });
+    } catch (x) {}
     // The existing GoHighLevel form, with the answers filled in, so no lead is lost
     var summary = ["City: " + data.city, "Move: " + data.move_date, "Budget: " + data.budget,
       "Beds: " + data.bedrooms, "Type: " + data.home_type, "Must-haves: " + data.must_haves,
@@ -138,6 +146,16 @@ var IN_PREVIEW = /(^|\.)(claudeusercontent\.com|claude\.ai)$/.test(location.host
     var finish = function () { form.hidden = true; done.hidden = false; done.focus(); };
 
     if (!GHL_WEBHOOK_URL) { handoff(); return; }
+
+    // Paid-ad page only: also tell GoHighLevel to tag this lead "paid ad"
+    if (window.AW_PAID_HOOK) {
+      try {
+        fetch(window.AW_PAID_HOOK, { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
+          .catch(function () {
+            try { fetch(window.AW_PAID_HOOK, { method: "POST", mode: "no-cors", keepalive: true, body: new URLSearchParams(data) }); } catch (y) {}
+          });
+      } catch (x) {}
+    }
 
     var backup = function () {
       // If the JSON request is refused, try a simple form post before handing off

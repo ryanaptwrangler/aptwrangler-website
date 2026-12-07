@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Started | Apartment Wrangler</title>
+<meta name="description" content="Answer a few quick questions and get a free, hand-picked list of apartments in Dallas, Fort Worth, Houston, San Antonio or Austin.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/zilla-slab-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://aptwrangler.com/free-list.html">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:site_name" content="Apartment Wrangler">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aptwrangler.com/free-list.html">
+<meta property="og:title" content="Get Started | Apartment Wrangler">
+<meta property="og:description" content="Answer a few quick questions and get a free, hand-picked list of apartments in Dallas, Fort Worth, Houston, San Antonio or Austin.">
+<meta property="og:image" content="https://aptwrangler.com/images/hero-sunrise3-1200.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/styles.css?v=61191bf1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/"><img src="images/logo-apt-wrangler.png" alt="Apt Wrangler home" width="545" height="480"></a>
+    <nav class="quick" aria-label="Quick links">
+      <a class="q-hood" href="neighborhoods.html">Neighborhoods</a>
+      <a class="q-reb" href="rebates.html">Rebates &amp; Moving</a>
+      <a class="q-calc" href="calculator.html">Calculators</a>
+      <a class="q-btr" href="build-to-rent.html">Build-to-rent</a>
+      <a class="btn" href="get-started.html">Get my list</a>
+    </nav>
+    <input type="checkbox" id="menu" class="menu-toggle" aria-label="Open menu">
+    <label for="menu" class="menu-btn" aria-hidden="true"><span></span>Menu</label>
+    <nav class="nav" aria-label="Main">
+      <details class="nav-cities nav-hoods">
+        <summary>Neighborhoods</summary>
+        <div class="cities-menu">
+          <a class="menu-all" href="neighborhoods.html">Compare all neighborhoods</a>
+          <div><h4>Dallas area</h4><a href="dallas.html">Dallas</a><a href="irving.html">Irving</a><a href="garland.html">Garland</a></div>
+          <div><h4>North of Dallas</h4><a href="frisco.html">Frisco</a><a href="mckinney.html">McKinney</a><a href="prosper.html">Prosper</a><a href="melissa.html">Melissa</a><a href="denton.html">Denton</a><a href="lewisville.html">Lewisville</a></div>
+          <div><h4>Fort Worth area</h4><a href="fort-worth.html">Fort Worth</a><a href="arlington.html">Arlington</a></div>
+          <div><h4>Elsewhere in Texas</h4><a href="houston.html">Houston</a><a href="san-antonio.html">San Antonio</a><a href="austin.html">Austin</a></div>
+        </div>
+      </details>
+      <a href="rebates.html">Rebates & Moving</a>
+      <a href="calculator.html">Calculators</a>
+      <a href="build-to-rent.html">Build-to-rent</a>
+      <a href="meet-your-locator.html">Meet your locator</a>
+      <details class="nav-cities nav-guides">
+        <summary>Guides</summary>
+        <div class="cities-menu guides-menu"><div><a href="utilities.html">Utilities guide</a><a href="moving-checklist.html">Moving checklist</a><a href="apply-checklist.html">Before you apply</a></div></div>
+      </details>
+      <a class="nav-phone" href="tel:+12145482574">214-548-2574</a>
+      <a class="btn" href="get-started.html">Get my list</a>
+    </nav>
+  </div>
+  <script>
+    (function () {
+      var ds = document.querySelectorAll(".nav-cities");
+      ds.forEach(function (d) { d.addEventListener("toggle", function () { if (d.open) ds.forEach(function (o) { if (o !== d) o.open = false; }); }); });
+      document.addEventListener("click", function (e) { ds.forEach(function (d) { if (d.open && !d.contains(e.target)) d.open = false; }); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") ds.forEach(function (d) { if (d.open) { d.open = false; d.querySelector("summary").focus(); } }); });
+    })();
+  </script>
+</header>
+<main id="main">
+<section class="hero hero-compact">
+  <div class="wrap">
+    <h1>Let&rsquo;s wrangle up your list.</h1>
+    <p>A few quick questions, about a minute, 100% free.</p>
+    <a class="btn btn-big" href="#quote">Start now</a>
+  </div>
+</section>
+
+<section class="section section-tint" id="quote">
+  <div class="wrap quote-wrap">
+    <form class="quote" id="quote-form" novalidate>
+      <div class="q-progress" aria-hidden="true"><span id="q-bar"></span></div>
+      <fieldset class="q-step" data-step="1" data-key="city">
+  <legend><span class="q-count">Step 1 of 7</span><span class="q-title">Which city are you moving to?</span></legend>
+  <p class="q-help">Pick one. You can change it later.</p>
+  <div class="tiles"><label class="tile"><input type="radio" name="city" value="Dallas"><span>Dallas</span></label><label class="tile"><input type="radio" name="city" value="Fort Worth"><span>Fort Worth</span></label><label class="tile"><input type="radio" name="city" value="Houston"><span>Houston</span></label><label class="tile"><input type="radio" name="city" value="San Antonio"><span>San Antonio</span></label><label class="tile"><input type="radio" name="city" value="Austin"><span>Austin</span></label><label class="tile"><input type="radio" name="city" value="Not sure yet"><span>Not sure yet</span></label></div>
+  <p class="q-error" role="alert"></p>
+</fieldset>
+      <fieldset class="q-step" data-step="2" data-key="move_date" hidden>
+  <legend><span class="q-count">Step 2 of 7</span><span class="q-title">When do you want to move?</span></legend>
+  <p class="q-help">Most leases start 30 to 60 days out.</p>
+  <div class="tiles"><label class="tile"><input type="radio" name="move_date" value="ASAP"><span>As soon as possible</span></label><label class="tile"><input type="radio" name="move_date" value="Within 30 days"><span>Within 30 days</span></label><label class="tile"><input type="radio" name="move_date" value="1-2 months"><span>1 to 2 months</span></label><label class="tile"><input type="radio" name="move_date" value="2-3 months"><span>2 to 3 months</span></label><label class="tile"><input type="radio" name="move_date" value="3+ months"><span>3+ months</span></label><label class="tile"><input type="radio" name="move_date" value="Just exploring"><span>Just exploring</span></label></div>
+  <p class="q-error" role="alert"></p>
+</fieldset>
+      <fieldset class="q-step" data-step="3" data-key="budget" hidden>
+  <legend><span class="q-count">Step 3 of 7</span><span class="q-title">What&rsquo;s your monthly budget?</span></legend>
+  <p class="q-help">Rent only. We&rsquo;ll show the specials too.</p>
+  <div class="tiles"><label class="tile"><input type="radio" name="budget" value="Under $1,200"><span>Under $1,200</span></label><label class="tile"><input type="radio" name="budget" value="$1,200-$1,500"><span>$1,200 to $1,500</span></label><label class="tile"><input type="radio" name="budget" value="$1,500-$1,800"><span>$1,500 to $1,800</span></label><label class="tile"><input type="radio" name="budget" value="$1,800-$2,200"><span>$1,800 to $2,200</span></label><label class="tile"><input type="radio" name="budget" value="$2,200-$2,800"><span>$2,200 to $2,800</span></label><label class="tile"><input type="radio" name="budget" value="$2,800+"><span>$2,800+</span></label></div>
+  <p class="q-error" role="alert"></p>
+</fieldset>
+      <fieldset class="q-step" data-step="4" data-key="bedrooms" hidden>
+  <legend><span class="q-count">Step 4 of 7</span><span class="q-title">How many bedrooms?</span></legend>
+  <p class="q-help">Pick all that work for you.</p>
+  <div class="tiles"><label class="tile"><input type="checkbox" name="bedrooms" value="Studio"><span>Studio</span></label><label class="tile"><input type="checkbox" name="bedrooms" value="1 bed"><span>1 bed</span></label><label class="tile"><input type="checkbox" name="bedrooms" value="2 beds"><span>2 beds</span></label><label class="tile"><input type="checkbox" name="bedrooms" value="3 beds"><span>3 beds</span></label><label class="tile"><input type="checkbox" name="bedrooms" value="4+ beds"><span>4+ beds</span></label></div><p class="q-sub">What kind of place?</p><div class="tiles"><label class="tile"><input type="checkbox" name="home_type" value="Apartment"><span>Apartment</span></label><label class="tile"><input type="checkbox" name="home_type" value="Townhome"><span>Townhome</span></label><label class="tile"><input type="checkbox" name="home_type" value="House"><span>House</span></label></div>
+  <p class="q-error" role="alert"></p>
+</fieldset>
+      <fieldset class="q-step" data-step="5" data-key="must_haves" hidden>
+  <legend><span class="q-count">Step 5 of 7</span><span class="q-title">Any must-haves?</span></legend>
+  <p class="q-help">Pick as many as you like.</p>
+  <div class="tiles"><label class="tile"><input type="checkbox" name="must_haves" value="Washer and dryer in unit"><span>Washer &amp; dryer in unit</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Covered parking or garage"><span>Covered parking or garage</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Pet friendly"><span>Pet friendly</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Pool"><span>Pool</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Gym"><span>Gym</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Walkable area"><span>Walkable area</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Yard or patio"><span>Yard or patio</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Home office space"><span>Home office space</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Gated"><span>Gated</span></label><label class="tile"><input type="checkbox" name="must_haves" value="Near the train"><span>Near the train</span></label></div>
+  <p class="q-error" role="alert"></p>
+</fieldset>
+      <fieldset class="q-step" data-step="6" data-key="notes" hidden>
+  <legend><span class="q-count">Step 6 of 7</span><span class="q-title">Anything else we should know?</span></legend>
+  <p class="q-help">Optional. Pets, where you work, favorite neighborhoods, a must-have layout, or anything else that helps us narrow it down.</p>
+  <div class="fields"><label class="field"><span>Your notes</span><textarea name="notes" rows="5" placeholder="Example: one small dog, work near Legacy West, love Uptown, first floor if possible"></textarea></label><input type="hidden" name="neighborhoods" value=""></div>
+  <p class="q-error" role="alert"></p>
+</fieldset>
+      <fieldset class="q-step" data-step="7" data-key="contact" hidden>
+  <legend><span class="q-count">Step 7 of 7</span><span class="q-title">Where should we send your list?</span></legend>
+  <p class="q-help">We&rsquo;ll text or email you options, 100% free.</p>
+  <div class="fields two"><label class="field"><span>First name</span><input type="text" name="first_name" autocomplete="given-name" required></label><label class="field"><span>Last name</span><input type="text" name="last_name" autocomplete="family-name" required></label><label class="field"><span>Mobile phone</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" required></label><label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label></div><p class="q-sub">Best way to reach you?</p><div class="tiles"><label class="tile"><input type="radio" name="contact_method" value="Text"><span>Text</span></label><label class="tile"><input type="radio" name="contact_method" value="Call"><span>Call</span></label><label class="tile"><input type="radio" name="contact_method" value="Email"><span>Email</span></label></div><label class="consent"><input type="checkbox" name="sms_consent" value="Yes"><span>I agree to receive texts and calls from Apartment Wrangler about my apartment search. Message and data rates may apply. Reply STOP to opt out.</span></label>
+  <p class="q-error" role="alert"></p>
+</fieldset>
+      <div class="q-nav">
+        <button type="button" class="btn btn-ghost" id="q-back" hidden>Back</button>
+        <button type="button" class="btn" id="q-next">Next step</button>
+        <button type="submit" class="btn" id="q-submit" hidden>Wrangle up my list</button>
+      </div>
+    </form>
+    <div class="quote-done" id="quote-done" hidden tabindex="-1">
+      <img src="images/char-cactus.svg" alt="" width="160" height="222">
+      <h2>You&rsquo;re all set, partner.</h2>
+      <p>We&rsquo;re wrangling up your list now. Expect a text or email from us soon.</p>
+      <p>Need us sooner? Call or text <a href="tel:+12145482574">214-548-2574</a>.</p>
+      <a class="btn" href="neighborhoods.html">Browse neighborhoods</a>
+    </div>
+    <aside class="quote-side">
+      <h2>What you get</h2>
+      <ul class="facts">
+        <li>A short list picked for you, with current prices</li>
+        <li>Honest pros and cons on every option</li>
+        <li>Up to a free 3&#8209;hour move with two movers and a moving truck</li>
+        <li>Or up to a $300 cash rebate (terms apply)</li>
+        <li>100% free, with no obligation</li>
+      </ul>
+      <p class="quote-call">Rather talk? Call or text <a href="tel:+12145482574">214-548-2574</a>.</p>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo-apt-wrangler-light.png" alt="Apt Wrangler" width="545" height="480">
+        <p class="footer-tag">Wranglin' up the best apartment deals in Texas.</p>
+        <div class="social social-footer"><a href="https://www.youtube.com/@ApartmentWrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10 9.5 L15 12 L10 14.5 Z" fill="currentColor"/></svg><span>YouTube</span></a><a href="https://www.instagram.com/apartment.wrangler/" target="_blank" rel="noopener" aria-label="Apartment Wrangler on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".9" fill="currentColor"/></svg><span>Instagram</span></a><a href="https://www.tiktok.com/@apartment.wrangler" target="_blank" rel="noopener" aria-label="Apartment Wrangler on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 9.5 A4.2 4.2 0 1 0 13.5 13.6 V4 Q14.5 8 18.5 8.5"/></svg><span>TikTok</span></a></div>
+      </div>
+      <div>
+        <h3>Cities we serve</h3>
+        <ul>
+          <li><a href="dallas.html">Dallas</a></li>
+          <li><a href="irving.html">Irving</a></li>
+          <li><a href="garland.html">Garland</a></li>
+          <li><a href="frisco.html">Frisco</a></li>
+          <li><a href="mckinney.html">McKinney</a></li>
+          <li><a href="prosper.html">Prosper</a></li>
+          <li><a href="melissa.html">Melissa</a></li>
+          <li><a href="denton.html">Denton</a></li>
+          <li><a href="lewisville.html">Lewisville</a></li>
+          <li><a href="fort-worth.html">Fort Worth</a></li>
+          <li><a href="arlington.html">Arlington</a></li>
+          <li><a href="houston.html">Houston</a></li>
+          <li><a href="san-antonio.html">San Antonio</a></li>
+          <li><a href="austin.html">Austin</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Get in touch</h3>
+        <ul>
+          <li><a href="tel:+12145482574">214-548-2574</a></li>
+          <li><a href="mailto:ryan@aptwrangler.com">ryan@aptwrangler.com</a></li>
+          <li>Based in Dallas, Texas</li>
+          <li><a href="rebates.html">Rebates &amp; moving</a></li>
+          <li><a href="utilities.html">Utilities guide</a></li>
+          <li><a href="moving-checklist.html">Moving checklist</a></li>
+          <li><a href="apply-checklist.html">Before you apply</a></li>
+          <li><a href="build-to-rent.html">Build-to-rent homes</a></li>
+          <li><a href="get-started.html">Get my apartment list</a></li>
+          <li><a href="neighborhoods.html">Neighborhoods</a></li>
+          <li><a href="meet-your-locator.html">Meet your locator</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>Ryan Carter, licensed sales agent (TREC #841942), sponsored by Central Metro Realty L.L.C. (TREC #588680).</p>
+      <div class="trec">
+        <a href="docs/information-about-brokerage-services.pdf" target="_blank" rel="noopener">Texas Real Estate Commission Information About Brokerage Services</a>
+        <a href="https://www.trec.texas.gov/forms/consumer-protection-notice" target="_blank" rel="noopener">Texas Real Estate Commission Consumer Protection Notice</a>
+      </div>
+      <p>Equal Housing Opportunity. &copy; 2026 Apartment Wrangler. Listings shown are examples; availability and pricing change often.</p>
+    </div>
+  </div>
+</footer>
+<script>
+  // Paid-ad landing page: leads from here are labeled and tagged "paid ad" in GoHighLevel
+  window.AW_LEAD_SOURCE = "Website - Paid Ad form";
+  window.AW_LEAD_TYPE = "Paid Ad";
+  window.AW_PAID_HOOK = "https://services.leadconnectorhq.com/hooks/WHKUKQos9AziAJ9Yhfwv/webhook-trigger/44ffb61c-ddde-4b4a-8816-ce9cfad707e9";
+</script>
+<script src="js/get-started.js"></script>
+</body>
+</html>
