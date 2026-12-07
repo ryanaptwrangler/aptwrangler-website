@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your apartment list from Ryan | Apartment Wrangler</title>
+<link rel="icon" href="../images/favicon.svg">
+<style>
+@font-face{font-family:"Zilla Slab";src:url("../fonts/zilla-slab-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-500-normal.woff2") format("woff2");font-weight:500}
+:root{--warm:#FBF8F2;--sage:#B07E52;--deep:#4D260C;--ink:#2F3431;--soft:#4F5652;--line:#EBDDC6;--light:#F4E8D4}
+*{box-sizing:border-box}body{margin:0;background:var(--warm);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+.wrap{max-width:480px;margin:0 auto;padding:16px}
+.player{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 30px rgba(77,38,12,.08)}
+.stage{position:relative;min-height:500px}
+.slide{position:absolute;inset:0;padding:20px;opacity:0;transition:opacity .5s;pointer-events:none;background:#fff}
+.slide.on{opacity:1;pointer-events:auto}
+h1,h2{font-family:"Zilla Slab",Georgia,serif;color:var(--deep);margin:.3em 0 .1em;line-height:1.15}
+h1{font-size:30px}h2{font-size:24px}
+.intro{text-align:center;padding-top:6px}.logo{width:170px;height:auto}
+.sub{font-size:18px;margin:.2em 0}.asof{color:var(--soft);font-size:14px}
+.ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--light)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.slide.on .ph img{animation:kb 16s ease-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.num{position:absolute;top:10px;left:10px;background:rgba(47,52,49,.75);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px}
+.meta{margin:0;color:var(--soft)}.price{margin:.3em 0;font-weight:500;font-size:20px;color:var(--deep)}
+.special{margin:.4em 0 0;background:var(--light);border-left:4px solid var(--sage);padding:8px 12px;border-radius:8px;font-size:15px}
+.perk{text-align:center;padding-top:16px}.kicker{color:var(--soft);margin:0 0 10px}
+.perk-big{font-family:"Zilla Slab",Georgia,serif;font-size:28px;color:var(--deep);margin:0;line-height:1.15}
+.perk-small{margin:2px 0 0}.or{margin:10px 0;color:var(--sage);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:13px}
+.terms{font-size:14px;margin-top:14px}.terms a{color:var(--deep)}.free{margin-top:16px;font-weight:500}
+.bar{display:flex;gap:4px;padding:12px 16px 0}.bar i{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden;cursor:pointer}
+.bar i b{display:block;height:100%;width:0;background:var(--sage)}
+.cap{min-height:72px;padding:10px 16px 0;font-size:15px;color:var(--soft)}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 16px 18px}
+.ctrl button{border:0;background:var(--light);color:var(--deep);width:48px;height:48px;border-radius:50%;font-size:18px;cursor:pointer}
+.ctrl .play{width:64px;height:64px;background:var(--deep);color:#fff;font-size:24px}
+.start{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:28px;background:linear-gradient(transparent 55%,rgba(255,255,255,.95));z-index:2}
+.start button{border:0;background:var(--deep);color:#fff;font:500 18px Figtree,sans-serif;padding:14px 26px;border-radius:99px;cursor:pointer}
+.cta{display:block;text-align:center;margin:16px 0 0;background:var(--sage);color:#fff;text-decoration:none;font-weight:500;padding:14px;border-radius:12px}
+.note{font-size:12px;color:var(--soft);margin-top:18px}
+.who{position:relative;width:176px;height:220px;margin:4px auto 0}.face{width:176px;height:220px;border-radius:16px;object-fit:cover;object-position:top;border:4px solid #fff;box-shadow:0 6px 20px rgba(77,38,12,.18)}
+.badge{position:absolute;right:-22px;bottom:-10px;width:66px;height:auto;background:#fff;border-radius:50%;padding:6px;box-shadow:0 4px 12px rgba(77,38,12,.15)}
+.meet{display:inline-block;margin-top:8px;color:var(--deep);font-weight:500;text-decoration:none;border-bottom:2px solid var(--sage)}
+.truck{display:block;width:100%;height:150px;object-fit:cover;border-radius:12px;margin:-4px 0 12px}
+.perk{padding-top:0!important}.perk .perk-big{font-size:24px}
+.kind{display:inline-block;margin-top:10px;font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);background:var(--light);padding:3px 10px;border-radius:99px}.kind.btr{background:var(--deep);color:#fff}.kind+h2{margin-top:.25em}
+</style></head><body><div class="wrap">
+<div class="player"><div class="stage">
+<section class="slide" data-start="0" data-end="0" data-cap="Hey, it&#x27;s Ryan Carter, the Apartment Wrangler. I went ahead and put together a list of options for you to review, so let me know if anything catches your eye. Price and availability do change, so if you have any questions about these specials, just let me know." data-src="/tour/media/ryan-intro2.mp3"><div class="intro"><div class="who"><img class="face" src="../images/ryan-portrait4.jpg" alt="Ryan Carter" width="480" height="600"><img class="badge" src="../images/logo-apt-wrangler.png" alt="Apartment Wrangler" width="545" height="480"></div>
+<h1>Hey, it's Ryan!</h1><p class="sub">6 hand-picked options for you</p><p class="asof">Pricing as of December 7, 2026</p><a class="meet" href="../meet-your-locator.html" target="_blank">Meet your locator &rarr;</a></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="First up is Newman Place in North Frisco, built in 2023, with one bedrooms starting around $950 a month and two bedrooms from around $1,895." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__1/-t-e-x-t_-t-o_-s-p-e-e-c-h-c7a37a13-b424-4dfc-80b9-88ebb881cbc1.mp3?Expires=2112027492&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=u3SlA57ud6slzEBAlWz81eDMl1--P~Y-Ajuwn2PiTY80XakKNW~qP-y1I4FrsmP0EClrdZT-6wAZZm5q7mUNF3l1Sbs1GWe~1ufQEXU53KYWyVrQ0MvZvqcUnI4yksF41wFPemq4rM-Gl4i6BSWljri6N~pSNb~YfqRjbAqQbvhO7WEuzMjxKL2A1eYjsuBNazDafNLQmW7tEKt5gSaB0vpv-K82isrcTB5~98OLCNFsIXD9-pLsx2o4r7LM9Q6Y7STsK91XDOM5O1D0OJZoiM25RdquRHtHq5qCOx7r1Dxhw3daSWq2rmGL9flRdnu58dtTIISlFuLbi6v~BTA8Gw__"><div class="prop"><div class="ph"><img src="ph/frs-01.jpg" alt="Newman Place" referrerpolicy="no-referrer"><span class="num">1 of 6</span></div>
+<h2>Newman Place</h2><p class="meta">North Frisco &middot; Built 2023</p><p class="price">From $950/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Next is Fairway North Fields, also in North Frisco. It&#x27;s brand new, built in 2025, with studios starting around $975 and one bedrooms from around $1,353." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__4/-t-e-x-t_-t-o_-s-p-e-e-c-h-b9394d6f-9273-406c-a324-ab60fcd3fc44.mp3?Expires=2112027493&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=dg9yaq9joVTVaumzfzZ7qutoGH7SYOQAE7sr~z-XBiq6Er84wPVDu34d3ZbVZ68iVTU~BO1zpsJkvcRkQ2LID7HfhP2TZbNog7LlSpXiocBPQeg9NmtrqGaZg-98QnhHpwZdJ39Nzxfo-Lj6bqS3YDqdTTOw~qTf16JJ~B1c9MEc5aekkL6-b4VqDhZ609m0rJT0AxyjrveR7d9HE2aBq5O000ru4GlpB6JNkdS5-k28bCB7qlLNYcjaml2l40QeeRbHqmOffiaR6wbth2CYJkm8opeCP27UYnmsIoTEBCDyJhpTjGnwfqIkqkis2XLQDhoi0I73b~Yfoebr7OwkTg__"><div class="prop"><div class="ph"><img src="ph/frs-02.jpg" alt="Fairway North Fields" referrerpolicy="no-referrer"><span class="num">2 of 6</span></div>
+<h2>Fairway North Fields</h2><p class="meta">North Frisco &middot; Built 2025</p><p class="price">From $975/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Jefferson Park House in Central Frisco is brand new too, built in 2025, with studios starting around $1,053 and one bedrooms from around $1,354." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__10/-t-e-x-t_-t-o_-s-p-e-e-c-h-bd1377a2-592c-4f03-a06b-7903a5e3df1e.mp3?Expires=2112027493&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=dto1kBxd8e7lL-dffc9ri-I~mq~ELoR8hPMn7WDIvSynP7svr~945tRl9RALTPZ14ztn7lp-dF-E-J2ntEhAhaSW7P6bF~FG8nhV4PiiAlI84HKBj2zJSMpOKITZq3fN3jrbTkdwC-MGk82tDM-shGJP2GogRYIBPbzuA9YQjnMs-Jq4CLcOZ1HqXYd9NUrS-SQmz7wRzBAOaZrWyHdeXkyjoyp3glkFJD1nfCPBd-ROznIAORvRxPU8u9QvU2-yMhSGq2VguJ5-nBl-ev4SutFUX4oBzTZn2lDysQpdBkoFW0Oi-9bomGfMlrfdiI0eGQuS8QMZr5wl9KW5BLhu9A__"><div class="prop"><div class="ph"><img src="ph/frs-04.jpg" alt="Jefferson Park House" referrerpolicy="no-referrer"><span class="num">3 of 6</span></div>
+<h2>Jefferson Park House</h2><p class="meta">Central Frisco &middot; Built 2025</p><p class="price">From $1,053/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Jefferson Railhead, also in Central Frisco, was built in 2024, with studios starting around $1,099 and one bedrooms from around $1,330." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__1/-t-e-x-t_-t-o_-s-p-e-e-c-h-37696508-b8bf-40e6-9e6f-adaf56e7b53f.mp3?Expires=2112027493&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=RIu7Cl8scjNLpiUNSvDEsExC16LHrRZophOo30QPfVtLV6tITarR768PinAeectKuzeA9Mm4N-9CiBp2t0x-Zpnju8ygEfvkbsoo1ZMzDOq7nJESqy72N3oWAvVpxl8No3HZ32PDzH93ndTw6Dal3VG4n3NHE0QlHgWqmE2dQOiuvfUw708LJWzz9yHFJGzYRKR23s4xFGpi7sGqcAftdIS90Qrb0uKFYaiI2lQLuRoOwzhrAzMB0ljbms5VyLgfTrVGVopZwTguHRdduGbcnRhq7OBpM1M4TTmTEKsdELW06IHpE-LUHjg-Kga-8l~nbgWbu6KTynRtgdriOfT9dA__"><div class="prop"><div class="ph"><img src="ph/frs-07.jpg" alt="Jefferson Railhead" referrerpolicy="no-referrer"><span class="num">4 of 6</span></div>
+<h2>Jefferson Railhead</h2><p class="meta">Central Frisco &middot; Built 2024</p><p class="price">From $1,099/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="The Casey at Frisco Station in South Frisco was built in 2023, with studios starting around $1,141, and they&#x27;re advertising 10 weeks free on select units if you move in by the end of December." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__7/-t-e-x-t_-t-o_-s-p-e-e-c-h-b2ff67d9-8b5f-48b6-bbbd-1ada749d505e.mp3?Expires=2112027496&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=R8SRlawaS4679x4EEqswMnuVaAvBMPcepcQM3TJNiIbEiazjUI4dSMCKWKcamiFhy3kGVvphbrGGv8vNocVmsXuqO5bc-Hk1f1nwVf7n3KGW0225E8yJlDOu-ovqOGFxyN7K03aHrZw1UAcaGqZopqGDl4RTAyEzQyKc3OJOu~UnE9gNcgG2byYUeSJu9ujI1SZ9Dfq6Z4QajEHwwAH8Sd7PDv4YT7FfEzV1gnaj82JCnxFRgfxLemn~RlbLSYFoFswOROw6J2xWdEeXkaAraf8ecc-7OGtHQZwGb7OgWOxQJA2WkWuVXGVxqVA3DrSzWvtTwY8nPrdnLJPx~ofwUA__"><div class="prop"><div class="ph"><img src="ph/frs-11.jpg" alt="The Casey at Frisco Station" referrerpolicy="no-referrer"><span class="num">5 of 6</span></div>
+<h2>The Casey at Frisco Station</h2><p class="meta">South Frisco &middot; Built 2023</p><p class="price">From $1,141/mo</p><p class="special">10 weeks free on select units if you move in by the end of December</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="And Lexington Ranch in East Frisco was built in 2024, with one bedrooms starting around $1,350 and two bedrooms from around $1,950." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__1/-t-e-x-t_-t-o_-s-p-e-e-c-h-4375a45d-f519-407b-88b6-3d2cc4b56487.mp3?Expires=2112027498&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=ds327GeLy00Ze2fnMxD1ZCVGKcVsbzEwsed9-i9JrfIERa06E2r6BFKPq~SfYQibzF48-msgNzsYDA5SK6oCEqeyZAAZ0FDH8rpNhkbzlNUlybZ3w2qGtEcb-HMRyCoFdANiVTYLdhpay8OVsrZ98vL18rkrmWjBY4ArdI0kAFk21-Opl7rVbhc9lHQHAJYFvnZ4rG3SAOS0nVtsXY3cnJwBLjlYNRiI7pOpT8S3--CzLaLtrtQuHOgWP5r7jtefSg3gcNk8Tme~aAtWueYbBOKHshRAY05MW6dSJyfhTUNyQZ40cX-~91IKzkUaXEA5nTk8F3op3T0welYb78srJw__"><div class="prop"><div class="ph"><img src="ph/frs-17.jpg" alt="Lexington Ranch" referrerpolicy="no-referrer"><span class="num">6 of 6</span></div>
+<h2>Lexington Ranch</h2><p class="meta">East Frisco &middot; Built 2024</p><p class="price">From $1,350/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="And when you lease through Apartment Wrangler, you could get up to a free 3-hour move with two movers and a moving truck, or up to a $300 cash rebate, terms apply. I can also schedule all your tours for you and put together a new list anytime, so seriously, don&#x27;t be afraid to ask, my services are 100% free. I look forward to talking to you soon!" data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__7/-t-e-x-t_-t-o_-s-p-e-e-c-h-1d27bcfc-2983-40b8-8f17-7342b51b5387.mp3?Expires=2112025842&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=Y7k~Bxs5yYOSzUOBHzFySFg-o07yrBVaiaqriQ2i6b8U2fjMo1HG7Ps5rtRpJFwIh~j5Hb7nqYjehlZMmtT-o5fmboj0BKRT3j7jCDO6OF7TeJQJ3Ns1UvtJ0NjPsvs8B1SPq3ccXZeBbpSAiKzWLG4aD0BDFT3ZdTaCBXiuqd2fAMH0c-BFr0OymfGIjBSJQbFOyLGED4XfW4l3jqcPF8hgbw1JVh856VYcPSabwW7Tw5G46XLT-nsbA4EQwAOdSRDGqM1JUPx056wzvcDWAhWEcT5SfRcXxQt~ApLam36NO9nL3ebaRHCvAyKtXGbx1bEpaFRb-lV7BiSQ93iW7Q__"><div class="perk"><img class="truck" src="../images/step-photo-perks.jpg" alt="Apartment Wrangler moving truck outside an apartment community" width="790" height="530"><p class="kicker">Lease through Apartment Wrangler and you could get</p>
+<p class="perk-big">Up to a free 3-hour move</p><p class="perk-small">with two movers and a moving truck</p>
+<p class="or">or</p><p class="perk-big">Up to a $300 cash rebate</p>
+<p class="terms">Terms apply. <a href="../move-rebate-terms.html" target="_blank">See terms</a> &middot; <a href="../docs/free-move-or-cash-rebate.pdf" target="_blank">Flyer (PDF)</a></p>
+<p class="free">Tours scheduled for you. New lists anytime. 100% free.</p></div></section>
+<div class="start" id="start"><button type="button">&#9654; Play Ryan's walkthrough</button></div>
+</div>
+<div class="bar" id="bar"></div>
+<p class="cap" id="cap" aria-live="polite"></p>
+<div class="ctrl"><button type="button" id="prev" aria-label="Previous">&#9664;&#9664;</button><button type="button" class="play" id="pp" aria-label="Play">&#9654;</button><button type="button" id="next" aria-label="Next">&#9654;&#9654;</button></div>
+</div>
+<a class="cta" href="https://aptwrangler.com/frisco.html" target="_blank" rel="noopener">See more Frisco options</a>
+<p class="note"><a href="../meet-your-locator.html" target="_blank" style="color:inherit">Meet Ryan, your locator</a>. Questions or want tours? Just reply to my text. Pricing, specials and availability are as advertised on December 7, 2026, are set by each property, and can change at any time. Narrated with an AI voice.</p>
+</div>
+<script>
+(function(){
+var S=[].slice.call(document.querySelectorAll('.slide')),bar=document.getElementById('bar'),cap=document.getElementById('cap'),pp=document.getElementById('pp'),cur=0,part=0,started=false;
+var A=S.map(function(s){return s.dataset.src.split('|').map(function(u){var a=new Audio();a.preload='auto';a.src=u;return a})});
+var ALL=[].concat.apply([],A);
+S.forEach(function(s,i){var x=document.createElement('i');x.appendChild(document.createElement('b'));x.onclick=function(){go(i)};bar.appendChild(x)});
+var B=[].slice.call(bar.querySelectorAll('b'));
+function show(i){cur=i;S.forEach(function(s,j){s.classList.toggle('on',j===i)});cap.textContent=S[i].dataset.cap;paint()}
+function now(){return A[cur][part]}
+function paint(){var a=now(),n=A[cur].length,f=a&&a.duration?(part+a.currentTime/a.duration)/n:part/n;B.forEach(function(b,j){b.style.width=(j<cur?100:j>cur?0:f*100)+'%'})}
+function stopAll(){ALL.forEach(function(a){a.pause()})}
+function unlock(skip){ALL.forEach(function(a){if(a===skip)return;a.muted=true;var p=a.play();if(p&&p.then){p.then(function(){a.pause();a.currentTime=0;a.muted=false}).catch(function(){a.muted=false})}else{a.pause();a.muted=false}})}
+function playPart(){var a=now();a.currentTime=0;a.play()}
+function go(i){if(i<0)i=0;if(i>=S.length)return;if(!started)unlock(A[i][0]);else stopAll();show(i);part=0;started=true;document.getElementById('start').style.display='none';playPart()}
+function play(){if(!started){go(cur)}else{now().play()}}
+document.querySelector('#start button').onclick=play;
+pp.onclick=function(){now().paused?play():now().pause()};
+document.getElementById('prev').onclick=function(){go(cur-1)};document.getElementById('next').onclick=function(){go(cur+1)};
+A.forEach(function(parts,i){parts.forEach(function(a,k){
+ a.addEventListener('timeupdate',function(){if(i===cur&&k===part)paint()});
+ a.addEventListener('ended',function(){if(i!==cur||k!==part)return;if(k<parts.length-1){part=k+1;playPart();return}B[i].style.width='100%';if(i<S.length-1){go(i+1)}else{pp.innerHTML='&#9654;'}});
+ a.addEventListener('play',function(){pp.innerHTML='&#10074;&#10074;';pp.setAttribute('aria-label','Pause')});
+ a.addEventListener('pause',function(){if(i===cur&&k===part){pp.innerHTML='&#9654;';pp.setAttribute('aria-label','Play')}});
+})});
+show(0);
+})();
+</script></body></html>
