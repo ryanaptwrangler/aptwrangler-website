@@ -579,34 +579,7 @@ fbq('track', 'PageView');
   </div>
 </section>
 
-<dialog id="want" class="want-dialog" aria-labelledby="want-title">
-  <button type="button" class="want-x" data-close aria-label="Close">&times;</button>
-  <form id="want-form" novalidate>
-    <h2 id="want-title">Ready to rope this one in?</h2>
-    <p class="want-summary" id="want-summary"></p>
-    <p class="want-lead">Leave your name and number. The Wranglers will check what&rsquo;s open and get back to you fast.</p>
-    <fieldset class="want-sizes">
-      <legend>Which size?</legend>
-      <div class="tiles" id="want-sizes"></div>
-    </fieldset>
-    <div class="want-row">
-      <div class="field"><label for="want-first">First name</label><input id="want-first" name="first_name" autocomplete="given-name" required></div>
-      <div class="field"><label for="want-last">Last name</label><input id="want-last" name="last_name" autocomplete="family-name"></div>
-    </div>
-    <div class="field"><label for="want-phone">Phone</label><input id="want-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
-    <label class="consent"><input type="checkbox" name="sms_consent" value="Yes"><span>I agree to receive texts and calls from Apartment Wrangler about this listing. Message and data rates may apply. Reply STOP to opt out. See our <a href="privacy.html" target="_blank">Privacy Policy</a>.</span></label>
-    <p class="want-error" id="want-error" role="alert" hidden></p>
-    <button type="submit" class="btn btn-big" id="want-send">Send my request</button>
-  </form>
-  <div class="want-done" id="want-done" hidden tabindex="-1">
-    <img src="images/char-hat.svg" alt="" width="110" height="110">
-    <h2>Consider it roped, partner.</h2>
-    <p>The Wranglers have your request for <strong id="want-done-ref"></strong> and will reach out shortly to check availability.</p>
-    <p>Need us sooner? Call or text <a href="tel:+12145482574">214-548-2574</a>.</p>
-    <button type="button" class="btn" data-close>Back to listings</button>
-  </div>
-</dialog>
-<script src="js/want-this.js?v=px1" defer></script>
+<script src="js/my-list.js?v=list1" defer></script>
 <script>
 (function () {
   var chips = document.querySelectorAll(".bed-filter .chip"), cards = document.querySelectorAll(".card-real");
