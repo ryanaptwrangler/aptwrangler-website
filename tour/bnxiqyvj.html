@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your apartment list from Ryan | Apartment Wrangler</title>
+<link rel="icon" href="../images/favicon.svg">
+<style>
+@font-face{font-family:"Zilla Slab";src:url("../fonts/zilla-slab-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Figtree";src:url("../fonts/figtree-latin-500-normal.woff2") format("woff2");font-weight:500}
+:root{--warm:#FBF8F2;--sage:#B07E52;--deep:#4D260C;--ink:#2F3431;--soft:#4F5652;--line:#EBDDC6;--light:#F4E8D4}
+*{box-sizing:border-box}body{margin:0;background:var(--warm);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+.wrap{max-width:480px;margin:0 auto;padding:16px}
+.player{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 30px rgba(77,38,12,.08)}
+.stage{position:relative;min-height:500px}
+.slide{position:absolute;inset:0;padding:20px;opacity:0;transition:opacity .5s;pointer-events:none;background:#fff}
+.slide.on{opacity:1;pointer-events:auto}
+h1,h2{font-family:"Zilla Slab",Georgia,serif;color:var(--deep);margin:.3em 0 .1em;line-height:1.15}
+h1{font-size:30px}h2{font-size:24px}
+.intro{text-align:center;padding-top:6px}.logo{width:170px;height:auto}
+.sub{font-size:18px;margin:.2em 0}.asof{color:var(--soft);font-size:14px}
+.ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--light)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.slide.on .ph img{animation:kb 16s ease-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.num{position:absolute;top:10px;left:10px;background:rgba(47,52,49,.75);color:#fff;font-size:13px;padding:3px 10px;border-radius:99px}
+.meta{margin:0;color:var(--soft)}.price{margin:.3em 0;font-weight:500;font-size:20px;color:var(--deep)}
+.special{margin:.4em 0 0;background:var(--light);border-left:4px solid var(--sage);padding:8px 12px;border-radius:8px;font-size:15px}
+.perk{text-align:center;padding-top:16px}.kicker{color:var(--soft);margin:0 0 10px}
+.perk-big{font-family:"Zilla Slab",Georgia,serif;font-size:28px;color:var(--deep);margin:0;line-height:1.15}
+.perk-small{margin:2px 0 0}.or{margin:10px 0;color:var(--sage);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:13px}
+.terms{font-size:14px;margin-top:14px}.terms a{color:var(--deep)}.free{margin-top:16px;font-weight:500}
+.bar{display:flex;gap:4px;padding:12px 16px 0}.bar i{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden;cursor:pointer}
+.bar i b{display:block;height:100%;width:0;background:var(--sage)}
+.cap{min-height:72px;padding:10px 16px 0;font-size:15px;color:var(--soft)}
+.ctrl{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 16px 18px}
+.ctrl button{border:0;background:var(--light);color:var(--deep);width:48px;height:48px;border-radius:50%;font-size:18px;cursor:pointer}
+.ctrl .play{width:64px;height:64px;background:var(--deep);color:#fff;font-size:24px}
+.start{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:28px;background:linear-gradient(transparent 55%,rgba(255,255,255,.95));z-index:2}
+.start button{border:0;background:var(--deep);color:#fff;font:500 18px Figtree,sans-serif;padding:14px 26px;border-radius:99px;cursor:pointer}
+.cta{display:block;text-align:center;margin:16px 0 0;background:var(--sage);color:#fff;text-decoration:none;font-weight:500;padding:14px;border-radius:12px}
+.note{font-size:12px;color:var(--soft);margin-top:18px}
+.who{position:relative;width:176px;height:220px;margin:4px auto 0}.face{width:176px;height:220px;border-radius:16px;object-fit:cover;object-position:top;border:4px solid #fff;box-shadow:0 6px 20px rgba(77,38,12,.18)}
+.badge{position:absolute;right:-22px;bottom:-10px;width:66px;height:auto;background:#fff;border-radius:50%;padding:6px;box-shadow:0 4px 12px rgba(77,38,12,.15)}
+.meet{display:inline-block;margin-top:8px;color:var(--deep);font-weight:500;text-decoration:none;border-bottom:2px solid var(--sage)}
+.truck{display:block;width:100%;height:150px;object-fit:cover;border-radius:12px;margin:-4px 0 12px}
+.perk{padding-top:0!important}.perk .perk-big{font-size:24px}
+.kind{display:inline-block;margin-top:10px;font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);background:var(--light);padding:3px 10px;border-radius:99px}.kind.btr{background:var(--deep);color:#fff}.kind+h2{margin-top:.25em}
+</style></head><body><div class="wrap">
+<div class="player"><div class="stage">
+<section class="slide" data-start="0" data-end="0" data-cap="Hey, it&#x27;s Ryan Carter, the Apartment Wrangler. I went ahead and put together a list of options for you to review, so let me know if anything catches your eye. Price and availability do change, so if you have any questions about these specials, just let me know." data-src="/tour/media/ryan-intro2.mp3"><div class="intro"><div class="who"><img class="face" src="../images/ryan-portrait4.jpg" alt="Ryan Carter" width="480" height="600"><img class="badge" src="../images/logo-apt-wrangler.png" alt="Apartment Wrangler" width="545" height="480"></div>
+<h1>Hey, it's Ryan!</h1><p class="sub">My top 5 picks for you</p><p class="asof">Pricing as of December 7, 2026</p><a class="meet" href="../meet-your-locator.html" target="_blank">Meet your locator &rarr;</a></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="First up is Markethaus 3700 in Plano, formerly Axis 3700, with one bedrooms starting around $1,439 a month, and they&#x27;re advertising up to 4 weeks free on one bedrooms and up to 6 weeks free on two bedrooms." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__6/-t-e-x-t_-t-o_-s-p-e-e-c-h-498681b5-069d-443e-bbaf-527b7c4aa968.mp3?Expires=2112039164&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=UbPCoz9ga8Td9Iy6CBCedAIjT75fpj-AEXsSqXou-GDgY-MYHQ7WAOubE8CIwbNE0DK3q55OdWcinqRMLZMyCNN-ysOqEo9X4hXLjTBpbCKPtuMl1kF5CxYKL4GhLVQSQ42gbYvJ1mnnChARh4WMqaFogvotb8V1MDcY88q8~thRk61buDrQn30SoGSHRCHj7xQBKB4cQqvQuYDE8j7nRii4XYHM1gNB0fFv~Vr5zMRFJBURQITBVCOAL6H1FpAGfhqwXDz78Fee7rlFmgSIIzoDOjOxI~ZvWFc0WvcEFANohSjnkBY3TXQNRFMIouPdSG7dlWuWIcV1f3SGkM1l~A__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhNV2huT0dVMU1qVTFibkJ2YmpNNWMyTnpabTFtWldFek4yRjFZUVk2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpWDJGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSkJlR2x6SURNM01EQWdKVEk0TVNVeU9TNTNaV0p3SWpzZ1ptbHNaVzVoYldVcVBWVlVSaTA0SnlkQmVHbHpKVEl3TXpjd01DVXlNQ1V5T0RFbE1qa3VkMlZpY0FZN0JsUTZFV052Ym5SbGJuUmZkSGx3WlVraUQybHRZV2RsTDNkbFluQUdPd1pVT2hGelpYSjJhV05sWDI1aGJXVTZDbXh2WTJGcyIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9rZXkifX0=--704ece207fc04abc090474839cc737ee8fad5e8a/Axis%203700%20(1).webp" alt="Markethaus 3700" referrerpolicy="no-referrer"><span class="num">1 of 5</span></div>
+<h2>Markethaus 3700</h2><p class="meta">Plano &middot; Built 2015</p><p class="price">1 bed from $1,439/mo</p><p class="special">Up to 4 weeks free on 1 beds, up to 6 weeks free on 2 beds (formerly Axis 3700)</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Next is Origin at Frisco Bridges in Frisco, with one bedrooms starting around $1,500 a month." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__7/-t-e-x-t_-t-o_-s-p-e-e-c-h-cb9b322a-cec9-4fd7-82f2-fd408387ac1c.mp3?Expires=2112039163&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=NRB3NKqUwY~m6zsrQTcBGN8Rc905D71FXoN8HWEph3K~-3LvcXpliyX4TPPaZi2kO1v3qb43uemmDn4pPyeplC20gtuyBEoR4B5GfIegp01Fn1VW4Ol018bDrnMu1Dd5jSPUuIx-xC43cP7OEcvTBdwPbJ8UbJkNpP9AYXodTMTWvv54hwkHwH-TmRzgFr1y83Mus6cB61cdXtIRWlCcxdubKYTPIVaBiDRqCCbEM7HdqgE0iyMpI7t7vySdkidzCyKgI6iCj-0Y4lD2tK1lF05m49VhNOO4v7GX7OralYqJ8rBgT~ZdsmmVr7CGgHBfS6bgIWxMf7hw1kAhq6uE0Q__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhiWE14ZUc1ME5YUnlaRFJwZW1sdGNXTmplR1ZoTXpnMU1IbGpOQVk2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpQVh4aGRIUmhZMmh0Wlc1ME95Qm1hV3hsYm1GdFpUMGlUM0pwWjJsdUlHRjBJRVp5YVhOamJ5QkNjbWxrWjJWeklDVXlPREVsTWprdWQyVmljQ0k3SUdacGJHVnVZVzFsS2oxVlZFWXRPQ2NuVDNKcFoybHVKVEl3WVhRbE1qQkdjbWx6WTI4bE1qQkNjbWxrWjJWekpUSXdKVEk0TVNVeU9TNTNaV0p3QmpzR1ZEb1JZMjl1ZEdWdWRGOTBlWEJsU1NJUGFXMWhaMlV2ZDJWaWNBWTdCbFE2RVhObGNuWnBZMlZmYm1GdFpUb0tiRzlqWVd3PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9rZXkifX0=--10b1778f58de1739ec4d593a14e054e55db507f3/Origin%20at%20Frisco%20Bridges%20(1).webp" alt="Origin at Frisco Bridges" referrerpolicy="no-referrer"><span class="num">2 of 5</span></div>
+<h2>Origin at Frisco Bridges</h2><p class="meta">Frisco &middot; Built 2015</p><p class="price">1 bed from $1,500/mo</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Centric One90 in Plano has one bedrooms starting around $1,273, and they&#x27;re advertising 1 month free on select units." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__5/-t-e-x-t_-t-o_-s-p-e-e-c-h-1cca1704-1233-4226-9230-d9111a8e2853.mp3?Expires=2112039165&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=oKbEADvWXYIcB425~8-~phGf3zOq9b5K9R07989yCAAyOqXD0Ofag0WmcUrZEdHoZfDSpXHtbhVWGgtSS~usFKoaB4-AMLMKtF~Dhhgdelpclsnw4fJZ2a1~GCSMHY7aKr5-e0jBgu6IOTFZCxtQKr3DSuD4lmRNR3yv2R-pWe~nIKTPFZOtpPBpFK7aHLvs46Xci5IYUU2MmBH7xJTSRLk5kqCBmZmV0yJjxmVzwI-YV~T1UDcT4O3vfltUdtwgzYwIVhy2Gf1-1INWBz3BOHuNL2n8JbtXeSn4OZ0WE8pMuhOcP9TbFELd~YCbxX7AyYMJB2nRRzQOzBPKSOG0MQ__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhaSEZoYkhGNVpIRm5ZVFJzYjJrNWEzTjVkRFpyYnpSMFlYWjFZd1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpWVdGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSkJkWEpoSUU5dVpUa3dJQ1V5T0RFbE1qa3VkMlZpY0NJN0lHWnBiR1Z1WVcxbEtqMVZWRVl0T0NjblFYVnlZU1V5TUU5dVpUa3dKVEl3SlRJNE1TVXlPUzUzWldKd0Jqc0dWRG9SWTI5dWRHVnVkRjkwZVhCbFNTSVBhVzFoWjJVdmQyVmljQVk3QmxRNkVYTmxjblpwWTJWZmJtRnRaVG9LYkc5allXdz0iLCJleHAiOm51bGwsInB1ciI6ImJsb2Jfa2V5In19--66f93ed0809e1a4a4caf39f75dfdf29da6c93c2b/Aura%20One90%20(1).webp" alt="Centric One90" referrerpolicy="no-referrer"><span class="num">3 of 5</span></div>
+<h2>Centric One90</h2><p class="meta">Plano &middot; Built 2015</p><p class="price">1 bed from $1,273/mo</p><p class="special">1 month free on select units</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="Civic at Frisco Square puts you right in Frisco Square, with one bedrooms starting around $1,299, and they&#x27;re advertising 1 month free." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__9/-t-e-x-t_-t-o_-s-p-e-e-c-h-a725c837-7dfa-4f77-a6d0-c92e0f310cc7.mp3?Expires=2112039164&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=dWwFCNOPOlLiMh7MqGUylwIly-ALnlI51LBf1JKtaUgSgC3bGZkjLD02-nKg4JtebL1HxoRhEhOVdmFh6uG56pxDhO7oy4SJE~S4Zo~zIO~R7D0LeCgoua1xK3Ieg3ULh4Tn-oGgtyjdPdZw1vvkLpEjrE9WrHo1wXZtgi0MeW-2E8lQatgvjFYr~~tT74wipoUSfznfpUgjraL169CdYYj5XatP~jc9DPjbP~gAqH7os-Q0v0HDPEO1IFPFZBZbN8ud6vHmheBFk6jD1F1aTleckLbAyljKHFmZwkZ775o26r78u6GxQcMYYHOavRyiJeYVgfFCApyugQqDHHq0vQ__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhNWHAyTXpjd2RqTjFhWG80TlRGcGVIVXdaV1ZxY3pVMlpEazVOd1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpQVlwaGRIUmhZMmh0Wlc1ME95Qm1hV3hsYm1GdFpUMGlRMmwyYVdNZ1lYUWdSbkpwYzJOdklGTnhkV0Z5WlNBbE1qZ3hKVEk1SUNVeU9ERWxNamt1ZDJWaWNDSTdJR1pwYkdWdVlXMWxLajFWVkVZdE9DY25RMmwyYVdNbE1qQmhkQ1V5TUVaeWFYTmpieVV5TUZOeGRXRnlaU1V5TUNVeU9ERWxNamtsTWpBbE1qZ3hKVEk1TG5kbFluQUdPd1pVT2hGamIyNTBaVzUwWDNSNWNHVkpJZzlwYldGblpTOTNaV0p3QmpzR1ZEb1JjMlZ5ZG1salpWOXVZVzFsT2dwc2IyTmhiQT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2tleSJ9fQ==--1f243fa8818d46fabc61f2f92225f578bfc35eb7/Civic%20at%20Frisco%20Square%20(1)%20(1).webp" alt="Civic at Frisco Square" referrerpolicy="no-referrer"><span class="num">4 of 5</span></div>
+<h2>Civic at Frisco Square</h2><p class="meta">Frisco &middot; Built 2016</p><p class="price">1 bed from $1,299/mo</p><p class="special">1 month free</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="And The Village at Lakefront, in the Frisco area, has one bedrooms starting around $1,301, and they have a move-in special running through the end of December." data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__3/-t-e-x-t_-t-o_-s-p-e-e-c-h-ea428fea-bf9e-4af4-a74d-880b5c40b9a6.mp3?Expires=2112039166&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=nqPb2k5IXS0-aNsZgI88xt6V0GR9icI~pRM2lIet6wOaEsIyeMqrDlXv4tNvMRN~NKzzZ9EcVubH9Re0da-OZAh2dkL3hj-ZNKllLn9mtMw7edGa98mALioEJxWaw80-qcJJwoexzydDTjetNDumKHlSCvKbbpbXg2VfjryFXckxSa2j3dJZNmiIVV6Wk~5FMZC~mfDrYj4UzlN3Nz2XLUMnEzjSOirmnP7L-nPl8F7JLCfLXzVDtT-rxIWJyNyO~L02AIUlr7DC97pt6ATqFdexIeQ2hA8C1TDRJfrzqjxPQcsiN-CJ75x6Bqiss6KqzgHuUE2QUoztLrF7DuFdcw__"><div class="prop"><div class="ph"><img src="https://api.sparkapt.com/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhPVEJ1WVhjelkyaDJjR1Z5Wlc5cmIyOTZPV1Z3Y201NGVUVnFaUVk2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpVTJGMGRHRmphRzFsYm5RN0lHWnBiR1Z1WVcxbFBTSjJiQzFyYVhSamFHVnVYekF5TG5kbFluQWlPeUJtYVd4bGJtRnRaU285VlZSR0xUZ25KM1pzTFd0cGRHTm9aVzVmTURJdWQyVmljQVk3QmxRNkVXTnZiblJsYm5SZmRIbHdaVWtpRDJsdFlXZGxMM2RsWW5BR093WlVPaEZ6WlhKMmFXTmxYMjVoYldVNkNteHZZMkZzIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2tleSJ9fQ==--ed0843cf7a69e8c58a8b183241205ca20c8dfcc1/vl-kitchen_02.webp" alt="The Village at Lakefront" referrerpolicy="no-referrer"><span class="num">5 of 5</span></div>
+<h2>The Village at Lakefront</h2><p class="meta">Frisco area &middot; Built 2017</p><p class="price">1 bed from $1,301/mo</p><p class="special">Move-in special through the end of December</p></div></section>
+<section class="slide" data-start="0" data-end="0" data-cap="And when you lease through Apartment Wrangler, you could get up to a free 3-hour move with two movers and a moving truck, or up to a $300 cash rebate, terms apply. I can also schedule all your tours for you and put together a new list anytime, so seriously, don&#x27;t be afraid to ask, my services are 100% free. I look forward to talking to you soon!" data-src="https://cms-toolkit-artifacts.artlist.io/content/-t-e-x-t_-t-o_-s-p-e-e-c-h-v1/media__7/-t-e-x-t_-t-o_-s-p-e-e-c-h-1d27bcfc-2983-40b8-8f17-7342b51b5387.mp3?Expires=2112025842&amp;Key-Pair-Id=K2ZDLYDZI2R1DF&amp;Signature=Y7k~Bxs5yYOSzUOBHzFySFg-o07yrBVaiaqriQ2i6b8U2fjMo1HG7Ps5rtRpJFwIh~j5Hb7nqYjehlZMmtT-o5fmboj0BKRT3j7jCDO6OF7TeJQJ3Ns1UvtJ0NjPsvs8B1SPq3ccXZeBbpSAiKzWLG4aD0BDFT3ZdTaCBXiuqd2fAMH0c-BFr0OymfGIjBSJQbFOyLGED4XfW4l3jqcPF8hgbw1JVh856VYcPSabwW7Tw5G46XLT-nsbA4EQwAOdSRDGqM1JUPx056wzvcDWAhWEcT5SfRcXxQt~ApLam36NO9nL3ebaRHCvAyKtXGbx1bEpaFRb-lV7BiSQ93iW7Q__"><div class="perk"><img class="truck" src="../images/step-photo-perks.jpg" alt="Apartment Wrangler moving truck outside an apartment community" width="790" height="530"><p class="kicker">Lease through Apartment Wrangler and you could get</p>
+<p class="perk-big">Up to a free 3-hour move</p><p class="perk-small">with two movers and a moving truck</p>
+<p class="or">or</p><p class="perk-big">Up to a $300 cash rebate</p>
+<p class="terms">Terms apply. <a href="../move-rebate-terms.html" target="_blank">See terms</a> &middot; <a href="../docs/free-move-or-cash-rebate.pdf" target="_blank">Flyer (PDF)</a></p>
+<p class="free">Tours scheduled for you. New lists anytime. 100% free.</p></div></section>
+<div class="start" id="start"><button type="button">&#9654; Play Ryan's walkthrough</button></div>
+</div>
+<div class="bar" id="bar"></div>
+<p class="cap" id="cap" aria-live="polite"></p>
+<div class="ctrl"><button type="button" id="prev" aria-label="Previous">&#9664;&#9664;</button><button type="button" class="play" id="pp" aria-label="Play">&#9654;</button><button type="button" id="next" aria-label="Next">&#9654;&#9654;</button></div>
+</div>
+<a class="cta" href="https://app.sparkapt.com/recommendations?code=93Zqu5N3bUoMGUQ38jSokg" target="_blank" rel="noopener">See all 18 options with photos &amp; floor plans</a>
+<p class="note"><a href="../meet-your-locator.html" target="_blank" style="color:inherit">Meet Ryan, your locator</a>. Questions or want tours? Just reply to my text. Pricing, specials and availability are as advertised on December 7, 2026, are set by each property, and can change at any time. Narrated with an AI voice.</p>
+</div>
+<script>
+(function(){
+var S=[].slice.call(document.querySelectorAll('.slide')),bar=document.getElementById('bar'),cap=document.getElementById('cap'),pp=document.getElementById('pp'),cur=0,part=0,started=false;
+var A=S.map(function(s){return s.dataset.src.split('|').map(function(u){var a=new Audio();a.preload='auto';a.src=u;return a})});
+var ALL=[].concat.apply([],A);
+S.forEach(function(s,i){var x=document.createElement('i');x.appendChild(document.createElement('b'));x.onclick=function(){go(i)};bar.appendChild(x)});
+var B=[].slice.call(bar.querySelectorAll('b'));
+function show(i){cur=i;S.forEach(function(s,j){s.classList.toggle('on',j===i)});cap.textContent=S[i].dataset.cap;paint()}
+function now(){return A[cur][part]}
+function paint(){var a=now(),n=A[cur].length,f=a&&a.duration?(part+a.currentTime/a.duration)/n:part/n;B.forEach(function(b,j){b.style.width=(j<cur?100:j>cur?0:f*100)+'%'})}
+function stopAll(){ALL.forEach(function(a){a.pause()})}
+function unlock(skip){ALL.forEach(function(a){if(a===skip)return;a.muted=true;var p=a.play();if(p&&p.then){p.then(function(){a.pause();a.currentTime=0;a.muted=false}).catch(function(){a.muted=false})}else{a.pause();a.muted=false}})}
+function playPart(){var a=now();a.currentTime=0;a.play()}
+function go(i){if(i<0)i=0;if(i>=S.length)return;if(!started)unlock(A[i][0]);else stopAll();show(i);part=0;started=true;document.getElementById('start').style.display='none';playPart()}
+function play(){if(!started){go(cur)}else{now().play()}}
+document.querySelector('#start button').onclick=play;
+pp.onclick=function(){now().paused?play():now().pause()};
+document.getElementById('prev').onclick=function(){go(cur-1)};document.getElementById('next').onclick=function(){go(cur+1)};
+A.forEach(function(parts,i){parts.forEach(function(a,k){
+ a.addEventListener('timeupdate',function(){if(i===cur&&k===part)paint()});
+ a.addEventListener('ended',function(){if(i!==cur||k!==part)return;if(k<parts.length-1){part=k+1;playPart();return}B[i].style.width='100%';if(i<S.length-1){go(i+1)}else{pp.innerHTML='&#9654;'}});
+ a.addEventListener('play',function(){pp.innerHTML='&#10074;&#10074;';pp.setAttribute('aria-label','Pause')});
+ a.addEventListener('pause',function(){if(i===cur&&k===part){pp.innerHTML='&#9654;';pp.setAttribute('aria-label','Play')}});
+})});
+show(0);
+})();
+</script></body></html>
