@@ -102,12 +102,12 @@ show(0);
 })();
 </script>
 <script>
-(function(){var C="Rachael",S="vikkplwn",H="https://hooks.zapier.com/hooks/catch/28439569/CyTDyuKB12cL17jyF/";
+(function(){var C="Rachael",S="vikkplwn",H="/tour/ping.php";
 try{if(location.hash=="#owner"){localStorage.setItem("aw_owner","1");return}
 if(localStorage.getItem("aw_owner"))return;var k="aw_opened_"+S;if(localStorage.getItem(k))return;localStorage.setItem(k,"1")}catch(e){}
 var u=navigator.userAgent,d=/iPhone/.test(u)?"iPhone":/iPad/.test(u)?"iPad":/Android/.test(u)?"Android phone":/Macintosh/.test(u)?"Mac":/Windows/.test(u)?"Windows PC":"Other";
-var b=new URLSearchParams({client:C,slug:S,url:location.origin+location.pathname,device:d});
-try{if(!(navigator.sendBeacon&&navigator.sendBeacon(H,b)))fetch(H,{method:"POST",mode:"no-cors",body:b})}catch(e){}
+var b=new URLSearchParams({slug:S,device:d});
+try{if(!(navigator.sendBeacon&&navigator.sendBeacon(H,b)))fetch(H,{method:"POST",body:b})}catch(e){}
 })();
 </script>
 </body></html>
