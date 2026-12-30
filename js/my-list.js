@@ -96,12 +96,12 @@
           '<label class="awl-f">Mobile phone<input type="tel" name="phone" inputmode="tel" autocomplete="tel" required></label>' +
           '<label class="awl-f">Email (optional)<input type="email" name="email" autocomplete="email"></label>' +
           '<label class="awl-f">Anything else? (optional)<textarea name="notes" placeholder="Move date, pets, must-haves..."></textarea></label>' +
-          '<label class="awl-consent"><input type="checkbox" name="sms_consent" value="Yes"><span>I agree to receive texts and calls from Apartment Wrangler about my apartment search. Message and data rates may apply. Reply STOP to opt out. See our <a href="privacy.html" target="_blank">Privacy Policy</a>.</span></label>' +
+          '<label class="awl-consent"><input type="checkbox" name="sms_consent" value="Yes"><span>I agree to receive texts and calls from Apartment Wrangler about my apartment search. Message and data rates may apply. Reply STOP to opt out. See our <a href="/privacy.html" target="_blank">Privacy Policy</a>.</span></label>' +
           '<p class="awl-err" role="alert" hidden></p>' +
           '<button type="submit" class="btn btn-big awl-send">Send my list</button>' +
         '</form>' +
         '<div class="awl-done" hidden tabindex="-1">' +
-          '<img src="images/char-hat.svg" alt="" width="110" height="110">' +
+          '<img src="/images/char-hat.svg" alt="" width="110" height="110">' +
           '<h2>Consider them roped, partner.</h2>' +
           '<p>The Wranglers have your list and will reach out shortly with availability and specials.</p>' +
           '<p>Need us sooner? Call or text <a href="tel:+12145482574">214-548-2574</a>.</p>' +
@@ -331,4 +331,24 @@
     n.querySelector(".awl-nx").addEventListener("click", function () { hide(true); });
     setTimeout(function () { if (list.length && !panel.open) document.body.appendChild(n); }, 1500);
   })();
+})();
+
+/* Build-to-rent dropdown in the main menu (same style as Neighborhoods).
+ * Pages that already have it in their HTML are left alone. */
+(function () {
+  var nav = document.querySelector("nav.nav");
+  if (!nav || nav.querySelector(".nav-btr")) return;
+  var link = nav.querySelector('a[href="build-to-rent.html"], a[href="/build-to-rent.html"], a[href="../build-to-rent.html"]');
+  if (!link) return;
+  var d = document.createElement("details");
+  d.className = "nav-cities nav-btr";
+  d.innerHTML = '<summary' + (link.hasAttribute("aria-current") || /^\/build-to-rent/.test(location.pathname) ? ' class="is-current"' : '') + '>Build-to-rent</summary>' +
+    '<div class="cities-menu"><a class="menu-all" href="/build-to-rent/">Compare all build-to-rent</a>' +
+    '<div><h4>Dallas area</h4><a href="/build-to-rent/dallas.html">Dallas</a><a href="/build-to-rent/plano-richardson.html">Plano &amp; Richardson</a><a href="/build-to-rent/carrollton-lewisville.html">Carrollton &amp; Lewisville</a><a href="/build-to-rent/rowlett-forney.html">Rowlett &amp; Forney</a><a href="/build-to-rent/midlothian-waxahachie.html">Midlothian &amp; Waxahachie</a></div><div><h4>North of Dallas</h4><a href="/build-to-rent/mckinney.html">McKinney &amp; Allen</a><a href="/build-to-rent/frisco.html">Frisco &amp; Little Elm</a><a href="/build-to-rent/celina-aubrey.html">Celina &amp; Aubrey</a><a href="/build-to-rent/anna-melissa-princeton.html">Anna, Melissa &amp; Princeton</a><a href="/build-to-rent/denton.html">Denton &amp; Argyle</a></div><div><h4>Fort Worth area</h4><a href="/build-to-rent/fort-worth.html">Fort Worth</a><a href="/build-to-rent/burleson-crowley.html">Burleson &amp; Crowley</a><a href="/build-to-rent/arlington.html">Arlington &amp; Mid-Cities</a></div><div><h4>Elsewhere in Texas</h4><a href="/build-to-rent/houston.html">Houston</a><a href="/build-to-rent/san-antonio.html">San Antonio</a><a href="/build-to-rent/austin.html">Austin</a></div></div>';
+  link.parentNode.replaceChild(d, link);
+  var all = function () { return document.querySelectorAll(".nav-cities"); };
+  d.addEventListener("toggle", function () { if (d.open) all().forEach(function (o) { if (o !== d) o.open = false; }); });
+  all().forEach(function (o) { if (o !== d) o.addEventListener("toggle", function () { if (o.open) d.open = false; }); });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && d.open) { d.open = false; d.querySelector("summary").focus(); } });
 })();

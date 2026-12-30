@@ -8,3 +8,6 @@ RewriteRule ^(.*)$ https://aptwrangler.com/$1 [R=301,L]
 # /index.html is the homepage; send it to /
 RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
 RewriteRule ^index\.html$ / [R=301,L]
+
+# The build-to-rent hub now lives at /build-to-rent/ with its city pages
+RewriteRule ^build-to-rent\.html$ /build-to-rent/ [R=301,L]

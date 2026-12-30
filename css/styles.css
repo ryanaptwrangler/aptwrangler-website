@@ -216,6 +216,10 @@ p { margin: 0; max-width: 34em; }
 .about p { font-size: 1.2rem; color: var(--ink-soft); margin-top: 1rem; }
 .about-points { list-style: none; padding: 0; margin: 1.6rem 0 0; display: flex; flex-wrap: wrap; gap: .6rem; }
 .about-points li { background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: .45rem 1rem; font-weight: 500; }
+.about-points li:has(> a) { padding: 0; }
+.about-points a { display: block; padding: .45rem 1rem; border-radius: 999px; text-decoration: none; }
+.about-points a:hover { background: var(--sage-light); }
+.about-points a:focus-visible { outline: 3px solid var(--sage-deep); outline-offset: 2px; }
 @media (max-width: 700px) { .about { grid-template-columns: 1fr; } .about-mark { width: 160px; padding: 1.6rem; } }
 
 /* ---------- Reviews ---------- */
@@ -841,3 +845,47 @@ html { scroll-padding-top: 170px; }
   .photo-hero--painting .photo-hero-panel { min-height: 560px; }
   .photo-hero--painting .photo-hero-img { object-position: 44% 50%; }
 }
+
+
+/* ---------- Utility Setup tab + VIP Concierge Team page (Dec 2026) ---------- */
+@media (max-width: 1040px) { .quick .q-util { display: none; } }
+@media (min-width: 1121px) {
+  .nav a { padding: .5rem .48rem; }
+  .nav .nav-cities > summary { padding-left: .48rem; padding-right: .48rem; }
+  .nav .btn { padding: .7rem 1rem; margin-left: .25rem; }
+}
+@media (min-width: 1121px) and (max-width: 1240px) {
+  .nav a { padding: .5rem .42rem; font-size: .93rem; }
+  .nav .nav-cities > summary { padding-left: .42rem; padding-right: .42rem; font-size: .93rem; }
+  .nav .btn { padding: .7rem .85rem; }
+}
+
+.vip-kicker { font-weight: 600; color: var(--sage); text-transform: uppercase; letter-spacing: .07em; font-size: .88rem; margin-bottom: .6rem; }
+.vip-services { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+.vip-services li { background: var(--warm); border: 1px solid var(--line); border-radius: 20px; padding: 1.4rem; }
+.vip-services h3 { font-size: 1.3rem; margin-bottom: .45rem; }
+.vip-services p { color: var(--ink-soft); }
+@media (max-width: 1040px) { .vip-services { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .vip-services { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .vip-services { grid-template-columns: 1fr; } }
+
+.vip-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+.vip-steps li { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 1.6rem; }
+.vip-steps h3 { font-size: 1.35rem; margin: .8rem 0 .4rem; }
+.vip-steps p { color: var(--ink-soft); }
+.vip-step-num { display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 999px; background: var(--sage-deep); color: var(--warm); font: 700 1.2rem var(--display); }
+@media (max-width: 760px) { .vip-steps { grid-template-columns: 1fr; } }
+
+.vip-form-wrap { max-width: 860px; }
+.vip-form-card { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: .5rem; overflow: hidden; }
+.vip-form { display: block; width: 100%; height: 1500px; border: 0; }
+@media (max-width: 700px) { .vip-form { height: 2150px; } .vip-form-card { padding: 0; border-radius: 14px; } }
+.vip-form-alt { margin-top: 1rem; color: var(--ink-soft); }
+.vip-disclosure { margin-top: 2rem; font-size: .92rem; color: var(--ink-soft); max-width: 60em; }
+
+/* ---------- Build-to-rent menu + city pages (Dec 2026) ---------- */
+.btr-pill { align-self: flex-start; display: inline-block; margin-bottom: .45rem; padding: .18rem .6rem; border-radius: 999px; background: var(--sage-deep); color: var(--warm); font-size: .74rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.card-type { font-weight: 600; color: var(--charcoal); margin-top: .15rem; }
+.card-feats { margin: .8rem 0 0; padding-left: 1.15rem; color: var(--ink-soft); font-size: .96rem; }
+.card-feats li { margin: .15rem 0; }
+.btr-soon { display: flex; flex-wrap: wrap; gap: .75rem; }
